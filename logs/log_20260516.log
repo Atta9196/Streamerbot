@@ -1,0 +1,84 @@
+[2026-05-16 20:32:09.030 INF] Streamer.bot (1.0.4)
+[2026-05-16 20:32:09.035 INF] Startup Path: C:\StreamerBot
+[2026-05-16 20:32:09.035 INF] Startup Args: 
+[2026-05-16 20:32:09.035 INF] Startup Mode: UI
+[2026-05-16 20:32:09.036 INF] Logging Level: Debug
+[2026-05-16 20:32:09.036 INF] Instance Id: c221a1d9-2a68-45cb-ad9c-daee828f4d94
+[2026-05-16 20:32:09.036 INF] Instance Name: Streamer.bot
+[2026-05-16 20:32:09.036 INF] Operating System: Windows
+[2026-05-16 20:32:09.036 INF] UserInteractive: True
+[2026-05-16 20:32:09.036 INF] WebView2: Found (v148.0.3967.54)
+[2026-05-16 20:32:09.044 INF] Backing up data files
+[2026-05-16 20:32:09.081 INF] Loading config
+[2026-05-16 20:32:09.864 DBG] Users :: Time to save 13.999ms
+[2026-05-16 20:32:09.939 DBG] Twitch Rewards :: Time to save 66.1761ms
+[2026-05-16 20:32:10.720 DBG] Globals :: Performing DB upgrade, please be patient, this could take a while if you heavily use global variables.
+[2026-05-16 20:32:10.724 DBG] Globals :: DB Upgrade performed in 4.8135ms
+[2026-05-16 20:32:10.748 ERR] Global :: Duplicate userId and variable names found (1) in the User Global data, attempting to fix.
+[2026-05-16 20:32:10.753 ERR] Global :: Duplicate userId and variable names cleaned up, 0 records deleted in the User Global data.
+[2026-05-16 20:32:11.078 DBG] Actions :: Time to save 16.4872ms
+[2026-05-16 20:32:11.096 DBG] OBS Settings :: Time to save 12.6132ms
+[2026-05-16 20:32:11.114 DBG] MeldStudio Settings :: Time to save 13.8419ms
+[2026-05-16 20:32:11.151 DBG] Commands :: Time to save 14.6793ms
+[2026-05-16 20:32:11.368 DBG] Midi :: Time to save 15.4196ms
+[2026-05-16 20:32:55.257 INF] Streamer.bot (1.0.4)
+[2026-05-16 20:32:55.260 INF] Startup Path: C:\StreamerBot
+[2026-05-16 20:32:55.260 INF] Startup Args: 
+[2026-05-16 20:32:55.260 INF] Startup Mode: UI
+[2026-05-16 20:32:55.260 INF] Logging Level: Debug
+[2026-05-16 20:32:55.260 INF] Instance Id: c221a1d9-2a68-45cb-ad9c-daee828f4d94
+[2026-05-16 20:32:55.260 INF] Instance Name: Streamer.bot
+[2026-05-16 20:32:55.260 INF] Operating System: Windows
+[2026-05-16 20:32:55.260 INF] UserInteractive: True
+[2026-05-16 20:32:55.260 INF] WebView2: Found (v148.0.3967.54)
+[2026-05-16 20:32:55.268 INF] Backing up data files
+[2026-05-16 20:32:55.353 INF] Loading config
+[2026-05-16 20:32:55.542 INF] Users :: Upgrade checks finished, 0.1633ms
+[2026-05-16 20:32:55.546 DBG] Users :: Loaded 0 users.
+[2026-05-16 20:32:55.556 DBG] Twitch Rewards :: Loaded 0 rewards.
+[2026-05-16 20:32:56.064 DBG] Actions :: Loaded 0 actions.
+[2026-05-16 20:32:56.073 DBG] OBS Settings :: Loaded.
+[2026-05-16 20:32:56.077 DBG] MeldStudio Settings :: Loaded.
+[2026-05-16 20:32:56.098 DBG] Commands :: Loaded 0 commands.
+[2026-05-16 20:32:56.178 DBG] Commands :: Time to save 78.006ms
+[2026-05-16 20:32:56.268 DBG] MIDI :: Loaded 0 actions.
+[2026-05-16 20:33:45.526 INF] Streamer.bot (1.0.4)
+[2026-05-16 20:33:45.528 INF] Startup Path: C:\StreamerBot
+[2026-05-16 20:33:45.528 INF] Startup Args: 
+[2026-05-16 20:33:45.528 INF] Startup Mode: UI
+[2026-05-16 20:33:45.528 INF] Logging Level: Debug
+[2026-05-16 20:33:45.528 INF] Instance Id: c221a1d9-2a68-45cb-ad9c-daee828f4d94
+[2026-05-16 20:33:45.528 INF] Instance Name: Streamer.bot
+[2026-05-16 20:33:45.528 INF] Operating System: Windows
+[2026-05-16 20:33:45.528 INF] UserInteractive: True
+[2026-05-16 20:33:45.528 INF] WebView2: Found (v148.0.3967.54)
+[2026-05-16 20:33:45.537 INF] Backing up data files
+[2026-05-16 20:33:45.567 INF] Loading config
+[2026-05-16 20:33:45.754 INF] Users :: Upgrade checks finished, 0.1378ms
+[2026-05-16 20:33:45.759 DBG] Users :: Loaded 0 users.
+[2026-05-16 20:33:45.768 DBG] Twitch Rewards :: Loaded 0 rewards.
+[2026-05-16 20:33:46.288 DBG] Actions :: Loaded 0 actions.
+[2026-05-16 20:33:46.298 DBG] OBS Settings :: Loaded.
+[2026-05-16 20:33:46.303 DBG] MeldStudio Settings :: Loaded.
+[2026-05-16 20:33:46.324 DBG] Commands :: Loaded 0 commands.
+[2026-05-16 20:33:46.474 DBG] MIDI :: Loaded 0 actions.
+[2026-05-16 20:34:08.446 INF] Streamer.bot (1.0.4)
+[2026-05-16 20:34:08.448 INF] Startup Path: C:\StreamerBot
+[2026-05-16 20:34:08.448 INF] Startup Args: 
+[2026-05-16 20:34:08.448 INF] Startup Mode: UI
+[2026-05-16 20:34:08.448 INF] Logging Level: Debug
+[2026-05-16 20:34:08.448 INF] Instance Id: c221a1d9-2a68-45cb-ad9c-daee828f4d94
+[2026-05-16 20:34:08.448 INF] Instance Name: Streamer.bot
+[2026-05-16 20:34:08.448 INF] Operating System: Windows
+[2026-05-16 20:34:08.448 INF] UserInteractive: True
+[2026-05-16 20:34:08.448 INF] WebView2: Found (v148.0.3967.54)
+[2026-05-16 20:34:08.457 INF] Backing up data files
+[2026-05-16 20:34:08.557 INF] Loading config
+[2026-05-16 20:34:08.737 INF] Users :: Upgrade checks finished, 0.1859ms
+[2026-05-16 20:34:08.741 DBG] Users :: Loaded 0 users.
+[2026-05-16 20:34:08.750 DBG] Twitch Rewards :: Loaded 0 rewards.
+[2026-05-16 20:34:09.298 DBG] Actions :: Loaded 0 actions.
+[2026-05-16 20:34:09.306 DBG] OBS Settings :: Loaded.
+[2026-05-16 20:34:09.312 DBG] MeldStudio Settings :: Loaded.
+[2026-05-16 20:34:09.331 DBG] Commands :: Loaded 0 commands.
+[2026-05-16 20:34:09.410 DBG] MIDI :: Loaded 0 actions.

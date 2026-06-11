@@ -1,0 +1,161 @@
+[17:23:31] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[17:23:31.884] [INFO ] [WatchTime     ] [8a3e7a4d] ACTION START
+[17:23:31.886] [INFO ] [WatchTime     ] [8a3e7a4d] No active viewers found (users arg is null or empty). Skipping.
+[17:24:12] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[17:24:12.658] [INFO ] [OpenBet       ] [8c927be1] ACTION START
+[17:24:12] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[17:24:12.681] [DEBUG] [ChatPayload   ] [4db89873] ACTION START
+[17:24:12.952] [INFO ] [OpenBet       ] [8c927be1] Bet #13 opened: 'Will I win this match?' (Yes vs No)
+[17:24:12.956] [DEBUG] [EnsureUser    ] [4db89873] uid=1499951656 uname=ahmadhassanbted season=2
+[17:24:13.082] [DEBUG] [ChatPayload   ] [4db89873] uid=1499951656 rank=Wood peakRank=Wood pts=20
+[17:24:13.558] [DEBUG] [ChatPayload   ] [cb174926] ACTION START
+[17:24:13.561] [DEBUG] [EnsureUser    ] [cb174926] uid=1499951656 uname=ahmadhassanbted season=2
+[17:24:13.562] [DEBUG] [ChatPayload   ] [cb174926] uid=1499951656 rank=Wood peakRank=Wood pts=20
+[17:24:24.348] [DEBUG] [ChatPayload   ] [9f5d48ac] ACTION START
+[17:24:24.349] [DEBUG] [EnsureUser    ] [9f5d48ac] uid=1499951656 uname=ahmadhassanbted season=2
+[17:24:24.350] [DEBUG] [ChatPayload   ] [9f5d48ac] uid=1499951656 rank=Wood peakRank=Wood pts=20
+[17:24:24] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[17:24:24.606] [INFO ] [PlaceBet      ] [44991378] ACTION START
+[17:24:24.607] [WARN ] [PlaceBet      ] [44991378] Invalid amount '-50'. Must be positive int.
+[17:24:25.119] [DEBUG] [ChatPayload   ] [8bd7b55d] ACTION START
+[17:24:25.127] [DEBUG] [EnsureUser    ] [8bd7b55d] uid=1499951656 uname=ahmadhassanbted season=2
+[17:24:25.127] [DEBUG] [ChatPayload   ] [8bd7b55d] uid=1499951656 rank=Wood peakRank=Wood pts=20
+[17:24:29.718] [INFO ] [WatchTime     ] [8ba6c72f] ACTION START
+[17:24:29.719] [INFO ] [WatchTime     ] [8ba6c72f] No active viewers found (users arg is null or empty). Skipping.
+[17:24:44.185] [DEBUG] [ChatPayload   ] [2e71ff17] ACTION START
+[17:24:44.187] [DEBUG] [EnsureUser    ] [2e71ff17] uid=1499951656 uname=ahmadhassanbted season=2
+[17:24:44.187] [DEBUG] [ChatPayload   ] [2e71ff17] uid=1499951656 rank=Wood peakRank=Wood pts=20
+[17:24:44.238] [INFO ] [PlaceBet      ] [3fd6e618] ACTION START
+[17:24:44.452] [DEBUG] [EnsureUser    ] [3fd6e618] uid=1499951656 uname=ahmadhassanbted season=2
+[17:24:44.456] [DEBUG] [AdjustPts     ] [3fd6e618] uid=1499951656 delta=-10
+[17:24:44.458] [INFO ] [PlaceBet      ] [3fd6e618] uid=1499951656 bet 10 on [a]Yes in bet#13. Remaining=10
+[17:24:45.020] [DEBUG] [ChatPayload   ] [38dda463] ACTION START
+[17:24:45.021] [DEBUG] [EnsureUser    ] [38dda463] uid=1499951656 uname=ahmadhassanbted season=2
+[17:24:45.022] [DEBUG] [ChatPayload   ] [38dda463] uid=1499951656 rank=Wood peakRank=Wood pts=10
+[17:24:54.452] [DEBUG] [ChatPayload   ] [0348c788] ACTION START
+[17:24:54.456] [DEBUG] [EnsureUser    ] [0348c788] uid=1499951656 uname=ahmadhassanbted season=2
+[17:24:54.456] [DEBUG] [ChatPayload   ] [0348c788] uid=1499951656 rank=Wood peakRank=Wood pts=10
+[17:24:54] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[17:24:54.706] [INFO ] [LockBet       ] [fd36256a] ACTION START
+[17:24:54.940] [INFO ] [LockBet       ] [fd36256a] Bet locked.
+[17:24:55.588] [DEBUG] [ChatPayload   ] [9c7e03aa] ACTION START
+[17:24:55.601] [DEBUG] [EnsureUser    ] [9c7e03aa] uid=1499951656 uname=ahmadhassanbted season=2
+[17:24:55.601] [DEBUG] [ChatPayload   ] [9c7e03aa] uid=1499951656 rank=Wood peakRank=Wood pts=10
+[17:24:56.908] [INFO ] [WatchTime     ] [d0ce66c9] ACTION START
+[17:24:56.910] [INFO ] [WatchTime     ] [d0ce66c9] Active viewers detected: 1
+[17:24:57.105] [DEBUG] [EnsureUser    ] [d0ce66c9] uid=1499951656 uname=ahmadhassanbted season=2
+[17:24:57.109] [INFO ] [WatchTime     ] [d0ce66c9] Awarded 1pt to 1/1 active viewers.
+[17:25:05.735] [DEBUG] [ChatPayload   ] [13fbf0b7] ACTION START
+[17:25:05.748] [DEBUG] [EnsureUser    ] [13fbf0b7] uid=1499951656 uname=ahmadhassanbted season=2
+[17:25:05.749] [DEBUG] [ChatPayload   ] [13fbf0b7] uid=1499951656 rank=Wood peakRank=Wood pts=11
+[17:25:06] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[17:25:06.122] [INFO ] [ResolveBet    ] [b835af5b] ACTION START
+[17:25:06.327] [INFO ] [ResolveBet    ] [b835af5b] Resolving bet#13 winner=[a]Yes
+[17:25:06.334] [INFO ] [ResolveBet    ] [b835af5b] Pre-payout snapshot: 1 users recorded.
+[17:25:06.337] [DEBUG] [AdjustPts     ] [b835af5b] uid=1499951656 delta=+20
+[17:25:06.337] [INFO ] [ResolveBet    ] [b835af5b] Winner uid=1499951656 uname=ahmadhassanbted payout=20
+[17:25:06.402] [DEBUG] [RecalcRank    ] [b835af5b] uid=1499951656 pts=31 old=0(Wood) new=0(Wood) delta=0
+[17:25:06.541] [INFO ] [ResolveBet    ] [b835af5b] Bet#13 resolved. Winners=1 Losers=0 RankChanges=1
+[17:25:07.250] [DEBUG] [ChatPayload   ] [c053cb42] ACTION START
+[17:25:07.268] [DEBUG] [EnsureUser    ] [c053cb42] uid=1499951656 uname=ahmadhassanbted season=2
+[17:25:07.268] [DEBUG] [ChatPayload   ] [c053cb42] uid=1499951656 rank=Wood peakRank=Wood pts=31
+[17:25:30.309] [INFO ] [WatchTime     ] [72f4595f] ACTION START
+[17:25:30.314] [INFO ] [WatchTime     ] [72f4595f] No active viewers found (users arg is null or empty). Skipping.
+[17:25:56.885] [INFO ] [WatchTime     ] [2609654e] ACTION START
+[17:25:56.886] [INFO ] [WatchTime     ] [2609654e] Active viewers detected: 1
+[17:25:56.890] [DEBUG] [EnsureUser    ] [2609654e] uid=1499951656 uname=ahmadhassanbted season=2
+[17:25:56.951] [INFO ] [WatchTime     ] [2609654e] Awarded 1pt to 1/1 active viewers.
+[17:26:30.905] [INFO ] [WatchTime     ] [4fecf35c] ACTION START
+[17:26:30.906] [INFO ] [WatchTime     ] [4fecf35c] No active viewers found (users arg is null or empty). Skipping.
+[17:26:57.920] [INFO ] [WatchTime     ] [ad64b6f9] ACTION START
+[17:26:57.921] [INFO ] [WatchTime     ] [ad64b6f9] Active viewers detected: 1
+[17:26:57.921] [DEBUG] [EnsureUser    ] [ad64b6f9] uid=1499951656 uname=ahmadhassanbted season=2
+[17:26:57.922] [INFO ] [WatchTime     ] [ad64b6f9] Awarded 1pt to 1/1 active viewers.
+[17:27:31.549] [INFO ] [WatchTime     ] [e3487d11] ACTION START
+[17:27:31.550] [INFO ] [WatchTime     ] [e3487d11] No active viewers found (users arg is null or empty). Skipping.
+[17:27:57.424] [INFO ] [WatchTime     ] [8c24c91b] ACTION START
+[17:27:57.425] [INFO ] [WatchTime     ] [8c24c91b] Active viewers detected: 1
+[17:27:57.426] [DEBUG] [EnsureUser    ] [8c24c91b] uid=1499951656 uname=ahmadhassanbted season=2
+[17:27:57.426] [INFO ] [WatchTime     ] [8c24c91b] Awarded 1pt to 1/1 active viewers.
+[17:28:32.242] [INFO ] [WatchTime     ] [59309153] ACTION START
+[17:28:32.244] [INFO ] [WatchTime     ] [59309153] No active viewers found (users arg is null or empty). Skipping.
+[17:28:57.270] [INFO ] [WatchTime     ] [301110b2] ACTION START
+[17:28:57.272] [INFO ] [WatchTime     ] [301110b2] Active viewers detected: 1
+[17:28:57.274] [DEBUG] [EnsureUser    ] [301110b2] uid=1499951656 uname=ahmadhassanbted season=2
+[17:28:57.278] [INFO ] [WatchTime     ] [301110b2] Awarded 1pt to 1/1 active viewers.
+[17:29:32.843] [INFO ] [WatchTime     ] [f1815847] ACTION START
+[17:29:32.844] [INFO ] [WatchTime     ] [f1815847] No active viewers found (users arg is null or empty). Skipping.
+[17:29:57.163] [INFO ] [WatchTime     ] [2bcc3f31] ACTION START
+[17:29:57.164] [INFO ] [WatchTime     ] [2bcc3f31] Active viewers detected: 1
+[17:29:57.164] [DEBUG] [EnsureUser    ] [2bcc3f31] uid=1499951656 uname=ahmadhassanbted season=2
+[17:29:57.165] [INFO ] [WatchTime     ] [2bcc3f31] Awarded 1pt to 1/1 active viewers.
+[17:30:33.454] [INFO ] [WatchTime     ] [eeb68196] ACTION START
+[17:30:33.454] [INFO ] [WatchTime     ] [eeb68196] No active viewers found (users arg is null or empty). Skipping.
+[17:30:56.919] [INFO ] [WatchTime     ] [4f91358d] ACTION START
+[17:30:56.921] [INFO ] [WatchTime     ] [4f91358d] Active viewers detected: 1
+[17:30:56.926] [DEBUG] [EnsureUser    ] [4f91358d] uid=1499951656 uname=ahmadhassanbted season=2
+[17:30:56.930] [INFO ] [WatchTime     ] [4f91358d] Awarded 1pt to 1/1 active viewers.
+[17:31:34.058] [INFO ] [WatchTime     ] [2f49b8f9] ACTION START
+[17:31:34.058] [INFO ] [WatchTime     ] [2f49b8f9] No active viewers found (users arg is null or empty). Skipping.
+[17:31:57.059] [INFO ] [WatchTime     ] [40bb557c] ACTION START
+[17:31:57.060] [INFO ] [WatchTime     ] [40bb557c] Active viewers detected: 1
+[17:31:57.061] [DEBUG] [EnsureUser    ] [40bb557c] uid=1499951656 uname=ahmadhassanbted season=2
+[17:31:57.062] [INFO ] [WatchTime     ] [40bb557c] Awarded 1pt to 1/1 active viewers.
+[17:32:34.693] [INFO ] [WatchTime     ] [27209b3b] ACTION START
+[17:32:34.694] [INFO ] [WatchTime     ] [27209b3b] No active viewers found (users arg is null or empty). Skipping.
+[17:32:57.752] [INFO ] [WatchTime     ] [bea7f87f] ACTION START
+[17:32:57.753] [INFO ] [WatchTime     ] [bea7f87f] Active viewers detected: 1
+[17:32:57.754] [DEBUG] [EnsureUser    ] [bea7f87f] uid=1499951656 uname=ahmadhassanbted season=2
+[17:32:57.755] [INFO ] [WatchTime     ] [bea7f87f] Awarded 1pt to 1/1 active viewers.
+[17:33:35.354] [INFO ] [WatchTime     ] [0481c07b] ACTION START
+[17:33:35.355] [INFO ] [WatchTime     ] [0481c07b] No active viewers found (users arg is null or empty). Skipping.
+[17:34:00.581] [INFO ] [WatchTime     ] [f62ac00a] ACTION START
+[17:34:00.582] [INFO ] [WatchTime     ] [f62ac00a] Active viewers detected: 1
+[17:34:00.583] [DEBUG] [EnsureUser    ] [f62ac00a] uid=1499951656 uname=ahmadhassanbted season=2
+[17:34:00.583] [INFO ] [WatchTime     ] [f62ac00a] Awarded 1pt to 1/1 active viewers.
+[17:34:35.981] [INFO ] [WatchTime     ] [bf7ec0f8] ACTION START
+[17:34:35.981] [INFO ] [WatchTime     ] [bf7ec0f8] No active viewers found (users arg is null or empty). Skipping.
+[17:34:56.709] [INFO ] [WatchTime     ] [26a01449] ACTION START
+[17:34:56.710] [INFO ] [WatchTime     ] [26a01449] Active viewers detected: 1
+[17:34:56.743] [DEBUG] [EnsureUser    ] [26a01449] uid=1499951656 uname=ahmadhassanbted season=2
+[17:34:56.743] [INFO ] [WatchTime     ] [26a01449] Awarded 1pt to 1/1 active viewers.
+[17:35:36.631] [INFO ] [WatchTime     ] [e55241e2] ACTION START
+[17:35:36.631] [INFO ] [WatchTime     ] [e55241e2] No active viewers found (users arg is null or empty). Skipping.
+[17:35:56.807] [INFO ] [WatchTime     ] [c45d4c84] ACTION START
+[17:35:56.808] [INFO ] [WatchTime     ] [c45d4c84] Active viewers detected: 1
+[17:35:56.809] [DEBUG] [EnsureUser    ] [c45d4c84] uid=1499951656 uname=ahmadhassanbted season=2
+[17:35:56.809] [INFO ] [WatchTime     ] [c45d4c84] Awarded 1pt to 1/1 active viewers.
+[17:36:37.196] [INFO ] [WatchTime     ] [bf986ef3] ACTION START
+[17:36:37.196] [INFO ] [WatchTime     ] [bf986ef3] No active viewers found (users arg is null or empty). Skipping.
+[17:36:57.538] [INFO ] [WatchTime     ] [2df3ce20] ACTION START
+[17:36:57.539] [INFO ] [WatchTime     ] [2df3ce20] Active viewers detected: 1
+[17:36:57.540] [DEBUG] [EnsureUser    ] [2df3ce20] uid=1499951656 uname=ahmadhassanbted season=2
+[17:36:57.541] [INFO ] [WatchTime     ] [2df3ce20] Awarded 1pt to 1/1 active viewers.
+[17:37:29] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[17:37:29.049] [INFO ] [EternalCheck  ] [788b8ace] ACTION START
+[17:37:29.357] [INFO ] [EternalCheck  ] [788b8ace] Eternal candidates: 0
+[17:37:29.373] [INFO ] [EternalCheck  ] [788b8ace] ACTION COMPLETE
+[17:37:37.847] [INFO ] [WatchTime     ] [0f72a23d] ACTION START
+[17:37:37.848] [INFO ] [WatchTime     ] [0f72a23d] No active viewers found (users arg is null or empty). Skipping.
+[17:37:57.933] [INFO ] [WatchTime     ] [94f3de46] ACTION START
+[17:37:57.934] [INFO ] [WatchTime     ] [94f3de46] Active viewers detected: 1
+[17:37:57.935] [DEBUG] [EnsureUser    ] [94f3de46] uid=1499951656 uname=ahmadhassanbted season=2
+[17:37:57.997] [INFO ] [WatchTime     ] [94f3de46] Awarded 1pt to 1/1 active viewers.
+[17:38:38.423] [INFO ] [WatchTime     ] [d4d9d816] ACTION START
+[17:38:38.424] [INFO ] [WatchTime     ] [d4d9d816] No active viewers found (users arg is null or empty). Skipping.
+[17:38:57.379] [INFO ] [WatchTime     ] [0affd0c0] ACTION START
+[17:38:57.379] [INFO ] [WatchTime     ] [0affd0c0] Active viewers detected: 1
+[17:38:57.380] [DEBUG] [EnsureUser    ] [0affd0c0] uid=1499951656 uname=ahmadhassanbted season=2
+[17:38:57.380] [INFO ] [WatchTime     ] [0affd0c0] Awarded 1pt to 1/1 active viewers.
+[17:39:39.025] [INFO ] [WatchTime     ] [dc860b48] ACTION START
+[17:39:39.025] [INFO ] [WatchTime     ] [dc860b48] No active viewers found (users arg is null or empty). Skipping.
+[17:39:56.832] [INFO ] [WatchTime     ] [8fee817f] ACTION START
+[17:39:56.836] [INFO ] [WatchTime     ] [8fee817f] Active viewers detected: 1
+[17:39:56.865] [DEBUG] [EnsureUser    ] [8fee817f] uid=1499951656 uname=ahmadhassanbted season=2
+[17:39:56.866] [INFO ] [WatchTime     ] [8fee817f] Awarded 1pt to 1/1 active viewers.
+[17:40:39.635] [INFO ] [WatchTime     ] [032cc563] ACTION START
+[17:40:39.636] [INFO ] [WatchTime     ] [032cc563] No active viewers found (users arg is null or empty). Skipping.
+[17:40:56.854] [INFO ] [WatchTime     ] [6e91b07b] ACTION START
+[17:40:56.855] [INFO ] [WatchTime     ] [6e91b07b] Active viewers detected: 1
+[17:40:56.856] [DEBUG] [EnsureUser    ] [6e91b07b] uid=1499951656 uname=ahmadhassanbted season=2
+[17:40:56.857] [INFO ] [WatchTime     ] [6e91b07b] Awarded 1pt to 1/1 active viewers.

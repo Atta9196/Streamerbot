@@ -1,0 +1,907 @@
+[02:04:00.843] [INFO ] [WatchTime     ] [75511be4] ACTION START
+[02:04:00.849] [INFO ] [WatchTime     ] [75511be4] Awarded 1pt to 0 viewers.
+[02:05:00.854] [INFO ] [WatchTime     ] [a1dbf32b] ACTION START
+[02:05:00.856] [INFO ] [WatchTime     ] [a1dbf32b] Awarded 1pt to 0 viewers.
+[02:06:00.856] [INFO ] [WatchTime     ] [989dd7d6] ACTION START
+[02:06:00.858] [INFO ] [WatchTime     ] [989dd7d6] Awarded 1pt to 0 viewers.
+[02:07:00.856] [INFO ] [WatchTime     ] [ef508da2] ACTION START
+[02:07:00.859] [INFO ] [WatchTime     ] [ef508da2] Awarded 1pt to 0 viewers.
+[02:07:25.845] [DEBUG] [ChatPayload   ] [660c28a8] ACTION START
+[02:07:25.860] [DEBUG] [EnsureUser    ] [660c28a8] uid=1499951656 uname=ahmadhassanbted season=1
+[02:07:25.861] [DEBUG] [ChatPayload   ] [660c28a8] uid=1499951656 rank=Wood peakRank=Wood pts=1
+[02:07:25.927] [INFO ] [Balance       ] [f2de5188] ACTION START
+[02:07:25.938] [DEBUG] [EnsureUser    ] [f2de5188] uid=1499951656 uname=ahmadhassanbted season=1
+[02:07:26.921] [INFO ] [Balance       ] [f2de5188] uid=1499951656 pts=1 rank=Wood
+[02:07:26.944] [DEBUG] [ChatPayload   ] [85f21f6c] ACTION START
+[02:07:26.946] [DEBUG] [EnsureUser    ] [85f21f6c] uid=1499951656 uname=ahmadhassanbted season=1
+[02:07:26.946] [DEBUG] [ChatPayload   ] [85f21f6c] uid=1499951656 rank=Wood peakRank=Wood pts=1
+[02:08:21.585] [INFO ] [WatchTime     ] [31858c40] ACTION START
+[02:08:21.600] [INFO ] [WatchTime     ] [31858c40] Awarded 1pt to 0 viewers.
+[02:08:34.218] [DEBUG] [ChatPayload   ] [5298448f] ACTION START
+[02:08:34.219] [DEBUG] [EnsureUser    ] [5298448f] uid=1499951656 uname=ahmadhassanbted season=1
+[02:08:34.220] [DEBUG] [ChatPayload   ] [5298448f] uid=1499951656 rank=Wood peakRank=Wood pts=1
+[02:08:34.264] [INFO ] [Balance       ] [a138986d] ACTION START
+[02:08:34.265] [DEBUG] [EnsureUser    ] [a138986d] uid=1499951656 uname=ahmadhassanbted season=1
+[02:08:35.151] [INFO ] [Balance       ] [a138986d] uid=1499951656 pts=1 rank=Wood
+[02:08:35.174] [DEBUG] [ChatPayload   ] [4697a9e6] ACTION START
+[02:08:35.175] [DEBUG] [EnsureUser    ] [4697a9e6] uid=1499951656 uname=ahmadhassanbted season=1
+[02:08:35.176] [DEBUG] [ChatPayload   ] [4697a9e6] uid=1499951656 rank=Wood peakRank=Wood pts=1
+[02:08:46.819] [DEBUG] [ChatPayload   ] [def9cd03] ACTION START
+[02:08:46.826] [DEBUG] [EnsureUser    ] [def9cd03] uid=1499951656 uname=ahmadhassanbted season=1
+[02:08:46.827] [DEBUG] [ChatPayload   ] [def9cd03] uid=1499951656 rank=Wood peakRank=Wood pts=1
+[02:08:46.867] [INFO ] [Balance       ] [6bf0832f] ACTION START
+[02:08:46.874] [DEBUG] [EnsureUser    ] [6bf0832f] uid=1499951656 uname=ahmadhassanbted season=1
+[02:08:47.270] [INFO ] [Balance       ] [6bf0832f] uid=1499951656 pts=1 rank=Wood
+[02:08:47.293] [DEBUG] [ChatPayload   ] [9dabb43c] ACTION START
+[02:08:47.294] [DEBUG] [EnsureUser    ] [9dabb43c] uid=1499951656 uname=ahmadhassanbted season=1
+[02:08:47.295] [DEBUG] [ChatPayload   ] [9dabb43c] uid=1499951656 rank=Wood peakRank=Wood pts=1
+[02:09:21.596] [INFO ] [WatchTime     ] [f28f82c9] ACTION START
+[02:09:21.617] [INFO ] [WatchTime     ] [f28f82c9] Awarded 1pt to 0 viewers.
+[02:10:21.556] [INFO ] [WatchTime     ] [2a28d007] ACTION START
+[02:10:21.558] [INFO ] [WatchTime     ] [2a28d007] Awarded 1pt to 0 viewers.
+[02:11:21.584] [INFO ] [WatchTime     ] [1ed02403] ACTION START
+[02:11:21.587] [INFO ] [WatchTime     ] [1ed02403] Awarded 1pt to 0 viewers.
+[02:12:37] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[02:12:37.588] [INFO ] [EternalCheck  ] [f04dc49c] ACTION START
+[02:12:37.793] [INFO ] [EternalCheck  ] [f04dc49c] Eternal candidates: 0
+[02:12:37.806] [INFO ] [EternalCheck  ] [f04dc49c] ACTION COMPLETE
+[02:12:49.627] [DEBUG] [ChatPayload   ] [b2b13449] ACTION START
+[02:12:49.633] [DEBUG] [EnsureUser    ] [b2b13449] uid=1499951656 uname=ahmadhassanbted season=1
+[02:12:49.641] [DEBUG] [ChatPayload   ] [b2b13449] uid=1499951656 rank=Wood peakRank=Wood pts=1
+[02:12:49.677] [INFO ] [Balance       ] [127e5bd9] ACTION START
+[02:12:49.685] [DEBUG] [EnsureUser    ] [127e5bd9] uid=1499951656 uname=ahmadhassanbted season=1
+[02:12:50.550] [INFO ] [Balance       ] [127e5bd9] uid=1499951656 pts=1 rank=Wood
+[02:12:50.578] [DEBUG] [ChatPayload   ] [4ca267c7] ACTION START
+[02:12:50.579] [DEBUG] [EnsureUser    ] [4ca267c7] uid=1499951656 uname=ahmadhassanbted season=1
+[02:12:50.580] [DEBUG] [ChatPayload   ] [4ca267c7] uid=1499951656 rank=Wood peakRank=Wood pts=1
+[02:13:06] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[02:13:06.761] [INFO ] [WatchTime     ] [87deac1d] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:13:06.965] [INFO ] [WatchTime     ] [87deac1d] FORCED 1pt to 1 users.
+[02:14:06.968] [INFO ] [WatchTime     ] [3af6647e] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:14:06.971] [INFO ] [WatchTime     ] [3af6647e] FORCED 1pt to 1 users.
+[02:14:13.896] [DEBUG] [ChatPayload   ] [edda6659] ACTION START
+[02:14:13.912] [DEBUG] [EnsureUser    ] [edda6659] uid=1499951656 uname=ahmadhassanbted season=1
+[02:14:13.913] [DEBUG] [ChatPayload   ] [edda6659] uid=1499951656 rank=Wood peakRank=Wood pts=3
+[02:14:13.973] [INFO ] [Balance       ] [2510f3d7] ACTION START
+[02:14:13.988] [DEBUG] [EnsureUser    ] [2510f3d7] uid=1499951656 uname=ahmadhassanbted season=1
+[02:14:14.395] [INFO ] [Balance       ] [2510f3d7] uid=1499951656 pts=3 rank=Wood
+[02:14:14.421] [DEBUG] [ChatPayload   ] [e7214a10] ACTION START
+[02:14:14.423] [DEBUG] [EnsureUser    ] [e7214a10] uid=1499951656 uname=ahmadhassanbted season=1
+[02:14:14.423] [DEBUG] [ChatPayload   ] [e7214a10] uid=1499951656 rank=Wood peakRank=Wood pts=3
+[02:15:07.601] [INFO ] [WatchTime     ] [7642c26d] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:15:07.605] [INFO ] [WatchTime     ] [7642c26d] FORCED 1pt to 1 users.
+[02:16:08.191] [INFO ] [WatchTime     ] [b28ad1b6] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:16:08.199] [INFO ] [WatchTime     ] [b28ad1b6] FORCED 1pt to 1 users.
+[02:17:08] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[02:17:08.979] [INFO ] [WatchTime     ] [14ab6206] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:17:09.340] [INFO ] [WatchTime     ] [14ab6206] FORCED 1pt to 1 users.
+[02:18:09.139] [INFO ] [WatchTime     ] [b23c443d] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:18:09.144] [INFO ] [WatchTime     ] [b23c443d] FORCED 1pt to 1 users.
+[02:19:09.688] [INFO ] [WatchTime     ] [39925902] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:19:09.692] [INFO ] [WatchTime     ] [39925902] FORCED 1pt to 1 users.
+[02:20:10.289] [INFO ] [WatchTime     ] [f04a8de9] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:20:10.291] [INFO ] [WatchTime     ] [f04a8de9] FORCED 1pt to 1 users.
+[02:21:10.916] [INFO ] [WatchTime     ] [87b2b928] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:21:10.917] [INFO ] [WatchTime     ] [87b2b928] FORCED 1pt to 1 users.
+[02:22:11.480] [INFO ] [WatchTime     ] [750adc5b] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:22:11.483] [INFO ] [WatchTime     ] [750adc5b] FORCED 1pt to 1 users.
+[02:23:12.061] [INFO ] [WatchTime     ] [43757e56] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:23:12.068] [INFO ] [WatchTime     ] [43757e56] FORCED 1pt to 1 users.
+[02:24:12.633] [INFO ] [WatchTime     ] [bcb1dc13] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:24:12.634] [INFO ] [WatchTime     ] [bcb1dc13] FORCED 1pt to 1 users.
+[02:25:13.161] [INFO ] [WatchTime     ] [7dc40416] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:25:13.167] [INFO ] [WatchTime     ] [7dc40416] FORCED 1pt to 1 users.
+[02:26:13.696] [INFO ] [WatchTime     ] [b9154f7d] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:26:13.703] [INFO ] [WatchTime     ] [b9154f7d] FORCED 1pt to 1 users.
+[02:27:14.186] [INFO ] [WatchTime     ] [1aa65313] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:27:14.189] [INFO ] [WatchTime     ] [1aa65313] FORCED 1pt to 1 users.
+[02:27:37.437] [INFO ] [EternalCheck  ] [489e33b4] ACTION START
+[02:27:37.461] [INFO ] [EternalCheck  ] [489e33b4] Eternal candidates: 0
+[02:27:37.462] [INFO ] [EternalCheck  ] [489e33b4] ACTION COMPLETE
+[02:28:14.834] [INFO ] [WatchTime     ] [9334bd33] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:28:14.836] [INFO ] [WatchTime     ] [9334bd33] FORCED 1pt to 1 users.
+[02:29:15.467] [INFO ] [WatchTime     ] [f8a1ed85] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:29:15.469] [INFO ] [WatchTime     ] [f8a1ed85] FORCED 1pt to 1 users.
+[02:30:16.094] [INFO ] [WatchTime     ] [13b406d3] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:30:16.095] [INFO ] [WatchTime     ] [13b406d3] FORCED 1pt to 1 users.
+[02:31:16.667] [INFO ] [WatchTime     ] [9c010871] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:31:16.669] [INFO ] [WatchTime     ] [9c010871] FORCED 1pt to 1 users.
+[02:32:17.233] [INFO ] [WatchTime     ] [14098a87] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:32:17.245] [INFO ] [WatchTime     ] [14098a87] FORCED 1pt to 1 users.
+[02:33:17.776] [INFO ] [WatchTime     ] [e6dd9268] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:33:17.783] [INFO ] [WatchTime     ] [e6dd9268] FORCED 1pt to 1 users.
+[02:34:18.280] [INFO ] [WatchTime     ] [9b950435] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:34:18.281] [INFO ] [WatchTime     ] [9b950435] FORCED 1pt to 1 users.
+[02:35:18.769] [INFO ] [WatchTime     ] [8820ebaf] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:35:18.772] [INFO ] [WatchTime     ] [8820ebaf] FORCED 1pt to 1 users.
+[02:36:19.250] [INFO ] [WatchTime     ] [b7de61b9] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:36:19.256] [INFO ] [WatchTime     ] [b7de61b9] FORCED 1pt to 1 users.
+[02:37:19.657] [INFO ] [WatchTime     ] [6c72bf0e] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:37:19.658] [INFO ] [WatchTime     ] [6c72bf0e] FORCED 1pt to 1 users.
+[02:38:20.109] [INFO ] [WatchTime     ] [c495ab84] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:38:20.116] [INFO ] [WatchTime     ] [c495ab84] FORCED 1pt to 1 users.
+[02:39:20.588] [INFO ] [WatchTime     ] [4822b491] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:39:20.590] [INFO ] [WatchTime     ] [4822b491] FORCED 1pt to 1 users.
+[02:40:21.057] [INFO ] [WatchTime     ] [3db9e01e] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:40:21.059] [INFO ] [WatchTime     ] [3db9e01e] FORCED 1pt to 1 users.
+[02:41:21.549] [INFO ] [WatchTime     ] [7868391d] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:41:21.550] [INFO ] [WatchTime     ] [7868391d] FORCED 1pt to 1 users.
+[02:42:22.039] [INFO ] [WatchTime     ] [ae9d0b18] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:42:22.042] [INFO ] [WatchTime     ] [ae9d0b18] FORCED 1pt to 1 users.
+[02:42:38.158] [INFO ] [EternalCheck  ] [367c4541] ACTION START
+[02:42:38.180] [INFO ] [EternalCheck  ] [367c4541] Eternal candidates: 0
+[02:42:38.181] [INFO ] [EternalCheck  ] [367c4541] ACTION COMPLETE
+[02:43:22.476] [INFO ] [WatchTime     ] [7c9b82d8] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:43:22.482] [INFO ] [WatchTime     ] [7c9b82d8] FORCED 1pt to 1 users.
+[02:44:22.963] [INFO ] [WatchTime     ] [12cdd8e2] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:44:22.964] [INFO ] [WatchTime     ] [12cdd8e2] FORCED 1pt to 1 users.
+[02:45:23.454] [INFO ] [WatchTime     ] [4a8cad90] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:45:23.463] [INFO ] [WatchTime     ] [4a8cad90] FORCED 1pt to 1 users.
+[02:46:24.044] [INFO ] [WatchTime     ] [6b62e499] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:46:24.051] [INFO ] [WatchTime     ] [6b62e499] FORCED 1pt to 1 users.
+[02:47:24.586] [INFO ] [WatchTime     ] [2f5e122b] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:47:24.587] [INFO ] [WatchTime     ] [2f5e122b] FORCED 1pt to 1 users.
+[02:48:25.075] [INFO ] [WatchTime     ] [8f92e5bd] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:48:25.076] [INFO ] [WatchTime     ] [8f92e5bd] FORCED 1pt to 1 users.
+[02:49:25.536] [INFO ] [WatchTime     ] [718f5f99] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:49:25.539] [INFO ] [WatchTime     ] [718f5f99] FORCED 1pt to 1 users.
+[02:50:26.099] [INFO ] [WatchTime     ] [d3add153] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:50:26.105] [INFO ] [WatchTime     ] [d3add153] FORCED 1pt to 1 users.
+[02:51:26.700] [INFO ] [WatchTime     ] [c7735335] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:51:26.709] [INFO ] [WatchTime     ] [c7735335] FORCED 1pt to 1 users.
+[02:52:27.395] [INFO ] [WatchTime     ] [79a22f6c] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:52:27.397] [INFO ] [WatchTime     ] [79a22f6c] FORCED 1pt to 1 users.
+[02:53:27.935] [INFO ] [WatchTime     ] [ecedfea2] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:53:27.939] [INFO ] [WatchTime     ] [ecedfea2] FORCED 1pt to 1 users.
+[02:54:28.478] [INFO ] [WatchTime     ] [4b9d322e] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:54:28.481] [INFO ] [WatchTime     ] [4b9d322e] FORCED 1pt to 1 users.
+[02:55:29.022] [INFO ] [WatchTime     ] [97fbe060] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:55:29.024] [INFO ] [WatchTime     ] [97fbe060] FORCED 1pt to 1 users.
+[02:56:29.567] [INFO ] [WatchTime     ] [bf039db0] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:56:29.569] [INFO ] [WatchTime     ] [bf039db0] FORCED 1pt to 1 users.
+[02:57:30.092] [INFO ] [WatchTime     ] [ed849c20] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:57:30.099] [INFO ] [WatchTime     ] [ed849c20] FORCED 1pt to 1 users.
+[02:57:39.154] [INFO ] [EternalCheck  ] [228f9cb9] ACTION START
+[02:57:39.179] [INFO ] [EternalCheck  ] [228f9cb9] Eternal candidates: 0
+[02:57:39.180] [INFO ] [EternalCheck  ] [228f9cb9] ACTION COMPLETE
+[02:58:30.728] [INFO ] [WatchTime     ] [35d630ad] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:58:30.738] [INFO ] [WatchTime     ] [35d630ad] FORCED 1pt to 1 users.
+[02:59:31.216] [INFO ] [WatchTime     ] [79704f83] ACTION START (FORCED OFFLINE OVERRIDE)
+[02:59:31.223] [INFO ] [WatchTime     ] [79704f83] FORCED 1pt to 1 users.
+[03:00:31.781] [INFO ] [WatchTime     ] [a671c402] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:00:31.789] [INFO ] [WatchTime     ] [a671c402] FORCED 1pt to 1 users.
+[03:01:32.437] [INFO ] [WatchTime     ] [f1ba8fbd] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:01:32.439] [INFO ] [WatchTime     ] [f1ba8fbd] FORCED 1pt to 1 users.
+[03:02:33.075] [INFO ] [WatchTime     ] [ad9da0e3] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:02:33.084] [INFO ] [WatchTime     ] [ad9da0e3] FORCED 1pt to 1 users.
+[03:03:33.677] [INFO ] [WatchTime     ] [954cac69] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:03:33.685] [INFO ] [WatchTime     ] [954cac69] FORCED 1pt to 1 users.
+[03:04:34.283] [INFO ] [WatchTime     ] [a77c6c86] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:04:34.284] [INFO ] [WatchTime     ] [a77c6c86] FORCED 1pt to 1 users.
+[03:05:34.846] [INFO ] [WatchTime     ] [df0b5f72] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:05:34.847] [INFO ] [WatchTime     ] [df0b5f72] FORCED 1pt to 1 users.
+[03:06:35.407] [INFO ] [WatchTime     ] [0cbd3923] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:06:35.413] [INFO ] [WatchTime     ] [0cbd3923] FORCED 1pt to 1 users.
+[03:07:35.942] [INFO ] [WatchTime     ] [338451f7] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:07:35.944] [INFO ] [WatchTime     ] [338451f7] FORCED 1pt to 1 users.
+[03:08:36.588] [INFO ] [WatchTime     ] [7d21bf96] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:08:36.596] [INFO ] [WatchTime     ] [7d21bf96] FORCED 1pt to 1 users.
+[03:09:37.119] [INFO ] [WatchTime     ] [831e5d6e] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:09:37.126] [INFO ] [WatchTime     ] [831e5d6e] FORCED 1pt to 1 users.
+[03:10:37.718] [INFO ] [WatchTime     ] [124c301c] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:10:37.720] [INFO ] [WatchTime     ] [124c301c] FORCED 1pt to 1 users.
+[03:11:38.253] [INFO ] [WatchTime     ] [ecf11905] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:11:38.255] [INFO ] [WatchTime     ] [ecf11905] FORCED 1pt to 1 users.
+[03:12:38.856] [INFO ] [WatchTime     ] [1c8fb54a] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:12:38.859] [INFO ] [WatchTime     ] [1c8fb54a] FORCED 1pt to 1 users.
+[03:12:39.871] [INFO ] [EternalCheck  ] [39f8c5e2] ACTION START
+[03:12:39.918] [INFO ] [EternalCheck  ] [39f8c5e2] Eternal candidates: 0
+[03:12:39.919] [INFO ] [EternalCheck  ] [39f8c5e2] ACTION COMPLETE
+[03:13:39.374] [INFO ] [WatchTime     ] [acd0fed0] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:13:39.382] [INFO ] [WatchTime     ] [acd0fed0] FORCED 1pt to 1 users.
+[03:14:39.999] [INFO ] [WatchTime     ] [a8f06d4e] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:14:40.010] [INFO ] [WatchTime     ] [a8f06d4e] FORCED 1pt to 1 users.
+[03:15:40.615] [INFO ] [WatchTime     ] [5b64f073] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:15:40.621] [INFO ] [WatchTime     ] [5b64f073] FORCED 1pt to 1 users.
+[03:16:41.331] [INFO ] [WatchTime     ] [84cdbd8c] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:16:41.333] [INFO ] [WatchTime     ] [84cdbd8c] FORCED 1pt to 1 users.
+[03:17:41.992] [INFO ] [WatchTime     ] [162b98ba] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:17:41.993] [INFO ] [WatchTime     ] [162b98ba] FORCED 1pt to 1 users.
+[03:18:42.720] [INFO ] [WatchTime     ] [e938126a] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:18:42.721] [INFO ] [WatchTime     ] [e938126a] FORCED 1pt to 1 users.
+[03:19:43.435] [INFO ] [WatchTime     ] [80bb532f] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:19:43.442] [INFO ] [WatchTime     ] [80bb532f] FORCED 1pt to 1 users.
+[03:20:44.098] [INFO ] [WatchTime     ] [213833d9] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:20:44.107] [INFO ] [WatchTime     ] [213833d9] FORCED 1pt to 1 users.
+[03:21:44.674] [INFO ] [WatchTime     ] [0a9f3ea8] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:21:44.683] [INFO ] [WatchTime     ] [0a9f3ea8] FORCED 1pt to 1 users.
+[03:22:45.212] [INFO ] [WatchTime     ] [f435c2bc] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:22:45.214] [INFO ] [WatchTime     ] [f435c2bc] FORCED 1pt to 1 users.
+[03:23:45.794] [INFO ] [WatchTime     ] [3409368d] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:23:45.800] [INFO ] [WatchTime     ] [3409368d] FORCED 1pt to 1 users.
+[03:24:46.302] [INFO ] [WatchTime     ] [784177a2] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:24:46.303] [INFO ] [WatchTime     ] [784177a2] FORCED 1pt to 1 users.
+[03:25:46.806] [INFO ] [WatchTime     ] [d3da2a09] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:25:46.810] [INFO ] [WatchTime     ] [d3da2a09] FORCED 1pt to 1 users.
+[03:26:47.329] [INFO ] [WatchTime     ] [ec11eae1] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:26:47.330] [INFO ] [WatchTime     ] [ec11eae1] FORCED 1pt to 1 users.
+[03:27:39.941] [INFO ] [EternalCheck  ] [4ee3f055] ACTION START
+[03:27:39.947] [INFO ] [EternalCheck  ] [4ee3f055] Eternal candidates: 0
+[03:27:39.948] [INFO ] [EternalCheck  ] [4ee3f055] ACTION COMPLETE
+[03:27:48.012] [INFO ] [WatchTime     ] [b1c8e10c] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:27:48.145] [INFO ] [WatchTime     ] [b1c8e10c] FORCED 1pt to 1 users.
+[03:28:48.578] [INFO ] [WatchTime     ] [f3f143de] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:28:48.590] [INFO ] [WatchTime     ] [f3f143de] FORCED 1pt to 1 users.
+[03:29:49.190] [INFO ] [WatchTime     ] [2b0e55de] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:29:49.196] [INFO ] [WatchTime     ] [2b0e55de] FORCED 1pt to 1 users.
+[03:30:49.740] [INFO ] [WatchTime     ] [8647ee7f] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:30:49.741] [INFO ] [WatchTime     ] [8647ee7f] FORCED 1pt to 1 users.
+[03:31:50.296] [INFO ] [WatchTime     ] [9d71b72e] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:31:50.297] [INFO ] [WatchTime     ] [9d71b72e] FORCED 1pt to 1 users.
+[03:32:36.277] [DEBUG] [ChatPayload   ] [1752aee9] ACTION START
+[03:32:36.325] [DEBUG] [EnsureUser    ] [1752aee9] uid=1499951656 uname=ahmadhassanbted season=1
+[03:32:36.345] [DEBUG] [ChatPayload   ] [1752aee9] uid=1499951656 rank=Wood peakRank=Wood pts=80
+[03:32:50.872] [INFO ] [WatchTime     ] [454e0382] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:32:50.875] [INFO ] [WatchTime     ] [454e0382] FORCED 1pt to 1 users.
+[03:33:35.704] [DEBUG] [ChatPayload   ] [a0256a38] ACTION START
+[03:33:35.712] [DEBUG] [EnsureUser    ] [a0256a38] uid=1499951656 uname=ahmadhassanbted season=1
+[03:33:35.712] [DEBUG] [ChatPayload   ] [a0256a38] uid=1499951656 rank=Wood peakRank=Wood pts=81
+[03:33:35.808] [INFO ] [Balance       ] [d33f9aca] ACTION START
+[03:33:35.831] [DEBUG] [EnsureUser    ] [d33f9aca] uid=1499951656 uname=ahmadhassanbted season=1
+[03:33:36.308] [DEBUG] [ChatPayload   ] [7dee2b25] ACTION START
+[03:33:36.310] [DEBUG] [EnsureUser    ] [7dee2b25] uid=1499951656 uname=ahmadhassanbted season=1
+[03:33:36.311] [DEBUG] [ChatPayload   ] [7dee2b25] uid=1499951656 rank=Wood peakRank=Wood pts=81
+[03:33:39.837] [INFO ] [Balance       ] [d33f9aca] uid=1499951656 pts=81 rank=Wood
+[03:33:39.872] [DEBUG] [ChatPayload   ] [0e870830] ACTION START
+[03:33:39.875] [DEBUG] [EnsureUser    ] [0e870830] uid=1499951656 uname=ahmadhassanbted season=1
+[03:33:39.876] [DEBUG] [ChatPayload   ] [0e870830] uid=1499951656 rank=Wood peakRank=Wood pts=81
+[03:33:51.437] [INFO ] [WatchTime     ] [e91e15ec] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:33:51.455] [INFO ] [WatchTime     ] [e91e15ec] FORCED 1pt to 1 users.
+[03:34:14.583] [DEBUG] [ChatPayload   ] [97f55c93] ACTION START
+[03:34:14.585] [DEBUG] [EnsureUser    ] [97f55c93] uid=1499951656 uname=ahmadhassanbted season=1
+[03:34:14.586] [DEBUG] [ChatPayload   ] [97f55c93] uid=1499951656 rank=Wood peakRank=Wood pts=82
+[03:34:14.665] [INFO ] [Balance       ] [69e5ce76] ACTION START
+[03:34:14.668] [DEBUG] [EnsureUser    ] [69e5ce76] uid=1499951656 uname=ahmadhassanbted season=1
+[03:34:14.924] [DEBUG] [ChatPayload   ] [4fbadd61] ACTION START
+[03:34:14.926] [DEBUG] [EnsureUser    ] [4fbadd61] uid=1499951656 uname=ahmadhassanbted season=1
+[03:34:14.927] [DEBUG] [ChatPayload   ] [4fbadd61] uid=1499951656 rank=Wood peakRank=Wood pts=82
+[03:34:15.067] [INFO ] [Balance       ] [69e5ce76] uid=1499951656 pts=82 rank=Wood
+[03:34:15.142] [DEBUG] [ChatPayload   ] [c3d89aef] ACTION START
+[03:34:15.151] [DEBUG] [EnsureUser    ] [c3d89aef] uid=1499951656 uname=ahmadhassanbted season=1
+[03:34:15.152] [DEBUG] [ChatPayload   ] [c3d89aef] uid=1499951656 rank=Wood peakRank=Wood pts=82
+[03:34:48.066] [DEBUG] [ChatPayload   ] [2b90062a] ACTION START
+[03:34:48.070] [DEBUG] [EnsureUser    ] [2b90062a] uid=1499951656 uname=ahmadhassanbted season=1
+[03:34:48.071] [DEBUG] [ChatPayload   ] [2b90062a] uid=1499951656 rank=Wood peakRank=Wood pts=82
+[03:34:48.505] [DEBUG] [ChatPayload   ] [6be5b1f0] ACTION START
+[03:34:48.509] [DEBUG] [EnsureUser    ] [6be5b1f0] uid=1499951656 uname=ahmadhassanbted season=1
+[03:34:48.511] [DEBUG] [ChatPayload   ] [6be5b1f0] uid=1499951656 rank=Wood peakRank=Wood pts=82
+[03:34:49] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[03:34:49.832] [INFO ] [OpenBet       ] [3316e324] ACTION START
+[03:34:50.266] [DEBUG] [ChatPayload   ] [aa98e81a] ACTION START
+[03:34:50.271] [DEBUG] [EnsureUser    ] [aa98e81a] uid=1499951656 uname=ahmadhassanbted season=1
+[03:34:50.271] [DEBUG] [ChatPayload   ] [aa98e81a] uid=1499951656 rank=Wood peakRank=Wood pts=82
+[03:34:52.001] [INFO ] [WatchTime     ] [726ed1db] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:34:52.011] [INFO ] [WatchTime     ] [726ed1db] FORCED 1pt to 1 users.
+[03:35:08.339] [DEBUG] [ChatPayload   ] [a5a53b23] ACTION START
+[03:35:08.341] [DEBUG] [EnsureUser    ] [a5a53b23] uid=1499951656 uname=ahmadhassanbted season=1
+[03:35:08.341] [DEBUG] [ChatPayload   ] [a5a53b23] uid=1499951656 rank=Wood peakRank=Wood pts=83
+[03:35:08.420] [INFO ] [OpenBet       ] [418e1e8b] ACTION START
+[03:35:08.641] [DEBUG] [ChatPayload   ] [e608bfdc] ACTION START
+[03:35:08.647] [DEBUG] [EnsureUser    ] [e608bfdc] uid=1499951656 uname=ahmadhassanbted season=1
+[03:35:08.648] [DEBUG] [ChatPayload   ] [e608bfdc] uid=1499951656 rank=Wood peakRank=Wood pts=83
+[03:35:08.856] [DEBUG] [ChatPayload   ] [adcce6fb] ACTION START
+[03:35:08.858] [DEBUG] [EnsureUser    ] [adcce6fb] uid=1499951656 uname=ahmadhassanbted season=1
+[03:35:08.858] [DEBUG] [ChatPayload   ] [adcce6fb] uid=1499951656 rank=Wood peakRank=Wood pts=83
+[03:35:45.456] [DEBUG] [ChatPayload   ] [5f3c3132] ACTION START
+[03:35:45.458] [DEBUG] [EnsureUser    ] [5f3c3132] uid=1499951656 uname=ahmadhassanbted season=1
+[03:35:45.460] [DEBUG] [ChatPayload   ] [5f3c3132] uid=1499951656 rank=Wood peakRank=Wood pts=83
+[03:35:45.532] [INFO ] [OpenBet       ] [baec70bd] ACTION START
+[03:35:45.752] [DEBUG] [ChatPayload   ] [e043e21b] ACTION START
+[03:35:45.754] [DEBUG] [EnsureUser    ] [e043e21b] uid=1499951656 uname=ahmadhassanbted season=1
+[03:35:45.755] [DEBUG] [ChatPayload   ] [e043e21b] uid=1499951656 rank=Wood peakRank=Wood pts=83
+[03:35:45.962] [DEBUG] [ChatPayload   ] [9b737491] ACTION START
+[03:35:45.964] [DEBUG] [EnsureUser    ] [9b737491] uid=1499951656 uname=ahmadhassanbted season=1
+[03:35:45.965] [DEBUG] [ChatPayload   ] [9b737491] uid=1499951656 rank=Wood peakRank=Wood pts=83
+[03:35:52.583] [INFO ] [WatchTime     ] [b78a1a7b] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:35:52.600] [INFO ] [WatchTime     ] [b78a1a7b] FORCED 1pt to 1 users.
+[03:36:53.155] [INFO ] [WatchTime     ] [2005cd99] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:36:53.156] [INFO ] [WatchTime     ] [2005cd99] FORCED 1pt to 1 users.
+[03:37:21.636] [DEBUG] [ChatPayload   ] [2d639a0f] ACTION START
+[03:37:21.644] [DEBUG] [EnsureUser    ] [2d639a0f] uid=1499951656 uname=ahmadhassanbted season=1
+[03:37:21.644] [DEBUG] [ChatPayload   ] [2d639a0f] uid=1499951656 rank=Wood peakRank=Wood pts=85
+[03:37:21.714] [INFO ] [OpenBet       ] [0031e33a] ACTION START
+[03:37:22.125] [DEBUG] [ChatPayload   ] [16418a9a] ACTION START
+[03:37:22.127] [DEBUG] [EnsureUser    ] [16418a9a] uid=1499951656 uname=ahmadhassanbted season=1
+[03:37:22.128] [DEBUG] [ChatPayload   ] [16418a9a] uid=1499951656 rank=Wood peakRank=Wood pts=85
+[03:37:22.240] [INFO ] [OpenBet       ] [0031e33a] Bet #2 opened: 'calcio' (inter vs )
+[03:37:22.675] [DEBUG] [ChatPayload   ] [e922aced] ACTION START
+[03:37:22.678] [DEBUG] [EnsureUser    ] [e922aced] uid=1499951656 uname=ahmadhassanbted season=1
+[03:37:22.679] [DEBUG] [ChatPayload   ] [e922aced] uid=1499951656 rank=Wood peakRank=Wood pts=85
+[03:37:50.173] [DEBUG] [ChatPayload   ] [81e266a5] ACTION START
+[03:37:50.176] [DEBUG] [EnsureUser    ] [81e266a5] uid=1499951656 uname=ahmadhassanbted season=1
+[03:37:50.177] [DEBUG] [ChatPayload   ] [81e266a5] uid=1499951656 rank=Wood peakRank=Wood pts=85
+[03:37:50.729] [DEBUG] [ChatPayload   ] [0ad3473a] ACTION START
+[03:37:50.738] [DEBUG] [EnsureUser    ] [0ad3473a] uid=1499951656 uname=ahmadhassanbted season=1
+[03:37:50.739] [DEBUG] [ChatPayload   ] [0ad3473a] uid=1499951656 rank=Wood peakRank=Wood pts=85
+[03:37:51] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[03:37:51.100] [INFO ] [ResolveBet    ] [f017463b] ACTION START
+[03:37:51.544] [DEBUG] [ChatPayload   ] [24b59018] ACTION START
+[03:37:51.552] [DEBUG] [EnsureUser    ] [24b59018] uid=1499951656 uname=ahmadhassanbted season=1
+[03:37:51.553] [DEBUG] [ChatPayload   ] [24b59018] uid=1499951656 rank=Wood peakRank=Wood pts=85
+[03:37:53.729] [INFO ] [WatchTime     ] [1d06d7b8] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:37:53.747] [INFO ] [WatchTime     ] [1d06d7b8] FORCED 1pt to 1 users.
+[03:37:59.924] [DEBUG] [ChatPayload   ] [9631f4c1] ACTION START
+[03:37:59.926] [DEBUG] [EnsureUser    ] [9631f4c1] uid=1499951656 uname=ahmadhassanbted season=1
+[03:37:59.927] [DEBUG] [ChatPayload   ] [9631f4c1] uid=1499951656 rank=Wood peakRank=Wood pts=86
+[03:38:00.008] [INFO ] [ResolveBet    ] [00376bbb] ACTION START
+[03:38:00.374] [INFO ] [ResolveBet    ] [00376bbb] Resolving bet#2 winner=[a]inter
+[03:38:00.384] [INFO ] [ResolveBet    ] [00376bbb] Pre-payout snapshot: 0 users recorded.
+[03:38:00.505] [DEBUG] [ChatPayload   ] [23db20bb] ACTION START
+[03:38:00.508] [DEBUG] [EnsureUser    ] [23db20bb] uid=1499951656 uname=ahmadhassanbted season=1
+[03:38:00.509] [DEBUG] [ChatPayload   ] [23db20bb] uid=1499951656 rank=Wood peakRank=Wood pts=86
+[03:38:00.655] [INFO ] [ResolveBet    ] [00376bbb] Bet#2 resolved. Winners=0 Losers=0 RankChanges=0
+[03:38:01.104] [DEBUG] [ChatPayload   ] [c5e6c5a2] ACTION START
+[03:38:01.107] [DEBUG] [EnsureUser    ] [c5e6c5a2] uid=1499951656 uname=ahmadhassanbted season=1
+[03:38:01.108] [DEBUG] [ChatPayload   ] [c5e6c5a2] uid=1499951656 rank=Wood peakRank=Wood pts=86
+[03:38:33.172] [DEBUG] [ChatPayload   ] [85c9cd51] ACTION START
+[03:38:33.178] [DEBUG] [EnsureUser    ] [85c9cd51] uid=1499951656 uname=ahmadhassanbted season=1
+[03:38:33.179] [DEBUG] [ChatPayload   ] [85c9cd51] uid=1499951656 rank=Wood peakRank=Wood pts=86
+[03:38:33.255] [INFO ] [OpenBet       ] [6548c53c] ACTION START
+[03:38:33.278] [INFO ] [OpenBet       ] [6548c53c] Bet #3 opened: 'calcio' (inter vs )
+[03:38:33.509] [DEBUG] [ChatPayload   ] [e7d0a1e1] ACTION START
+[03:38:33.510] [DEBUG] [EnsureUser    ] [e7d0a1e1] uid=1499951656 uname=ahmadhassanbted season=1
+[03:38:33.511] [DEBUG] [ChatPayload   ] [e7d0a1e1] uid=1499951656 rank=Wood peakRank=Wood pts=86
+[03:38:33.699] [DEBUG] [ChatPayload   ] [754768a3] ACTION START
+[03:38:33.702] [DEBUG] [EnsureUser    ] [754768a3] uid=1499951656 uname=ahmadhassanbted season=1
+[03:38:33.702] [DEBUG] [ChatPayload   ] [754768a3] uid=1499951656 rank=Wood peakRank=Wood pts=86
+[03:38:46.202] [DEBUG] [ChatPayload   ] [8faf5977] ACTION START
+[03:38:46.205] [DEBUG] [EnsureUser    ] [8faf5977] uid=1499951656 uname=ahmadhassanbted season=1
+[03:38:46.205] [DEBUG] [ChatPayload   ] [8faf5977] uid=1499951656 rank=Wood peakRank=Wood pts=86
+[03:38:46.380] [INFO ] [ResolveBet    ] [518766bf] ACTION START
+[03:38:46.403] [INFO ] [ResolveBet    ] [518766bf] Resolving bet#3 winner=[b]
+[03:38:46.404] [INFO ] [ResolveBet    ] [518766bf] Pre-payout snapshot: 0 users recorded.
+[03:38:46.405] [INFO ] [ResolveBet    ] [518766bf] Bet#3 resolved. Winners=0 Losers=0 RankChanges=0
+[03:38:46.527] [DEBUG] [ChatPayload   ] [50c8b373] ACTION START
+[03:38:46.529] [DEBUG] [EnsureUser    ] [50c8b373] uid=1499951656 uname=ahmadhassanbted season=1
+[03:38:46.530] [DEBUG] [ChatPayload   ] [50c8b373] uid=1499951656 rank=Wood peakRank=Wood pts=86
+[03:38:47.309] [DEBUG] [ChatPayload   ] [fe440a08] ACTION START
+[03:38:47.310] [DEBUG] [EnsureUser    ] [fe440a08] uid=1499951656 uname=ahmadhassanbted season=1
+[03:38:47.311] [DEBUG] [ChatPayload   ] [fe440a08] uid=1499951656 rank=Wood peakRank=Wood pts=86
+[03:38:54.247] [INFO ] [WatchTime     ] [8ab211ba] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:38:54.253] [INFO ] [WatchTime     ] [8ab211ba] FORCED 1pt to 1 users.
+[03:39:54.757] [INFO ] [WatchTime     ] [b8f20608] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:39:54.759] [INFO ] [WatchTime     ] [b8f20608] FORCED 1pt to 1 users.
+[03:39:57.328] [DEBUG] [ChatPayload   ] [a35b7263] ACTION START
+[03:39:57.341] [DEBUG] [EnsureUser    ] [a35b7263] uid=1499951656 uname=ahmadhassanbted season=1
+[03:39:57.342] [DEBUG] [ChatPayload   ] [a35b7263] uid=1499951656 rank=Wood peakRank=Wood pts=88
+[03:39:57.409] [INFO ] [OpenBet       ] [1475044e] ACTION START
+[03:39:57.644] [DEBUG] [ChatPayload   ] [c3335e31] ACTION START
+[03:39:57.646] [DEBUG] [EnsureUser    ] [c3335e31] uid=1499951656 uname=ahmadhassanbted season=1
+[03:39:57.646] [DEBUG] [ChatPayload   ] [c3335e31] uid=1499951656 rank=Wood peakRank=Wood pts=88
+[03:39:57.882] [DEBUG] [ChatPayload   ] [379d1676] ACTION START
+[03:39:57.884] [DEBUG] [EnsureUser    ] [379d1676] uid=1499951656 uname=ahmadhassanbted season=1
+[03:39:57.885] [DEBUG] [ChatPayload   ] [379d1676] uid=1499951656 rank=Wood peakRank=Wood pts=88
+[03:40:11.219] [DEBUG] [ChatPayload   ] [a78587e6] ACTION START
+[03:40:11.221] [DEBUG] [EnsureUser    ] [a78587e6] uid=1499951656 uname=ahmadhassanbted season=1
+[03:40:11.222] [DEBUG] [ChatPayload   ] [a78587e6] uid=1499951656 rank=Wood peakRank=Wood pts=88
+[03:40:11.288] [INFO ] [OpenBet       ] [873387c3] ACTION START
+[03:40:11.302] [INFO ] [OpenBet       ] [873387c3] Bet #4 opened: 'calcio' (milan vs inter)
+[03:40:11.313] [DEBUG] [ChatPayload   ] [168f426a] ACTION START
+[03:40:11.320] [DEBUG] [EnsureUser    ] [168f426a] uid=1499951656 uname=ahmadhassanbted season=1
+[03:40:11.321] [DEBUG] [ChatPayload   ] [168f426a] uid=1499951656 rank=Wood peakRank=Wood pts=88
+[03:40:12.065] [DEBUG] [ChatPayload   ] [076c569e] ACTION START
+[03:40:12.069] [DEBUG] [EnsureUser    ] [076c569e] uid=1499951656 uname=ahmadhassanbted season=1
+[03:40:12.070] [DEBUG] [ChatPayload   ] [076c569e] uid=1499951656 rank=Wood peakRank=Wood pts=88
+[03:40:23.868] [DEBUG] [ChatPayload   ] [c9fd6ab7] ACTION START
+[03:40:23.871] [DEBUG] [EnsureUser    ] [c9fd6ab7] uid=1499951656 uname=ahmadhassanbted season=1
+[03:40:23.872] [DEBUG] [ChatPayload   ] [c9fd6ab7] uid=1499951656 rank=Wood peakRank=Wood pts=88
+[03:40:23.943] [INFO ] [ResolveBet    ] [2e095d19] ACTION START
+[03:40:23.959] [INFO ] [ResolveBet    ] [2e095d19] Resolving bet#4 winner=[b]inter
+[03:40:23.960] [INFO ] [ResolveBet    ] [2e095d19] Pre-payout snapshot: 0 users recorded.
+[03:40:23.961] [INFO ] [ResolveBet    ] [2e095d19] Bet#4 resolved. Winners=0 Losers=0 RankChanges=0
+[03:40:23.969] [DEBUG] [ChatPayload   ] [e49bff75] ACTION START
+[03:40:23.973] [DEBUG] [EnsureUser    ] [e49bff75] uid=1499951656 uname=ahmadhassanbted season=1
+[03:40:23.973] [DEBUG] [ChatPayload   ] [e49bff75] uid=1499951656 rank=Wood peakRank=Wood pts=88
+[03:40:24.795] [DEBUG] [ChatPayload   ] [f9c9ff3d] ACTION START
+[03:40:24.796] [DEBUG] [EnsureUser    ] [f9c9ff3d] uid=1499951656 uname=ahmadhassanbted season=1
+[03:40:24.797] [DEBUG] [ChatPayload   ] [f9c9ff3d] uid=1499951656 rank=Wood peakRank=Wood pts=88
+[03:40:55.290] [INFO ] [WatchTime     ] [103096cb] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:40:55.309] [INFO ] [WatchTime     ] [103096cb] FORCED 1pt to 1 users.
+[03:40:56.903] [DEBUG] [ChatPayload   ] [74c8c066] ACTION START
+[03:40:56.904] [DEBUG] [EnsureUser    ] [74c8c066] uid=1499951656 uname=ahmadhassanbted season=1
+[03:40:56.904] [DEBUG] [ChatPayload   ] [74c8c066] uid=1499951656 rank=Wood peakRank=Wood pts=89
+[03:40:56.976] [INFO ] [OpenBet       ] [17baffa0] ACTION START
+[03:40:56.985] [INFO ] [OpenBet       ] [17baffa0] Bet #5 opened: 'calcio' (aaaaaaaaaaaaaaaaaa vs bbbbbbbbbbb)
+[03:40:57.278] [DEBUG] [ChatPayload   ] [80f3664d] ACTION START
+[03:40:57.281] [DEBUG] [EnsureUser    ] [80f3664d] uid=1499951656 uname=ahmadhassanbted season=1
+[03:40:57.282] [DEBUG] [ChatPayload   ] [80f3664d] uid=1499951656 rank=Wood peakRank=Wood pts=89
+[03:40:57.768] [DEBUG] [ChatPayload   ] [2426d603] ACTION START
+[03:40:57.771] [DEBUG] [EnsureUser    ] [2426d603] uid=1499951656 uname=ahmadhassanbted season=1
+[03:40:57.772] [DEBUG] [ChatPayload   ] [2426d603] uid=1499951656 rank=Wood peakRank=Wood pts=89
+[03:41:50.112] [DEBUG] [ChatPayload   ] [b189a96c] ACTION START
+[03:41:50.115] [DEBUG] [EnsureUser    ] [b189a96c] uid=1499951656 uname=ahmadhassanbted season=1
+[03:41:50.116] [DEBUG] [ChatPayload   ] [b189a96c] uid=1499951656 rank=Wood peakRank=Wood pts=89
+[03:41:50] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[03:41:50.607] [INFO ] [PlaceBet      ] [1f00581e] ACTION START
+[03:41:50.786] [DEBUG] [ChatPayload   ] [1b82ab19] ACTION START
+[03:41:50.792] [DEBUG] [EnsureUser    ] [1b82ab19] uid=1499951656 uname=ahmadhassanbted season=1
+[03:41:50.793] [DEBUG] [ChatPayload   ] [1b82ab19] uid=1499951656 rank=Wood peakRank=Wood pts=89
+[03:41:50.976] [DEBUG] [EnsureUser    ] [1f00581e] uid=1499951656 uname=ahmadhassanbted season=1
+[03:41:51.033] [ERROR] [AdjustPts     ] [1f00581e] Failed | SQLiteException: SQL logic error
+no such column: updated_at
+     at System.Data.SQLite.SQLite3.Prepare(SQLiteConnection cnn, SQLiteCommand command, String strSql, SQLiteStatement previous, UInt32 timeoutMS, String& strRemain)
+   at System.Data.SQLite.SQLiteCommand.BuildNextCommand()
+   at System.Data.SQLite.SQLiteDataReader.NextResult()
+   at System.Data.SQLite.SQLiteDataReader..ctor(SQLiteCommand cmd, CommandBehavior behave)
+   at System.Data.SQLite.SQLiteCommand.ExecuteReader(CommandBehavior behavior)
+   at System.Data.SQLite.SQLiteCommand.ExecuteNonQuery(CommandBehavior behavior)
+   at n1cd32467e1a42569cf2c93ae57bc71c.EconomyDb.AdjustPoints(SQLiteConnection c, String userId, Int32 seasonId, Int32 delta, String tid)
+[03:41:51.038] [INFO ] [PlaceBet      ] [1f00581e] uid=1499951656 bet 2 on [a]aaaaaaaaaaaaaaaaaa in bet#5. Remaining=89
+[03:41:53.688] [DEBUG] [ChatPayload   ] [a9542e6a] ACTION START
+[03:41:53.690] [DEBUG] [EnsureUser    ] [a9542e6a] uid=1499951656 uname=ahmadhassanbted season=1
+[03:41:53.691] [DEBUG] [ChatPayload   ] [a9542e6a] uid=1499951656 rank=Wood peakRank=Wood pts=89
+[03:41:55.785] [INFO ] [WatchTime     ] [2086ae26] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:41:55.804] [INFO ] [WatchTime     ] [2086ae26] FORCED 1pt to 1 users.
+[03:42:04.858] [DEBUG] [ChatPayload   ] [92538e40] ACTION START
+[03:42:04.867] [DEBUG] [EnsureUser    ] [92538e40] uid=1499951656 uname=ahmadhassanbted season=1
+[03:42:04.868] [DEBUG] [ChatPayload   ] [92538e40] uid=1499951656 rank=Wood peakRank=Wood pts=90
+[03:42:04.940] [INFO ] [ResolveBet    ] [fad0670b] ACTION START
+[03:42:04.953] [INFO ] [ResolveBet    ] [fad0670b] Resolving bet#5 winner=[a]aaaaaaaaaaaaaaaaaa
+[03:42:04.957] [INFO ] [ResolveBet    ] [fad0670b] Pre-payout snapshot: 1 users recorded.
+[03:42:04.968] [DEBUG] [ChatPayload   ] [218b2a5c] ACTION START
+[03:42:05.003] [ERROR] [AdjustPts     ] [fad0670b] Failed | SQLiteException: SQL logic error
+no such column: updated_at
+     at System.Data.SQLite.SQLite3.Prepare(SQLiteConnection cnn, SQLiteCommand command, String strSql, SQLiteStatement previous, UInt32 timeoutMS, String& strRemain)
+   at System.Data.SQLite.SQLiteCommand.BuildNextCommand()
+   at System.Data.SQLite.SQLiteDataReader.NextResult()
+   at System.Data.SQLite.SQLiteDataReader..ctor(SQLiteCommand cmd, CommandBehavior behave)
+   at System.Data.SQLite.SQLiteCommand.ExecuteReader(CommandBehavior behavior)
+   at System.Data.SQLite.SQLiteCommand.ExecuteNonQuery(CommandBehavior behavior)
+   at l7694878aa32459b9299933ac6b96fba.EconomyDb.AdjustPoints(SQLiteConnection c, String userId, Int32 seasonId, Int32 delta, String tid)
+[03:42:05.003] [INFO ] [ResolveBet    ] [fad0670b] Winner uid=1499951656 uname=ahmadhassanbted payout=4
+[03:42:05.007] [DEBUG] [RecalcRank    ] [fad0670b] uid=1499951656 pts=90 old=0(Wood) new=0(Wood) delta=0
+[03:42:05.012] [INFO ] [ResolveBet    ] [fad0670b] Bet#5 resolved. Winners=1 Losers=0 RankChanges=1
+[03:42:05.111] [DEBUG] [EnsureUser    ] [218b2a5c] uid=1499951656 uname=ahmadhassanbted season=1
+[03:42:05.112] [DEBUG] [ChatPayload   ] [218b2a5c] uid=1499951656 rank=Wood peakRank=Wood pts=90
+[03:42:06.096] [DEBUG] [ChatPayload   ] [11f04481] ACTION START
+[03:42:06.099] [DEBUG] [EnsureUser    ] [11f04481] uid=1499951656 uname=ahmadhassanbted season=1
+[03:42:06.099] [DEBUG] [ChatPayload   ] [11f04481] uid=1499951656 rank=Wood peakRank=Wood pts=90
+[03:42:25.391] [DEBUG] [ChatPayload   ] [39fc3d01] ACTION START
+[03:42:25.393] [DEBUG] [EnsureUser    ] [39fc3d01] uid=1499951656 uname=ahmadhassanbted season=1
+[03:42:25.393] [DEBUG] [ChatPayload   ] [39fc3d01] uid=1499951656 rank=Wood peakRank=Wood pts=90
+[03:42:25.481] [INFO ] [Balance       ] [3cb74998] ACTION START
+[03:42:25.496] [DEBUG] [EnsureUser    ] [3cb74998] uid=1499951656 uname=ahmadhassanbted season=1
+[03:42:26.572] [DEBUG] [ChatPayload   ] [4a4c6bfa] ACTION START
+[03:42:26.575] [DEBUG] [EnsureUser    ] [4a4c6bfa] uid=1499951656 uname=ahmadhassanbted season=1
+[03:42:26.578] [DEBUG] [ChatPayload   ] [4a4c6bfa] uid=1499951656 rank=Wood peakRank=Wood pts=90
+[03:42:30.574] [INFO ] [Balance       ] [3cb74998] uid=1499951656 pts=90 rank=Wood
+[03:42:31.663] [DEBUG] [ChatPayload   ] [65880a3f] ACTION START
+[03:42:31.669] [DEBUG] [EnsureUser    ] [65880a3f] uid=1499951656 uname=ahmadhassanbted season=1
+[03:42:31.670] [DEBUG] [ChatPayload   ] [65880a3f] uid=1499951656 rank=Wood peakRank=Wood pts=90
+[03:42:40.101] [INFO ] [EternalCheck  ] [7b00b628] ACTION START
+[03:42:40.119] [INFO ] [EternalCheck  ] [7b00b628] Eternal candidates: 0
+[03:42:40.120] [INFO ] [EternalCheck  ] [7b00b628] ACTION COMPLETE
+[03:42:51.121] [DEBUG] [ChatPayload   ] [6d6ee117] ACTION START
+[03:42:51.123] [DEBUG] [EnsureUser    ] [6d6ee117] uid=1499951656 uname=ahmadhassanbted season=1
+[03:42:51.125] [DEBUG] [ChatPayload   ] [6d6ee117] uid=1499951656 rank=Wood peakRank=Wood pts=90
+[03:42:51.213] [INFO ] [OpenBet       ] [c95fc58f] ACTION START
+[03:42:51.226] [INFO ] [OpenBet       ] [c95fc58f] Bet #6 opened: 'calcc' (roma vs torino)
+[03:42:51.234] [DEBUG] [ChatPayload   ] [21871107] ACTION START
+[03:42:51.236] [DEBUG] [EnsureUser    ] [21871107] uid=1499951656 uname=ahmadhassanbted season=1
+[03:42:51.236] [DEBUG] [ChatPayload   ] [21871107] uid=1499951656 rank=Wood peakRank=Wood pts=90
+[03:42:52.102] [DEBUG] [ChatPayload   ] [bdc4d1ea] ACTION START
+[03:42:52.104] [DEBUG] [EnsureUser    ] [bdc4d1ea] uid=1499951656 uname=ahmadhassanbted season=1
+[03:42:52.105] [DEBUG] [ChatPayload   ] [bdc4d1ea] uid=1499951656 rank=Wood peakRank=Wood pts=90
+[03:42:56.210] [INFO ] [WatchTime     ] [34aea171] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:42:56.302] [INFO ] [WatchTime     ] [34aea171] FORCED 1pt to 1 users.
+[03:43:05.428] [DEBUG] [ChatPayload   ] [08da9d0c] ACTION START
+[03:43:05.430] [DEBUG] [EnsureUser    ] [08da9d0c] uid=1499951656 uname=ahmadhassanbted season=1
+[03:43:05.437] [DEBUG] [ChatPayload   ] [08da9d0c] uid=1499951656 rank=Wood peakRank=Wood pts=91
+[03:43:05.556] [INFO ] [PlaceBet      ] [f5814ad4] ACTION START
+[03:43:05.564] [DEBUG] [EnsureUser    ] [f5814ad4] uid=1499951656 uname=ahmadhassanbted season=1
+[03:43:05.565] [ERROR] [AdjustPts     ] [f5814ad4] Failed | SQLiteException: SQL logic error
+no such column: updated_at
+     at System.Data.SQLite.SQLite3.Prepare(SQLiteConnection cnn, SQLiteCommand command, String strSql, SQLiteStatement previous, UInt32 timeoutMS, String& strRemain)
+   at System.Data.SQLite.SQLiteCommand.BuildNextCommand()
+   at System.Data.SQLite.SQLiteDataReader.NextResult()
+   at System.Data.SQLite.SQLiteDataReader..ctor(SQLiteCommand cmd, CommandBehavior behave)
+   at System.Data.SQLite.SQLiteCommand.ExecuteReader(CommandBehavior behavior)
+   at System.Data.SQLite.SQLiteCommand.ExecuteNonQuery(CommandBehavior behavior)
+   at n1cd32467e1a42569cf2c93ae57bc71c.EconomyDb.AdjustPoints(SQLiteConnection c, String userId, Int32 seasonId, Int32 delta, String tid)
+[03:43:05.566] [INFO ] [PlaceBet      ] [f5814ad4] uid=1499951656 bet 10 on [a]roma in bet#6. Remaining=91
+[03:43:05.667] [DEBUG] [ChatPayload   ] [b2488e9f] ACTION START
+[03:43:05.668] [DEBUG] [EnsureUser    ] [b2488e9f] uid=1499951656 uname=ahmadhassanbted season=1
+[03:43:05.669] [DEBUG] [ChatPayload   ] [b2488e9f] uid=1499951656 rank=Wood peakRank=Wood pts=91
+[03:43:06.061] [DEBUG] [ChatPayload   ] [86dce473] ACTION START
+[03:43:06.062] [DEBUG] [EnsureUser    ] [86dce473] uid=1499951656 uname=ahmadhassanbted season=1
+[03:43:06.063] [DEBUG] [ChatPayload   ] [86dce473] uid=1499951656 rank=Wood peakRank=Wood pts=91
+[03:43:22.245] [DEBUG] [ChatPayload   ] [be90c711] ACTION START
+[03:43:22.247] [DEBUG] [EnsureUser    ] [be90c711] uid=1499951656 uname=ahmadhassanbted season=1
+[03:43:22.248] [DEBUG] [ChatPayload   ] [be90c711] uid=1499951656 rank=Wood peakRank=Wood pts=91
+[03:43:22.332] [INFO ] [ResolveBet    ] [b3d761ed] ACTION START
+[03:43:22.345] [INFO ] [ResolveBet    ] [b3d761ed] Resolving bet#6 winner=[a]roma
+[03:43:22.346] [INFO ] [ResolveBet    ] [b3d761ed] Pre-payout snapshot: 1 users recorded.
+[03:43:22.347] [ERROR] [AdjustPts     ] [b3d761ed] Failed | SQLiteException: SQL logic error
+no such column: updated_at
+     at System.Data.SQLite.SQLite3.Prepare(SQLiteConnection cnn, SQLiteCommand command, String strSql, SQLiteStatement previous, UInt32 timeoutMS, String& strRemain)
+   at System.Data.SQLite.SQLiteCommand.BuildNextCommand()
+   at System.Data.SQLite.SQLiteDataReader.NextResult()
+   at System.Data.SQLite.SQLiteDataReader..ctor(SQLiteCommand cmd, CommandBehavior behave)
+   at System.Data.SQLite.SQLiteCommand.ExecuteReader(CommandBehavior behavior)
+   at System.Data.SQLite.SQLiteCommand.ExecuteNonQuery(CommandBehavior behavior)
+   at l7694878aa32459b9299933ac6b96fba.EconomyDb.AdjustPoints(SQLiteConnection c, String userId, Int32 seasonId, Int32 delta, String tid)
+[03:43:22.347] [INFO ] [ResolveBet    ] [b3d761ed] Winner uid=1499951656 uname=ahmadhassanbted payout=20
+[03:43:22.348] [DEBUG] [RecalcRank    ] [b3d761ed] uid=1499951656 pts=91 old=0(Wood) new=0(Wood) delta=0
+[03:43:22.349] [INFO ] [ResolveBet    ] [b3d761ed] Bet#6 resolved. Winners=1 Losers=0 RankChanges=1
+[03:43:22.559] [DEBUG] [ChatPayload   ] [ede0b766] ACTION START
+[03:43:22.561] [DEBUG] [EnsureUser    ] [ede0b766] uid=1499951656 uname=ahmadhassanbted season=1
+[03:43:22.561] [DEBUG] [ChatPayload   ] [ede0b766] uid=1499951656 rank=Wood peakRank=Wood pts=91
+[03:43:22.803] [DEBUG] [ChatPayload   ] [7c3c0570] ACTION START
+[03:43:22.805] [DEBUG] [EnsureUser    ] [7c3c0570] uid=1499951656 uname=ahmadhassanbted season=1
+[03:43:22.806] [DEBUG] [ChatPayload   ] [7c3c0570] uid=1499951656 rank=Wood peakRank=Wood pts=91
+[03:43:31.063] [DEBUG] [ChatPayload   ] [2188377c] ACTION START
+[03:43:31.071] [DEBUG] [EnsureUser    ] [2188377c] uid=1499951656 uname=ahmadhassanbted season=1
+[03:43:31.072] [DEBUG] [ChatPayload   ] [2188377c] uid=1499951656 rank=Wood peakRank=Wood pts=91
+[03:43:31.141] [INFO ] [Balance       ] [59afe335] ACTION START
+[03:43:31.157] [DEBUG] [EnsureUser    ] [59afe335] uid=1499951656 uname=ahmadhassanbted season=1
+[03:43:31.384] [DEBUG] [ChatPayload   ] [1c710ef5] ACTION START
+[03:43:31.386] [DEBUG] [EnsureUser    ] [1c710ef5] uid=1499951656 uname=ahmadhassanbted season=1
+[03:43:31.387] [DEBUG] [ChatPayload   ] [1c710ef5] uid=1499951656 rank=Wood peakRank=Wood pts=91
+[03:43:31.586] [INFO ] [Balance       ] [59afe335] uid=1499951656 pts=91 rank=Wood
+[03:43:31.616] [DEBUG] [ChatPayload   ] [2e054627] ACTION START
+[03:43:31.618] [DEBUG] [EnsureUser    ] [2e054627] uid=1499951656 uname=ahmadhassanbted season=1
+[03:43:31.619] [DEBUG] [ChatPayload   ] [2e054627] uid=1499951656 rank=Wood peakRank=Wood pts=91
+[03:43:56.802] [INFO ] [WatchTime     ] [93725a5f] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:43:56.809] [INFO ] [WatchTime     ] [93725a5f] FORCED 1pt to 1 users.
+[03:44:57.294] [INFO ] [WatchTime     ] [0b49f933] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:44:57.302] [INFO ] [WatchTime     ] [0b49f933] FORCED 1pt to 1 users.
+[03:45:57.718] [INFO ] [WatchTime     ] [99651875] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:45:57.724] [INFO ] [WatchTime     ] [99651875] FORCED 1pt to 1 users.
+[03:46:24.845] [DEBUG] [ChatPayload   ] [fcb98a00] ACTION START
+[03:46:24.865] [DEBUG] [EnsureUser    ] [fcb98a00] uid=1499951656 uname=ahmadhassanbted season=1
+[03:46:24.866] [DEBUG] [ChatPayload   ] [fcb98a00] uid=1499951656 rank=Wood peakRank=Wood pts=94
+[03:46:24.946] [INFO ] [OpenBet       ] [33387ab6] ACTION START
+[03:46:24.967] [INFO ] [OpenBet       ] [33387ab6] Bet #7 opened: 'cac' (min vs as)
+[03:46:25.285] [DEBUG] [ChatPayload   ] [94e28975] ACTION START
+[03:46:25.289] [DEBUG] [EnsureUser    ] [94e28975] uid=1499951656 uname=ahmadhassanbted season=1
+[03:46:25.291] [DEBUG] [ChatPayload   ] [94e28975] uid=1499951656 rank=Wood peakRank=Wood pts=94
+[03:46:26.784] [DEBUG] [ChatPayload   ] [0876fc6f] ACTION START
+[03:46:26.786] [DEBUG] [EnsureUser    ] [0876fc6f] uid=1499951656 uname=ahmadhassanbted season=1
+[03:46:26.787] [DEBUG] [ChatPayload   ] [0876fc6f] uid=1499951656 rank=Wood peakRank=Wood pts=94
+[03:46:58.216] [INFO ] [WatchTime     ] [a5d8df4c] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:46:58.222] [INFO ] [WatchTime     ] [a5d8df4c] FORCED 1pt to 1 users.
+[03:47:06.960] [DEBUG] [ChatPayload   ] [f8fc9382] ACTION START
+[03:47:06.982] [DEBUG] [EnsureUser    ] [f8fc9382] uid=1499951656 uname=ahmadhassanbted season=1
+[03:47:06.983] [DEBUG] [ChatPayload   ] [f8fc9382] uid=1499951656 rank=Wood peakRank=Wood pts=95
+[03:47:07.080] [INFO ] [PlaceBet      ] [21818806] ACTION START
+[03:47:07.102] [DEBUG] [EnsureUser    ] [21818806] uid=1499951656 uname=ahmadhassanbted season=1
+[03:47:07.251] [DEBUG] [ChatPayload   ] [ba9221d9] ACTION START
+[03:47:07.254] [DEBUG] [EnsureUser    ] [ba9221d9] uid=1499951656 uname=ahmadhassanbted season=1
+[03:47:07.256] [DEBUG] [ChatPayload   ] [ba9221d9] uid=1499951656 rank=Wood peakRank=Wood pts=95
+[03:47:07.663] [DEBUG] [ChatPayload   ] [b031b216] ACTION START
+[03:47:07.666] [DEBUG] [EnsureUser    ] [b031b216] uid=1499951656 uname=ahmadhassanbted season=1
+[03:47:07.667] [DEBUG] [ChatPayload   ] [b031b216] uid=1499951656 rank=Wood peakRank=Wood pts=95
+[03:47:19.037] [DEBUG] [ChatPayload   ] [230fbbf8] ACTION START
+[03:47:19.039] [DEBUG] [EnsureUser    ] [230fbbf8] uid=1499951656 uname=ahmadhassanbted season=1
+[03:47:19.040] [DEBUG] [ChatPayload   ] [230fbbf8] uid=1499951656 rank=Wood peakRank=Wood pts=95
+[03:47:19.118] [INFO ] [PlaceBet      ] [b21ea5ea] ACTION START
+[03:47:19.120] [DEBUG] [EnsureUser    ] [b21ea5ea] uid=1499951656 uname=ahmadhassanbted season=1
+[03:47:19.122] [ERROR] [AdjustPts     ] [b21ea5ea] Failed | SQLiteException: SQL logic error
+no such column: updated_at
+     at System.Data.SQLite.SQLite3.Prepare(SQLiteConnection cnn, SQLiteCommand command, String strSql, SQLiteStatement previous, UInt32 timeoutMS, String& strRemain)
+   at System.Data.SQLite.SQLiteCommand.BuildNextCommand()
+   at System.Data.SQLite.SQLiteDataReader.NextResult()
+   at System.Data.SQLite.SQLiteDataReader..ctor(SQLiteCommand cmd, CommandBehavior behave)
+   at System.Data.SQLite.SQLiteCommand.ExecuteReader(CommandBehavior behavior)
+   at System.Data.SQLite.SQLiteCommand.ExecuteNonQuery(CommandBehavior behavior)
+   at n1cd32467e1a42569cf2c93ae57bc71c.EconomyDb.AdjustPoints(SQLiteConnection c, String userId, Int32 seasonId, Int32 delta, String tid)
+[03:47:19.124] [INFO ] [PlaceBet      ] [b21ea5ea] uid=1499951656 bet 25 on [a]min in bet#7. Remaining=95
+[03:47:19.433] [DEBUG] [ChatPayload   ] [1b05dedf] ACTION START
+[03:47:19.435] [DEBUG] [EnsureUser    ] [1b05dedf] uid=1499951656 uname=ahmadhassanbted season=1
+[03:47:19.436] [DEBUG] [ChatPayload   ] [1b05dedf] uid=1499951656 rank=Wood peakRank=Wood pts=95
+[03:47:19.589] [DEBUG] [ChatPayload   ] [514b64a6] ACTION START
+[03:47:19.591] [DEBUG] [EnsureUser    ] [514b64a6] uid=1499951656 uname=ahmadhassanbted season=1
+[03:47:19.592] [DEBUG] [ChatPayload   ] [514b64a6] uid=1499951656 rank=Wood peakRank=Wood pts=95
+[03:47:42.517] [DEBUG] [ChatPayload   ] [f2ef7cb2] ACTION START
+[03:47:42.527] [DEBUG] [EnsureUser    ] [f2ef7cb2] uid=1499951656 uname=ahmadhassanbted season=1
+[03:47:42.528] [DEBUG] [ChatPayload   ] [f2ef7cb2] uid=1499951656 rank=Wood peakRank=Wood pts=95
+[03:47:42.621] [INFO ] [PlaceBet      ] [599ffe86] ACTION START
+[03:47:42.643] [DEBUG] [EnsureUser    ] [599ffe86] uid=1499951656 uname=ahmadhassanbted season=1
+[03:47:42.646] [ERROR] [AdjustPts     ] [599ffe86] Failed | SQLiteException: SQL logic error
+no such column: updated_at
+     at System.Data.SQLite.SQLite3.Prepare(SQLiteConnection cnn, SQLiteCommand command, String strSql, SQLiteStatement previous, UInt32 timeoutMS, String& strRemain)
+   at System.Data.SQLite.SQLiteCommand.BuildNextCommand()
+   at System.Data.SQLite.SQLiteDataReader.NextResult()
+   at System.Data.SQLite.SQLiteDataReader..ctor(SQLiteCommand cmd, CommandBehavior behave)
+   at System.Data.SQLite.SQLiteCommand.ExecuteReader(CommandBehavior behavior)
+   at System.Data.SQLite.SQLiteCommand.ExecuteNonQuery(CommandBehavior behavior)
+   at n1cd32467e1a42569cf2c93ae57bc71c.EconomyDb.AdjustPoints(SQLiteConnection c, String userId, Int32 seasonId, Int32 delta, String tid)
+[03:47:42.650] [WARN ] [PlaceBet      ] [599ffe86] uid=0 tried to double-bet.
+[03:47:42.840] [DEBUG] [ChatPayload   ] [dcf1b9e5] ACTION START
+[03:47:42.843] [DEBUG] [EnsureUser    ] [dcf1b9e5] uid=1499951656 uname=ahmadhassanbted season=1
+[03:47:42.843] [DEBUG] [ChatPayload   ] [dcf1b9e5] uid=1499951656 rank=Wood peakRank=Wood pts=95
+[03:47:43.099] [DEBUG] [ChatPayload   ] [b6647cac] ACTION START
+[03:47:43.102] [DEBUG] [EnsureUser    ] [b6647cac] uid=1499951656 uname=ahmadhassanbted season=1
+[03:47:43.104] [DEBUG] [ChatPayload   ] [b6647cac] uid=1499951656 rank=Wood peakRank=Wood pts=95
+[03:47:53.911] [DEBUG] [ChatPayload   ] [0c8778eb] ACTION START
+[03:47:53.919] [DEBUG] [EnsureUser    ] [0c8778eb] uid=1499951656 uname=ahmadhassanbted season=1
+[03:47:53.920] [DEBUG] [ChatPayload   ] [0c8778eb] uid=1499951656 rank=Wood peakRank=Wood pts=95
+[03:47:53.989] [INFO ] [PlaceBet      ] [eb757bd7] ACTION START
+[03:47:54.236] [DEBUG] [ChatPayload   ] [7910027e] ACTION START
+[03:47:54.238] [DEBUG] [EnsureUser    ] [7910027e] uid=1499951656 uname=ahmadhassanbted season=1
+[03:47:54.239] [DEBUG] [ChatPayload   ] [7910027e] uid=1499951656 rank=Wood peakRank=Wood pts=95
+[03:47:54.441] [DEBUG] [ChatPayload   ] [a0bded85] ACTION START
+[03:47:54.448] [DEBUG] [EnsureUser    ] [a0bded85] uid=1499951656 uname=ahmadhassanbted season=1
+[03:47:54.449] [DEBUG] [ChatPayload   ] [a0bded85] uid=1499951656 rank=Wood peakRank=Wood pts=95
+[03:47:58.753] [INFO ] [WatchTime     ] [37e037ce] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:47:58.769] [INFO ] [WatchTime     ] [37e037ce] FORCED 1pt to 1 users.
+[03:48:01.965] [DEBUG] [ChatPayload   ] [f34771ac] ACTION START
+[03:48:01.966] [DEBUG] [EnsureUser    ] [f34771ac] uid=1499951656 uname=ahmadhassanbted season=1
+[03:48:01.967] [DEBUG] [ChatPayload   ] [f34771ac] uid=1499951656 rank=Wood peakRank=Wood pts=96
+[03:48:02.023] [INFO ] [PlaceBet      ] [9175e8ea] ACTION START
+[03:48:02.038] [DEBUG] [EnsureUser    ] [9175e8ea] uid=1499951656 uname=ahmadhassanbted season=1
+[03:48:02.040] [ERROR] [AdjustPts     ] [9175e8ea] Failed | SQLiteException: SQL logic error
+no such column: updated_at
+     at System.Data.SQLite.SQLite3.Prepare(SQLiteConnection cnn, SQLiteCommand command, String strSql, SQLiteStatement previous, UInt32 timeoutMS, String& strRemain)
+   at System.Data.SQLite.SQLiteCommand.BuildNextCommand()
+   at System.Data.SQLite.SQLiteDataReader.NextResult()
+   at System.Data.SQLite.SQLiteDataReader..ctor(SQLiteCommand cmd, CommandBehavior behave)
+   at System.Data.SQLite.SQLiteCommand.ExecuteReader(CommandBehavior behavior)
+   at System.Data.SQLite.SQLiteCommand.ExecuteNonQuery(CommandBehavior behavior)
+   at n1cd32467e1a42569cf2c93ae57bc71c.EconomyDb.AdjustPoints(SQLiteConnection c, String userId, Int32 seasonId, Int32 delta, String tid)
+[03:48:02.041] [WARN ] [PlaceBet      ] [9175e8ea] uid=0 tried to double-bet.
+[03:48:02.296] [DEBUG] [ChatPayload   ] [cd1e87bf] ACTION START
+[03:48:02.297] [DEBUG] [EnsureUser    ] [cd1e87bf] uid=1499951656 uname=ahmadhassanbted season=1
+[03:48:02.297] [DEBUG] [ChatPayload   ] [cd1e87bf] uid=1499951656 rank=Wood peakRank=Wood pts=96
+[03:48:02.471] [DEBUG] [ChatPayload   ] [6c1b2468] ACTION START
+[03:48:02.472] [DEBUG] [EnsureUser    ] [6c1b2468] uid=1499951656 uname=ahmadhassanbted season=1
+[03:48:02.472] [DEBUG] [ChatPayload   ] [6c1b2468] uid=1499951656 rank=Wood peakRank=Wood pts=96
+[03:48:27.094] [DEBUG] [ChatPayload   ] [bca572fd] ACTION START
+[03:48:27.102] [DEBUG] [EnsureUser    ] [bca572fd] uid=1499951656 uname=ahmadhassanbted season=1
+[03:48:27.103] [DEBUG] [ChatPayload   ] [bca572fd] uid=1499951656 rank=Wood peakRank=Wood pts=96
+[03:48:27.168] [INFO ] [ResolveBet    ] [dc73dd33] ACTION START
+[03:48:27.186] [INFO ] [ResolveBet    ] [dc73dd33] Resolving bet#7 winner=[b]as
+[03:48:27.187] [INFO ] [ResolveBet    ] [dc73dd33] Pre-payout snapshot: 1 users recorded.
+[03:48:27.188] [INFO ] [ResolveBet    ] [dc73dd33] Loser uid=1499951656 uname=ahmadhassanbted lost=25
+[03:48:27.188] [DEBUG] [RecalcRank    ] [dc73dd33] uid=1499951656 pts=96 old=0(Wood) new=0(Wood) delta=0
+[03:48:27.189] [INFO ] [ResolveBet    ] [dc73dd33] Bet#7 resolved. Winners=0 Losers=1 RankChanges=1
+[03:48:27.416] [DEBUG] [ChatPayload   ] [62edc4d6] ACTION START
+[03:48:27.418] [DEBUG] [EnsureUser    ] [62edc4d6] uid=1499951656 uname=ahmadhassanbted season=1
+[03:48:27.419] [DEBUG] [ChatPayload   ] [62edc4d6] uid=1499951656 rank=Wood peakRank=Wood pts=96
+[03:48:27.619] [DEBUG] [ChatPayload   ] [25278e47] ACTION START
+[03:48:27.621] [DEBUG] [EnsureUser    ] [25278e47] uid=1499951656 uname=ahmadhassanbted season=1
+[03:48:27.622] [DEBUG] [ChatPayload   ] [25278e47] uid=1499951656 rank=Wood peakRank=Wood pts=96
+[03:48:49.554] [DEBUG] [ChatPayload   ] [1618fa05] ACTION START
+[03:48:49.555] [DEBUG] [EnsureUser    ] [1618fa05] uid=1499951656 uname=ahmadhassanbted season=1
+[03:48:49.556] [DEBUG] [ChatPayload   ] [1618fa05] uid=1499951656 rank=Wood peakRank=Wood pts=96
+[03:48:49.639] [INFO ] [OpenBet       ] [0c931ac4] ACTION START
+[03:48:49.658] [INFO ] [OpenBet       ] [0c931ac4] Bet #8 opened: 'as' (dsds vs )
+[03:48:49.866] [DEBUG] [ChatPayload   ] [87140215] ACTION START
+[03:48:49.868] [DEBUG] [EnsureUser    ] [87140215] uid=1499951656 uname=ahmadhassanbted season=1
+[03:48:49.868] [DEBUG] [ChatPayload   ] [87140215] uid=1499951656 rank=Wood peakRank=Wood pts=96
+[03:48:50.100] [DEBUG] [ChatPayload   ] [c07f5824] ACTION START
+[03:48:50.110] [DEBUG] [EnsureUser    ] [c07f5824] uid=1499951656 uname=ahmadhassanbted season=1
+[03:48:50.110] [DEBUG] [ChatPayload   ] [c07f5824] uid=1499951656 rank=Wood peakRank=Wood pts=96
+[03:48:59.330] [INFO ] [WatchTime     ] [7582b3e4] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:48:59.336] [INFO ] [WatchTime     ] [7582b3e4] FORCED 1pt to 1 users.
+[03:49:07.296] [DEBUG] [ChatPayload   ] [65625cfe] ACTION START
+[03:49:07.318] [DEBUG] [EnsureUser    ] [65625cfe] uid=1499951656 uname=ahmadhassanbted season=1
+[03:49:07.319] [DEBUG] [ChatPayload   ] [65625cfe] uid=1499951656 rank=Wood peakRank=Wood pts=97
+[03:49:07.380] [INFO ] [PlaceBet      ] [a1de730a] ACTION START
+[03:49:07.394] [DEBUG] [EnsureUser    ] [a1de730a] uid=1499951656 uname=ahmadhassanbted season=1
+[03:49:07.396] [ERROR] [AdjustPts     ] [a1de730a] Failed | SQLiteException: SQL logic error
+no such column: updated_at
+     at System.Data.SQLite.SQLite3.Prepare(SQLiteConnection cnn, SQLiteCommand command, String strSql, SQLiteStatement previous, UInt32 timeoutMS, String& strRemain)
+   at System.Data.SQLite.SQLiteCommand.BuildNextCommand()
+   at System.Data.SQLite.SQLiteDataReader.NextResult()
+   at System.Data.SQLite.SQLiteDataReader..ctor(SQLiteCommand cmd, CommandBehavior behave)
+   at System.Data.SQLite.SQLiteCommand.ExecuteReader(CommandBehavior behavior)
+   at System.Data.SQLite.SQLiteCommand.ExecuteNonQuery(CommandBehavior behavior)
+   at n1cd32467e1a42569cf2c93ae57bc71c.EconomyDb.AdjustPoints(SQLiteConnection c, String userId, Int32 seasonId, Int32 delta, String tid)
+[03:49:07.398] [INFO ] [PlaceBet      ] [a1de730a] uid=1499951656 bet 20 on [a]dsds in bet#8. Remaining=97
+[03:49:07.636] [DEBUG] [ChatPayload   ] [c97b4cd6] ACTION START
+[03:49:07.638] [DEBUG] [EnsureUser    ] [c97b4cd6] uid=1499951656 uname=ahmadhassanbted season=1
+[03:49:07.641] [DEBUG] [ChatPayload   ] [c97b4cd6] uid=1499951656 rank=Wood peakRank=Wood pts=97
+[03:49:07.848] [DEBUG] [ChatPayload   ] [bebd4b06] ACTION START
+[03:49:07.850] [DEBUG] [EnsureUser    ] [bebd4b06] uid=1499951656 uname=ahmadhassanbted season=1
+[03:49:07.851] [DEBUG] [ChatPayload   ] [bebd4b06] uid=1499951656 rank=Wood peakRank=Wood pts=97
+[03:49:19.658] [DEBUG] [ChatPayload   ] [83325631] ACTION START
+[03:49:19.660] [DEBUG] [EnsureUser    ] [83325631] uid=1499951656 uname=ahmadhassanbted season=1
+[03:49:19.661] [DEBUG] [ChatPayload   ] [83325631] uid=1499951656 rank=Wood peakRank=Wood pts=97
+[03:49:19.738] [INFO ] [ResolveBet    ] [ff025dca] ACTION START
+[03:49:19.754] [INFO ] [ResolveBet    ] [ff025dca] Resolving bet#8 winner=[b]
+[03:49:19.755] [INFO ] [ResolveBet    ] [ff025dca] Pre-payout snapshot: 1 users recorded.
+[03:49:19.756] [INFO ] [ResolveBet    ] [ff025dca] Loser uid=1499951656 uname=ahmadhassanbted lost=20
+[03:49:19.758] [DEBUG] [RecalcRank    ] [ff025dca] uid=1499951656 pts=97 old=0(Wood) new=0(Wood) delta=0
+[03:49:19.758] [INFO ] [ResolveBet    ] [ff025dca] Bet#8 resolved. Winners=0 Losers=1 RankChanges=1
+[03:49:19.965] [DEBUG] [ChatPayload   ] [5c4208bb] ACTION START
+[03:49:19.967] [DEBUG] [EnsureUser    ] [5c4208bb] uid=1499951656 uname=ahmadhassanbted season=1
+[03:49:19.967] [DEBUG] [ChatPayload   ] [5c4208bb] uid=1499951656 rank=Wood peakRank=Wood pts=97
+[03:49:20.196] [DEBUG] [ChatPayload   ] [ca0e78e5] ACTION START
+[03:49:20.228] [DEBUG] [EnsureUser    ] [ca0e78e5] uid=1499951656 uname=ahmadhassanbted season=1
+[03:49:20.229] [DEBUG] [ChatPayload   ] [ca0e78e5] uid=1499951656 rank=Wood peakRank=Wood pts=97
+[03:49:32.250] [DEBUG] [ChatPayload   ] [e56049d5] ACTION START
+[03:49:32.251] [DEBUG] [EnsureUser    ] [e56049d5] uid=1499951656 uname=ahmadhassanbted season=1
+[03:49:32.252] [DEBUG] [ChatPayload   ] [e56049d5] uid=1499951656 rank=Wood peakRank=Wood pts=97
+[03:49:32.334] [INFO ] [OpenBet       ] [3edfb18f] ACTION START
+[03:49:32.353] [INFO ] [OpenBet       ] [3edfb18f] Bet #9 opened: 'sa' (asas vs xzxzx)
+[03:49:32.575] [DEBUG] [ChatPayload   ] [5b2d7590] ACTION START
+[03:49:32.578] [DEBUG] [EnsureUser    ] [5b2d7590] uid=1499951656 uname=ahmadhassanbted season=1
+[03:49:32.579] [DEBUG] [ChatPayload   ] [5b2d7590] uid=1499951656 rank=Wood peakRank=Wood pts=97
+[03:49:32.782] [DEBUG] [ChatPayload   ] [c78bc249] ACTION START
+[03:49:32.785] [DEBUG] [EnsureUser    ] [c78bc249] uid=1499951656 uname=ahmadhassanbted season=1
+[03:49:32.786] [DEBUG] [ChatPayload   ] [c78bc249] uid=1499951656 rank=Wood peakRank=Wood pts=97
+[03:49:48.723] [DEBUG] [ChatPayload   ] [48c278bb] ACTION START
+[03:49:48.730] [DEBUG] [EnsureUser    ] [48c278bb] uid=1499951656 uname=ahmadhassanbted season=1
+[03:49:48.730] [DEBUG] [ChatPayload   ] [48c278bb] uid=1499951656 rank=Wood peakRank=Wood pts=97
+[03:49:48.797] [INFO ] [PlaceBet      ] [690ce7a5] ACTION START
+[03:49:48.815] [DEBUG] [EnsureUser    ] [690ce7a5] uid=1499951656 uname=ahmadhassanbted season=1
+[03:49:48.816] [ERROR] [AdjustPts     ] [690ce7a5] Failed | SQLiteException: SQL logic error
+no such column: updated_at
+     at System.Data.SQLite.SQLite3.Prepare(SQLiteConnection cnn, SQLiteCommand command, String strSql, SQLiteStatement previous, UInt32 timeoutMS, String& strRemain)
+   at System.Data.SQLite.SQLiteCommand.BuildNextCommand()
+   at System.Data.SQLite.SQLiteDataReader.NextResult()
+   at System.Data.SQLite.SQLiteDataReader..ctor(SQLiteCommand cmd, CommandBehavior behave)
+   at System.Data.SQLite.SQLiteCommand.ExecuteReader(CommandBehavior behavior)
+   at System.Data.SQLite.SQLiteCommand.ExecuteNonQuery(CommandBehavior behavior)
+   at n1cd32467e1a42569cf2c93ae57bc71c.EconomyDb.AdjustPoints(SQLiteConnection c, String userId, Int32 seasonId, Int32 delta, String tid)
+[03:49:48.817] [INFO ] [PlaceBet      ] [690ce7a5] uid=1499951656 bet 20 on [a]asas in bet#9. Remaining=97
+[03:49:49.061] [DEBUG] [ChatPayload   ] [a20bd725] ACTION START
+[03:49:49.064] [DEBUG] [EnsureUser    ] [a20bd725] uid=1499951656 uname=ahmadhassanbted season=1
+[03:49:49.064] [DEBUG] [ChatPayload   ] [a20bd725] uid=1499951656 rank=Wood peakRank=Wood pts=97
+[03:49:49.376] [DEBUG] [ChatPayload   ] [b14ed22d] ACTION START
+[03:49:49.378] [DEBUG] [EnsureUser    ] [b14ed22d] uid=1499951656 uname=ahmadhassanbted season=1
+[03:49:49.378] [DEBUG] [ChatPayload   ] [b14ed22d] uid=1499951656 rank=Wood peakRank=Wood pts=97
+[03:49:59.927] [INFO ] [WatchTime     ] [19a5eff4] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:49:59.945] [INFO ] [WatchTime     ] [19a5eff4] FORCED 1pt to 1 users.
+[03:50:03.379] [DEBUG] [ChatPayload   ] [80c69443] ACTION START
+[03:50:03.381] [DEBUG] [EnsureUser    ] [80c69443] uid=1499951656 uname=ahmadhassanbted season=1
+[03:50:03.382] [DEBUG] [ChatPayload   ] [80c69443] uid=1499951656 rank=Wood peakRank=Wood pts=98
+[03:50:03.454] [INFO ] [ResolveBet    ] [47125092] ACTION START
+[03:50:03.472] [INFO ] [ResolveBet    ] [47125092] Resolving bet#9 winner=[b]xzxzx
+[03:50:03.473] [INFO ] [ResolveBet    ] [47125092] Pre-payout snapshot: 1 users recorded.
+[03:50:03.474] [INFO ] [ResolveBet    ] [47125092] Loser uid=1499951656 uname=ahmadhassanbted lost=20
+[03:50:03.475] [DEBUG] [RecalcRank    ] [47125092] uid=1499951656 pts=98 old=0(Wood) new=0(Wood) delta=0
+[03:50:03.476] [INFO ] [ResolveBet    ] [47125092] Bet#9 resolved. Winners=0 Losers=1 RankChanges=1
+[03:50:03.726] [DEBUG] [ChatPayload   ] [839f1231] ACTION START
+[03:50:03.729] [DEBUG] [EnsureUser    ] [839f1231] uid=1499951656 uname=ahmadhassanbted season=1
+[03:50:03.730] [DEBUG] [ChatPayload   ] [839f1231] uid=1499951656 rank=Wood peakRank=Wood pts=98
+[03:50:03.899] [DEBUG] [ChatPayload   ] [19090527] ACTION START
+[03:50:03.927] [DEBUG] [EnsureUser    ] [19090527] uid=1499951656 uname=ahmadhassanbted season=1
+[03:50:03.928] [DEBUG] [ChatPayload   ] [19090527] uid=1499951656 rank=Wood peakRank=Wood pts=98
+[03:51:00.320] [INFO ] [WatchTime     ] [278645ba] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:51:00.344] [INFO ] [WatchTime     ] [278645ba] FORCED 1pt to 1 users.
+[03:52:00.925] [INFO ] [WatchTime     ] [ea3c683d] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:52:00.936] [INFO ] [WatchTime     ] [ea3c683d] FORCED 1pt to 1 users.
+[03:53:01.509] [INFO ] [WatchTime     ] [72f1f129] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:53:01.511] [INFO ] [WatchTime     ] [72f1f129] FORCED 1pt to 1 users.
+[03:54:02.090] [INFO ] [WatchTime     ] [d1f21bdd] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:54:02.094] [INFO ] [WatchTime     ] [d1f21bdd] FORCED 1pt to 1 users.
+[03:55:02.684] [INFO ] [WatchTime     ] [7019e255] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:55:02.687] [INFO ] [WatchTime     ] [7019e255] FORCED 1pt to 1 users.
+[03:56:03.245] [INFO ] [WatchTime     ] [cfed487f] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:56:03.247] [INFO ] [WatchTime     ] [cfed487f] FORCED 1pt to 1 users.
+[03:57:03.714] [INFO ] [WatchTime     ] [29a61f38] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:57:03.716] [INFO ] [WatchTime     ] [29a61f38] FORCED 1pt to 1 users.
+[03:57:40.110] [INFO ] [EternalCheck  ] [250bbe00] ACTION START
+[03:57:40.116] [INFO ] [EternalCheck  ] [250bbe00] Eternal candidates: 0
+[03:57:40.117] [INFO ] [EternalCheck  ] [250bbe00] ACTION COMPLETE
+[03:58:04.296] [INFO ] [WatchTime     ] [c84af9b4] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:58:04.303] [INFO ] [WatchTime     ] [c84af9b4] FORCED 1pt to 1 users.
+[03:59:05.373] [INFO ] [WatchTime     ] [d16d744e] ACTION START (FORCED OFFLINE OVERRIDE)
+[03:59:05.446] [INFO ] [WatchTime     ] [d16d744e] FORCED 1pt to 1 users.
+[04:00:05.847] [INFO ] [WatchTime     ] [15cb90b1] ACTION START (FORCED OFFLINE OVERRIDE)
+[04:00:05.858] [INFO ] [WatchTime     ] [15cb90b1] FORCED 1pt to 1 users.
+[04:01:06.454] [INFO ] [WatchTime     ] [6d5b0eff] ACTION START (FORCED OFFLINE OVERRIDE)
+[04:01:06.462] [INFO ] [WatchTime     ] [6d5b0eff] FORCED 1pt to 1 users.
+[04:01:35.279] [DEBUG] [ChatPayload   ] [11e1e76a] ACTION START
+[04:01:35.645] [DEBUG] [EnsureUser    ] [11e1e76a] uid=1499951656 uname=ahmadhassanbted season=1
+[04:01:35.649] [DEBUG] [ChatPayload   ] [11e1e76a] uid=1499951656 rank=Wood peakRank=Wood pts=109
+[04:01:36.475] [DEBUG] [ChatPayload   ] [6aff4553] ACTION START
+[04:01:36.485] [DEBUG] [EnsureUser    ] [6aff4553] uid=1499951656 uname=ahmadhassanbted season=1
+[04:01:36.486] [DEBUG] [ChatPayload   ] [6aff4553] uid=1499951656 rank=Wood peakRank=Wood pts=109
+[04:01:37] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[04:01:37.622] [INFO ] [Annuncio      ] [2acfe15e] ACTION START
+[04:01:38.254] [DEBUG] [EnsureUser    ] [2acfe15e] uid=1499951656 uname=ahmadhassanbted season=1
+[04:01:39.224] [DEBUG] [ChatPayload   ] [83d6b502] ACTION START
+[04:01:39.249] [DEBUG] [EnsureUser    ] [83d6b502] uid=1499951656 uname=ahmadhassanbted season=1
+[04:01:39.250] [DEBUG] [ChatPayload   ] [83d6b502] uid=1499951656 rank=Wood peakRank=Wood pts=109
+[04:02:07.034] [INFO ] [WatchTime     ] [ef399f22] ACTION START (FORCED OFFLINE OVERRIDE)
+[04:02:07.052] [INFO ] [WatchTime     ] [ef399f22] FORCED 1pt to 1 users.
+[11:53:00.834] [INFO ] [WatchTime     ] [87a1ea61] ACTION START (FORCED OFFLINE OVERRIDE)
+[11:53:00.876] [INFO ] [EternalCheck  ] [4a9f39ec] ACTION START
+[11:53:00.995] [INFO ] [EternalCheck  ] [4a9f39ec] Eternal candidates: 0
+[11:53:01.017] [INFO ] [WatchTime     ] [87a1ea61] FORCED 1pt to 1 users.
+[11:53:01.125] [INFO ] [EternalCheck  ] [4a9f39ec] ACTION COMPLETE
+[11:54:01.113] [INFO ] [WatchTime     ] [a9e07cf4] ACTION START (FORCED OFFLINE OVERRIDE)
+[11:54:01.179] [INFO ] [WatchTime     ] [a9e07cf4] FORCED 1pt to 1 users.
+[11:55:01.678] [INFO ] [WatchTime     ] [839f71e6] ACTION START (FORCED OFFLINE OVERRIDE)
+[11:55:01.770] [INFO ] [WatchTime     ] [839f71e6] FORCED 1pt to 1 users.
+[11:56:02.041] [INFO ] [WatchTime     ] [40c224e6] ACTION START (FORCED OFFLINE OVERRIDE)
+[11:56:02.056] [INFO ] [WatchTime     ] [40c224e6] FORCED 1pt to 1 users.
+[11:57:02.576] [INFO ] [WatchTime     ] [ea9d07d3] ACTION START (FORCED OFFLINE OVERRIDE)
+[11:57:02.578] [INFO ] [WatchTime     ] [ea9d07d3] FORCED 1pt to 1 users.
+[11:58:03.214] [INFO ] [WatchTime     ] [092c59fe] ACTION START (FORCED OFFLINE OVERRIDE)
+[11:58:03.229] [INFO ] [WatchTime     ] [092c59fe] FORCED 1pt to 1 users.
+[11:59:03.777] [INFO ] [WatchTime     ] [9f780801] ACTION START (FORCED OFFLINE OVERRIDE)
+[11:59:03.787] [INFO ] [WatchTime     ] [9f780801] FORCED 1pt to 1 users.
+[12:00:04.378] [INFO ] [WatchTime     ] [fc93d8fb] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:00:04.387] [INFO ] [WatchTime     ] [fc93d8fb] FORCED 1pt to 1 users.
+[12:01:04.938] [INFO ] [WatchTime     ] [9225f18d] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:01:04.946] [INFO ] [WatchTime     ] [9225f18d] FORCED 1pt to 1 users.
+[12:02:05.477] [INFO ] [WatchTime     ] [53ed88a0] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:02:05.480] [INFO ] [WatchTime     ] [53ed88a0] FORCED 1pt to 1 users.
+[12:03:05.979] [INFO ] [WatchTime     ] [b2b7284b] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:03:05.984] [INFO ] [WatchTime     ] [b2b7284b] FORCED 1pt to 1 users.
+[12:04:06.519] [INFO ] [WatchTime     ] [e61c9607] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:04:06.582] [INFO ] [WatchTime     ] [e61c9607] FORCED 1pt to 1 users.
+[12:05:07.073] [INFO ] [WatchTime     ] [981b41bc] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:05:07.084] [INFO ] [WatchTime     ] [981b41bc] FORCED 1pt to 1 users.
+[12:06:07.613] [INFO ] [WatchTime     ] [6a0274c9] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:06:07.621] [INFO ] [WatchTime     ] [6a0274c9] FORCED 1pt to 1 users.
+[12:07:08.133] [INFO ] [WatchTime     ] [a848d353] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:07:08.135] [INFO ] [WatchTime     ] [a848d353] FORCED 1pt to 1 users.
+[12:08:00.614] [INFO ] [EternalCheck  ] [c4a9bc91] ACTION START
+[12:08:00.645] [INFO ] [EternalCheck  ] [c4a9bc91] Eternal candidates: 0
+[12:08:00.646] [INFO ] [EternalCheck  ] [c4a9bc91] ACTION COMPLETE
+[12:08:08.689] [INFO ] [WatchTime     ] [a233ff55] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:08:08.753] [INFO ] [WatchTime     ] [a233ff55] FORCED 1pt to 1 users.
+[12:09:09.109] [INFO ] [WatchTime     ] [2ed5b7f3] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:09:09.115] [INFO ] [WatchTime     ] [2ed5b7f3] FORCED 1pt to 1 users.
+[12:10:09.778] [INFO ] [WatchTime     ] [faf44934] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:10:09.791] [INFO ] [WatchTime     ] [faf44934] FORCED 1pt to 1 users.
+[12:11:10.232] [INFO ] [WatchTime     ] [0afba272] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:11:10.242] [INFO ] [WatchTime     ] [0afba272] FORCED 1pt to 1 users.
+[12:12:10.836] [INFO ] [WatchTime     ] [19d20526] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:12:10.844] [INFO ] [WatchTime     ] [19d20526] FORCED 1pt to 1 users.
+[12:13:11.513] [INFO ] [WatchTime     ] [e8fecb20] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:13:11.517] [INFO ] [WatchTime     ] [e8fecb20] FORCED 1pt to 1 users.
+[12:14:12.138] [INFO ] [WatchTime     ] [b8708e15] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:14:12.145] [INFO ] [WatchTime     ] [b8708e15] FORCED 1pt to 1 users.
+[12:15:12.729] [INFO ] [WatchTime     ] [918b0538] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:15:12.734] [INFO ] [WatchTime     ] [918b0538] FORCED 1pt to 1 users.
+[12:16:13.240] [INFO ] [WatchTime     ] [89ab7f2d] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:16:13.241] [INFO ] [WatchTime     ] [89ab7f2d] FORCED 1pt to 1 users.
+[12:17:13.784] [INFO ] [WatchTime     ] [5ffa4a97] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:17:13.793] [INFO ] [WatchTime     ] [5ffa4a97] FORCED 1pt to 1 users.
+[12:18:14.349] [INFO ] [WatchTime     ] [bc87087d] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:18:14.357] [INFO ] [WatchTime     ] [bc87087d] FORCED 1pt to 1 users.
+[12:19:14.906] [INFO ] [WatchTime     ] [ad114887] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:19:14.916] [INFO ] [WatchTime     ] [ad114887] FORCED 1pt to 1 users.
+[12:20:15.407] [INFO ] [WatchTime     ] [76e5bc62] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:20:15.411] [INFO ] [WatchTime     ] [76e5bc62] FORCED 1pt to 1 users.
+[12:21:15.916] [INFO ] [WatchTime     ] [9669eb02] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:21:15.925] [INFO ] [WatchTime     ] [9669eb02] FORCED 1pt to 1 users.
+[12:22:16.359] [INFO ] [WatchTime     ] [fb300d53] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:22:16.367] [INFO ] [WatchTime     ] [fb300d53] FORCED 1pt to 1 users.
+[12:23:00.769] [INFO ] [EternalCheck  ] [fbf1bcb8] ACTION START
+[12:23:00.799] [INFO ] [EternalCheck  ] [fbf1bcb8] Eternal candidates: 0
+[12:23:00.800] [INFO ] [EternalCheck  ] [fbf1bcb8] ACTION COMPLETE
+[12:23:16.869] [INFO ] [WatchTime     ] [9aa694de] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:23:16.871] [INFO ] [WatchTime     ] [9aa694de] FORCED 1pt to 1 users.
+[12:24:17.701] [INFO ] [WatchTime     ] [7d7be2f9] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:24:17.788] [INFO ] [WatchTime     ] [7d7be2f9] FORCED 1pt to 1 users.
+[12:25:18.024] [INFO ] [WatchTime     ] [4a9127a3] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:25:18.032] [INFO ] [WatchTime     ] [4a9127a3] FORCED 1pt to 1 users.
+[12:26:18.489] [INFO ] [WatchTime     ] [6bcc97f0] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:26:18.490] [INFO ] [WatchTime     ] [6bcc97f0] FORCED 1pt to 1 users.
+[12:27:18.925] [INFO ] [WatchTime     ] [dbfaf8c8] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:27:18.927] [INFO ] [WatchTime     ] [dbfaf8c8] FORCED 1pt to 1 users.
+[12:28:19.547] [INFO ] [WatchTime     ] [b3cc2ed6] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:28:19.549] [INFO ] [WatchTime     ] [b3cc2ed6] FORCED 1pt to 1 users.
+[12:29:20.019] [INFO ] [WatchTime     ] [6a276fed] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:29:20.026] [INFO ] [WatchTime     ] [6a276fed] FORCED 1pt to 1 users.
+[12:30:20.468] [INFO ] [WatchTime     ] [0404ec73] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:30:20.469] [INFO ] [WatchTime     ] [0404ec73] FORCED 1pt to 1 users.
+[12:31:21.017] [INFO ] [WatchTime     ] [045b8c7b] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:31:21.028] [INFO ] [WatchTime     ] [045b8c7b] FORCED 1pt to 1 users.
+[12:32:21.388] [INFO ] [WatchTime     ] [ebb3bac1] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:32:21.389] [INFO ] [WatchTime     ] [ebb3bac1] FORCED 1pt to 1 users.
+[12:33:21.903] [INFO ] [WatchTime     ] [44175369] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:33:21.905] [INFO ] [WatchTime     ] [44175369] FORCED 1pt to 1 users.
+[12:34:22.419] [INFO ] [WatchTime     ] [514ae26a] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:34:22.428] [INFO ] [WatchTime     ] [514ae26a] FORCED 1pt to 1 users.
+[12:35:22.859] [INFO ] [WatchTime     ] [a89b16d7] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:35:22.868] [INFO ] [WatchTime     ] [a89b16d7] FORCED 1pt to 1 users.
+[12:36:23.300] [INFO ] [WatchTime     ] [0ea08210] ACTION START (FORCED OFFLINE OVERRIDE)
+[12:36:23.300] [INFO ] [WatchTime     ] [0ea08210] FORCED 1pt to 1 users.

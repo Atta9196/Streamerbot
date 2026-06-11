@@ -1,0 +1,280 @@
+[18:20:20] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:20:20.774] [INFO ] [WatchTime     ] [fa8234d7] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:20:21.126] [INFO ] [WatchTime     ] [fa8234d7] FORCED 1pt to 1 users.
+[18:21:12.400] [INFO ] [WatchTime     ] [044cb4a1] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:21:12.409] [INFO ] [WatchTime     ] [044cb4a1] FORCED 1pt to 1 users.
+[18:22:12.930] [INFO ] [WatchTime     ] [4098d17c] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:22:12.933] [INFO ] [WatchTime     ] [4098d17c] FORCED 1pt to 1 users.
+[18:23:13.550] [INFO ] [WatchTime     ] [115c9a40] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:23:13.560] [INFO ] [WatchTime     ] [115c9a40] FORCED 1pt to 1 users.
+[18:24:14.173] [INFO ] [WatchTime     ] [4250c481] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:24:14.174] [INFO ] [WatchTime     ] [4250c481] FORCED 1pt to 1 users.
+[18:25:14.811] [INFO ] [WatchTime     ] [83064f13] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:25:14.863] [INFO ] [WatchTime     ] [83064f13] FORCED 1pt to 1 users.
+[18:26:15.512] [INFO ] [WatchTime     ] [88bb1a8e] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:26:15.515] [INFO ] [WatchTime     ] [88bb1a8e] FORCED 1pt to 1 users.
+[18:27:16.196] [INFO ] [WatchTime     ] [b8f6157c] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:27:16.207] [INFO ] [WatchTime     ] [b8f6157c] FORCED 1pt to 1 users.
+[18:28:16.795] [INFO ] [WatchTime     ] [5b75199b] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:28:16.862] [INFO ] [WatchTime     ] [5b75199b] FORCED 1pt to 1 users.
+[18:29:17.449] [INFO ] [WatchTime     ] [e42a377a] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:29:17.451] [INFO ] [WatchTime     ] [e42a377a] FORCED 1pt to 1 users.
+[18:30:18.161] [INFO ] [WatchTime     ] [a18c280a] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:30:18.170] [INFO ] [WatchTime     ] [a18c280a] FORCED 1pt to 1 users.
+[18:30:26] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:30:26.603] [DEBUG] [ChatPayload   ] [4b61ff88] ACTION START
+[18:30:26.901] [DEBUG] [EnsureUser    ] [4b61ff88] uid=1499951656 uname=ahmadhassanbted season=1
+[18:30:27.118] [DEBUG] [ChatPayload   ] [4b61ff88] uid=1499951656 rank=Wood peakRank=Wood pts=165
+[18:31:18.998] [INFO ] [WatchTime     ] [7b5f6e8c] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:31:19.007] [INFO ] [WatchTime     ] [7b5f6e8c] FORCED 1pt to 1 users.
+[18:32:19.590] [INFO ] [WatchTime     ] [fed65d9a] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:32:19.660] [INFO ] [WatchTime     ] [fed65d9a] FORCED 1pt to 1 users.
+[18:33:20.326] [INFO ] [WatchTime     ] [9e12cf67] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:33:20.340] [INFO ] [WatchTime     ] [9e12cf67] FORCED 1pt to 1 users.
+[18:34:04.365] [DEBUG] [ChatPayload   ] [c5d60ae3] ACTION START
+[18:34:04.373] [DEBUG] [EnsureUser    ] [c5d60ae3] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:04.373] [DEBUG] [ChatPayload   ] [c5d60ae3] uid=1499951656 rank=Wood peakRank=Wood pts=168
+[18:34:04] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:34:04.702] [INFO ] [Balance       ] [74ae69e0] ACTION START
+[18:34:04.936] [DEBUG] [EnsureUser    ] [74ae69e0] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:05.657] [INFO ] [Balance       ] [74ae69e0] uid=1499951656 pts=168 rank=Wood
+[18:34:05.807] [DEBUG] [ChatPayload   ] [6affba16] ACTION START
+[18:34:05.810] [DEBUG] [EnsureUser    ] [6affba16] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:05.812] [DEBUG] [ChatPayload   ] [6affba16] uid=1499951656 rank=Wood peakRank=Wood pts=168
+[18:34:12] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:34:12.483] [INFO ] [EternalCheck  ] [779f0f3a] ACTION START
+[18:34:12.886] [INFO ] [EternalCheck  ] [779f0f3a] Eternal candidates: 0
+[18:34:12.910] [INFO ] [EternalCheck  ] [779f0f3a] ACTION COMPLETE
+[18:34:20.960] [DEBUG] [ChatPayload   ] [d22b9c20] ACTION START
+[18:34:20.976] [DEBUG] [EnsureUser    ] [d22b9c20] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:20.976] [DEBUG] [ChatPayload   ] [d22b9c20] uid=1499951656 rank=Wood peakRank=Wood pts=168
+[18:34:21.064] [INFO ] [WatchTime     ] [e79e1258] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:34:21.084] [INFO ] [WatchTime     ] [e79e1258] FORCED 1pt to 1 users.
+[18:34:21] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:34:21.248] [INFO ] [OpenBet       ] [b7394cf8] ACTION START
+[18:34:21.507] [INFO ] [OpenBet       ] [b7394cf8] Bet #10 opened: 'Will this fix work?' (Yes vs No)
+[18:34:22.007] [DEBUG] [ChatPayload   ] [637d31eb] ACTION START
+[18:34:22.011] [DEBUG] [EnsureUser    ] [637d31eb] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:22.011] [DEBUG] [ChatPayload   ] [637d31eb] uid=1499951656 rank=Wood peakRank=Wood pts=169
+[18:34:33.703] [DEBUG] [ChatPayload   ] [8b2117b9] ACTION START
+[18:34:33.720] [DEBUG] [EnsureUser    ] [8b2117b9] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:33.753] [DEBUG] [ChatPayload   ] [8b2117b9] uid=1499951656 rank=Wood peakRank=Wood pts=169
+[18:34:34] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:34:34.272] [INFO ] [PlaceBet      ] [9410a66f] ACTION START
+[18:34:34.511] [DEBUG] [EnsureUser    ] [9410a66f] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:34.537] [ERROR] [AdjustPts     ] [9410a66f] Failed | SQLiteException: SQL logic error
+no such column: updated_at
+     at System.Data.SQLite.SQLite3.Prepare(SQLiteConnection cnn, SQLiteCommand command, String strSql, SQLiteStatement previous, UInt32 timeoutMS, String& strRemain)
+   at System.Data.SQLite.SQLiteCommand.BuildNextCommand()
+   at System.Data.SQLite.SQLiteDataReader.NextResult()
+   at System.Data.SQLite.SQLiteDataReader..ctor(SQLiteCommand cmd, CommandBehavior behave)
+   at System.Data.SQLite.SQLiteCommand.ExecuteReader(CommandBehavior behavior)
+   at System.Data.SQLite.SQLiteCommand.ExecuteNonQuery(CommandBehavior behavior)
+   at z2b1ba5e63684b45b8ae60fb41fd9da3.EconomyDb.AdjustPoints(SQLiteConnection c, String userId, Int32 seasonId, Int32 delta, String tid)
+[18:34:34.541] [INFO ] [PlaceBet      ] [9410a66f] uid=1499951656 bet 10 on [a]Yes in bet#10. Remaining=169
+[18:34:35.067] [DEBUG] [ChatPayload   ] [dfaca2ac] ACTION START
+[18:34:35.068] [DEBUG] [EnsureUser    ] [dfaca2ac] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:35.071] [DEBUG] [ChatPayload   ] [dfaca2ac] uid=1499951656 rank=Wood peakRank=Wood pts=169
+[18:34:49.481] [DEBUG] [ChatPayload   ] [69faf600] ACTION START
+[18:34:49.482] [DEBUG] [EnsureUser    ] [69faf600] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:49.484] [DEBUG] [ChatPayload   ] [69faf600] uid=1499951656 rank=Wood peakRank=Wood pts=169
+[18:34:49] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:34:49.780] [INFO ] [LockBet       ] [951756a3] ACTION START
+[18:34:50.040] [INFO ] [LockBet       ] [951756a3] Bet locked.
+[18:34:50.576] [DEBUG] [ChatPayload   ] [66c18b45] ACTION START
+[18:34:50.578] [DEBUG] [EnsureUser    ] [66c18b45] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:50.579] [DEBUG] [ChatPayload   ] [66c18b45] uid=1499951656 rank=Wood peakRank=Wood pts=169
+[18:35:15.886] [DEBUG] [ChatPayload   ] [6c6b2621] ACTION START
+[18:35:15.889] [DEBUG] [EnsureUser    ] [6c6b2621] uid=1499951656 uname=ahmadhassanbted season=1
+[18:35:15.890] [DEBUG] [ChatPayload   ] [6c6b2621] uid=1499951656 rank=Wood peakRank=Wood pts=169
+[18:35:16] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:35:16.309] [INFO ] [ResolveBet    ] [7d65ec0e] ACTION START
+[18:35:16.529] [INFO ] [ResolveBet    ] [7d65ec0e] Resolving bet#10 winner=[a]Yes
+[18:35:16.537] [INFO ] [ResolveBet    ] [7d65ec0e] Pre-payout snapshot: 1 users recorded.
+[18:35:16.559] [ERROR] [AdjustPts     ] [7d65ec0e] Failed | SQLiteException: SQL logic error
+no such column: updated_at
+     at System.Data.SQLite.SQLite3.Prepare(SQLiteConnection cnn, SQLiteCommand command, String strSql, SQLiteStatement previous, UInt32 timeoutMS, String& strRemain)
+   at System.Data.SQLite.SQLiteCommand.BuildNextCommand()
+   at System.Data.SQLite.SQLiteDataReader.NextResult()
+   at System.Data.SQLite.SQLiteDataReader..ctor(SQLiteCommand cmd, CommandBehavior behave)
+   at System.Data.SQLite.SQLiteCommand.ExecuteReader(CommandBehavior behavior)
+   at System.Data.SQLite.SQLiteCommand.ExecuteNonQuery(CommandBehavior behavior)
+   at s42698b5fe9a4e2aac510e5b6c89976b.EconomyDb.AdjustPoints(SQLiteConnection c, String userId, Int32 seasonId, Int32 delta, String tid)
+[18:35:16.559] [INFO ] [ResolveBet    ] [7d65ec0e] Winner uid=1499951656 uname=ahmadhassanbted payout=20
+[18:35:16.612] [DEBUG] [RecalcRank    ] [7d65ec0e] uid=1499951656 pts=169 old=0(Wood) new=0(Wood) delta=0
+[18:35:16.758] [INFO ] [ResolveBet    ] [7d65ec0e] Bet#10 resolved. Winners=1 Losers=0 RankChanges=1
+[18:35:17.497] [DEBUG] [ChatPayload   ] [3bc8b1fb] ACTION START
+[18:35:17.499] [DEBUG] [EnsureUser    ] [3bc8b1fb] uid=1499951656 uname=ahmadhassanbted season=1
+[18:35:17.500] [DEBUG] [ChatPayload   ] [3bc8b1fb] uid=1499951656 rank=Wood peakRank=Wood pts=169
+[18:35:21.722] [INFO ] [WatchTime     ] [544947b8] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:35:21.726] [INFO ] [WatchTime     ] [544947b8] FORCED 1pt to 1 users.
+[18:37:10] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:37:10.143] [INFO ] [Balance       ] [9e36ec21] ACTION START
+[18:37:10] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:37:10.157] [DEBUG] [ChatPayload   ] [479714fe] ACTION START
+[18:37:10.473] [DEBUG] [EnsureUser    ] [479714fe] uid=1499951656 uname=ahmadhassanbted season=1
+[18:37:10.525] [DEBUG] [EnsureUser    ] [9e36ec21] uid=1499951656 uname=ahmadhassanbted season=1
+[18:37:10.615] [DEBUG] [ChatPayload   ] [479714fe] uid=1499951656 rank=Wood peakRank=Wood pts=170
+[18:37:11.003] [INFO ] [Balance       ] [9e36ec21] uid=1499951656 pts=170 rank=Wood
+[18:37:11.150] [DEBUG] [ChatPayload   ] [e4a3e1c4] ACTION START
+[18:37:11.153] [DEBUG] [EnsureUser    ] [e4a3e1c4] uid=1499951656 uname=ahmadhassanbted season=1
+[18:37:11.155] [DEBUG] [ChatPayload   ] [e4a3e1c4] uid=1499951656 rank=Wood peakRank=Wood pts=170
+[18:37:12] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:37:12.638] [INFO ] [WatchTime     ] [7396c2fe] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:37:13.207] [INFO ] [WatchTime     ] [7396c2fe] FORCED 1pt to 1 users.
+[18:37:17.861] [DEBUG] [ChatPayload   ] [7acbab39] ACTION START
+[18:37:17.864] [DEBUG] [EnsureUser    ] [7acbab39] uid=1499951656 uname=ahmadhassanbted season=1
+[18:37:17.866] [DEBUG] [ChatPayload   ] [7acbab39] uid=1499951656 rank=Wood peakRank=Wood pts=171
+[18:37:18] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:37:18.139] [INFO ] [OpenBet       ] [fa95b4e5] ACTION START
+[18:37:18.416] [INFO ] [OpenBet       ] [fa95b4e5] Bet #11 opened: 'Will this fix work?' (Yes vs No)
+[18:37:18.919] [DEBUG] [ChatPayload   ] [486853c2] ACTION START
+[18:37:19.040] [DEBUG] [EnsureUser    ] [486853c2] uid=1499951656 uname=ahmadhassanbted season=1
+[18:37:19.041] [DEBUG] [ChatPayload   ] [486853c2] uid=1499951656 rank=Wood peakRank=Wood pts=171
+[18:37:24.359] [DEBUG] [ChatPayload   ] [a144670b] ACTION START
+[18:37:24.362] [DEBUG] [EnsureUser    ] [a144670b] uid=1499951656 uname=ahmadhassanbted season=1
+[18:37:24.362] [DEBUG] [ChatPayload   ] [a144670b] uid=1499951656 rank=Wood peakRank=Wood pts=171
+[18:37:24] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:37:24.639] [INFO ] [PlaceBet      ] [6e4cce87] ACTION START
+[18:37:24.938] [DEBUG] [EnsureUser    ] [6e4cce87] uid=1499951656 uname=ahmadhassanbted season=1
+[18:37:24.962] [ERROR] [AdjustPts     ] [6e4cce87] Failed | SQLiteException: SQL logic error
+no such column: updated_at
+     at System.Data.SQLite.SQLite3.Prepare(SQLiteConnection cnn, SQLiteCommand command, String strSql, SQLiteStatement previous, UInt32 timeoutMS, String& strRemain)
+   at System.Data.SQLite.SQLiteCommand.BuildNextCommand()
+   at System.Data.SQLite.SQLiteDataReader.NextResult()
+   at System.Data.SQLite.SQLiteDataReader..ctor(SQLiteCommand cmd, CommandBehavior behave)
+   at System.Data.SQLite.SQLiteCommand.ExecuteReader(CommandBehavior behavior)
+   at System.Data.SQLite.SQLiteCommand.ExecuteNonQuery(CommandBehavior behavior)
+   at y0ccf4d6f0cb4793aedc5effb91519d5.EconomyDb.AdjustPoints(SQLiteConnection c, String userId, Int32 seasonId, Int32 delta, String tid)
+[18:37:24.965] [INFO ] [PlaceBet      ] [6e4cce87] uid=1499951656 bet 10 on [a]Yes in bet#11. Remaining=171
+[18:37:25.455] [DEBUG] [ChatPayload   ] [255e2da0] ACTION START
+[18:37:25.458] [DEBUG] [EnsureUser    ] [255e2da0] uid=1499951656 uname=ahmadhassanbted season=1
+[18:37:25.458] [DEBUG] [ChatPayload   ] [255e2da0] uid=1499951656 rank=Wood peakRank=Wood pts=171
+[18:37:50.154] [DEBUG] [ChatPayload   ] [031fb6bb] ACTION START
+[18:37:50.157] [DEBUG] [EnsureUser    ] [031fb6bb] uid=1499951656 uname=ahmadhassanbted season=1
+[18:37:50.158] [DEBUG] [ChatPayload   ] [031fb6bb] uid=1499951656 rank=Wood peakRank=Wood pts=171
+[18:37:50] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:37:50.428] [INFO ] [LockBet       ] [e95c2fd8] ACTION START
+[18:37:50.715] [INFO ] [LockBet       ] [e95c2fd8] Bet locked.
+[18:37:51.151] [DEBUG] [ChatPayload   ] [bf62b6b8] ACTION START
+[18:37:51.160] [DEBUG] [EnsureUser    ] [bf62b6b8] uid=1499951656 uname=ahmadhassanbted season=1
+[18:37:51.161] [DEBUG] [ChatPayload   ] [bf62b6b8] uid=1499951656 rank=Wood peakRank=Wood pts=171
+[18:37:59.525] [DEBUG] [ChatPayload   ] [23d68543] ACTION START
+[18:37:59.536] [DEBUG] [EnsureUser    ] [23d68543] uid=1499951656 uname=ahmadhassanbted season=1
+[18:37:59.537] [DEBUG] [ChatPayload   ] [23d68543] uid=1499951656 rank=Wood peakRank=Wood pts=171
+[18:37:59] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:37:59.937] [INFO ] [ResolveBet    ] [f705badf] ACTION START
+[18:38:00.157] [INFO ] [ResolveBet    ] [f705badf] Resolving bet#11 winner=[a]Yes
+[18:38:00.165] [INFO ] [ResolveBet    ] [f705badf] Pre-payout snapshot: 1 users recorded.
+[18:38:00.186] [ERROR] [AdjustPts     ] [f705badf] Failed | SQLiteException: SQL logic error
+no such column: updated_at
+     at System.Data.SQLite.SQLite3.Prepare(SQLiteConnection cnn, SQLiteCommand command, String strSql, SQLiteStatement previous, UInt32 timeoutMS, String& strRemain)
+   at System.Data.SQLite.SQLiteCommand.BuildNextCommand()
+   at System.Data.SQLite.SQLiteDataReader.NextResult()
+   at System.Data.SQLite.SQLiteDataReader..ctor(SQLiteCommand cmd, CommandBehavior behave)
+   at System.Data.SQLite.SQLiteCommand.ExecuteReader(CommandBehavior behavior)
+   at System.Data.SQLite.SQLiteCommand.ExecuteNonQuery(CommandBehavior behavior)
+   at ib947c74f6c94c5a99682d0a8a6b2998.EconomyDb.AdjustPoints(SQLiteConnection c, String userId, Int32 seasonId, Int32 delta, String tid)
+[18:38:00.187] [INFO ] [ResolveBet    ] [f705badf] Winner uid=1499951656 uname=ahmadhassanbted payout=20
+[18:38:00.195] [DEBUG] [RecalcRank    ] [f705badf] uid=1499951656 pts=171 old=0(Wood) new=0(Wood) delta=0
+[18:38:00.338] [INFO ] [ResolveBet    ] [f705badf] Bet#11 resolved. Winners=1 Losers=0 RankChanges=1
+[18:38:00.770] [DEBUG] [ChatPayload   ] [45c42a22] ACTION START
+[18:38:00.773] [DEBUG] [EnsureUser    ] [45c42a22] uid=1499951656 uname=ahmadhassanbted season=1
+[18:38:00.774] [DEBUG] [ChatPayload   ] [45c42a22] uid=1499951656 rank=Wood peakRank=Wood pts=171
+[18:38:09.190] [DEBUG] [ChatPayload   ] [684d49b7] ACTION START
+[18:38:09.193] [DEBUG] [EnsureUser    ] [684d49b7] uid=1499951656 uname=ahmadhassanbted season=1
+[18:38:09.194] [DEBUG] [ChatPayload   ] [684d49b7] uid=1499951656 rank=Wood peakRank=Wood pts=171
+[18:38:12.955] [INFO ] [WatchTime     ] [3eaba7c4] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:38:12.969] [INFO ] [WatchTime     ] [3eaba7c4] FORCED 1pt to 1 users.
+[18:38:13.168] [DEBUG] [ChatPayload   ] [226ac43d] ACTION START
+[18:38:13.185] [DEBUG] [EnsureUser    ] [226ac43d] uid=1499951656 uname=ahmadhassanbted season=1
+[18:38:13.186] [DEBUG] [ChatPayload   ] [226ac43d] uid=1499951656 rank=Wood peakRank=Wood pts=172
+[18:38:13.255] [INFO ] [Balance       ] [708ec336] ACTION START
+[18:38:13.275] [DEBUG] [EnsureUser    ] [708ec336] uid=1499951656 uname=ahmadhassanbted season=1
+[18:38:13.685] [INFO ] [Balance       ] [708ec336] uid=1499951656 pts=172 rank=Wood
+[18:38:13.701] [DEBUG] [ChatPayload   ] [c5d70dcb] ACTION START
+[18:38:13.703] [DEBUG] [EnsureUser    ] [c5d70dcb] uid=1499951656 uname=ahmadhassanbted season=1
+[18:38:13.705] [DEBUG] [ChatPayload   ] [c5d70dcb] uid=1499951656 rank=Wood peakRank=Wood pts=172
+[18:40:13] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:40:13.624] [DEBUG] [ChatPayload   ] [ffc35c0a] ACTION START
+[18:40:13.866] [DEBUG] [EnsureUser    ] [ffc35c0a] uid=1499951656 uname=ahmadhassanbted season=1
+[18:40:14.019] [DEBUG] [ChatPayload   ] [ffc35c0a] uid=1499951656 rank=Wood peakRank=Wood pts=172
+[18:40:15.729] [DEBUG] [ChatPayload   ] [ae0fbcc0] ACTION START
+[18:40:15.734] [DEBUG] [EnsureUser    ] [ae0fbcc0] uid=1499951656 uname=ahmadhassanbted season=1
+[18:40:15.735] [DEBUG] [ChatPayload   ] [ae0fbcc0] uid=1499951656 rank=Wood peakRank=Wood pts=172
+[18:40:16] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:40:16.039] [INFO ] [OpenBet       ] [1fb35436] ACTION START
+[18:40:16.272] [INFO ] [OpenBet       ] [1fb35436] Bet #12 opened: 'Will this work?' (Yes vs No)
+[18:40:16.853] [DEBUG] [ChatPayload   ] [ae91e6e7] ACTION START
+[18:40:16.856] [DEBUG] [EnsureUser    ] [ae91e6e7] uid=1499951656 uname=ahmadhassanbted season=1
+[18:40:16.859] [DEBUG] [ChatPayload   ] [ae91e6e7] uid=1499951656 rank=Wood peakRank=Wood pts=172
+[18:40:24.706] [DEBUG] [ChatPayload   ] [e09e7d06] ACTION START
+[18:40:24.708] [DEBUG] [EnsureUser    ] [e09e7d06] uid=1499951656 uname=ahmadhassanbted season=1
+[18:40:24.709] [DEBUG] [ChatPayload   ] [e09e7d06] uid=1499951656 rank=Wood peakRank=Wood pts=172
+[18:40:24] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:40:24.980] [INFO ] [Balance       ] [715a6639] ACTION START
+[18:40:25.226] [DEBUG] [EnsureUser    ] [715a6639] uid=1499951656 uname=ahmadhassanbted season=1
+[18:40:25.680] [INFO ] [Balance       ] [715a6639] uid=1499951656 pts=172 rank=Wood
+[18:40:25.770] [DEBUG] [ChatPayload   ] [c07f23d0] ACTION START
+[18:40:25.773] [DEBUG] [EnsureUser    ] [c07f23d0] uid=1499951656 uname=ahmadhassanbted season=1
+[18:40:25.774] [DEBUG] [ChatPayload   ] [c07f23d0] uid=1499951656 rank=Wood peakRank=Wood pts=172
+[18:40:26] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:40:26.675] [INFO ] [WatchTime     ] [926c04f0] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:40:26.960] [INFO ] [WatchTime     ] [926c04f0] FORCED 1pt to 1 users.
+[18:40:28.268] [DEBUG] [ChatPayload   ] [fc9ccabc] ACTION START
+[18:40:28.272] [DEBUG] [EnsureUser    ] [fc9ccabc] uid=1499951656 uname=ahmadhassanbted season=1
+[18:40:28.273] [DEBUG] [ChatPayload   ] [fc9ccabc] uid=1499951656 rank=Wood peakRank=Wood pts=173
+[18:40:28.360] [INFO ] [OpenBet       ] [0fd1ef1c] ACTION START
+[18:40:28.831] [WARN ] [OpenBet       ] [0fd1ef1c] Attempted to open bet while one active.
+[18:40:28.959] [DEBUG] [ChatPayload   ] [4eb9ebcf] ACTION START
+[18:40:28.968] [DEBUG] [EnsureUser    ] [4eb9ebcf] uid=1499951656 uname=ahmadhassanbted season=1
+[18:40:28.969] [DEBUG] [ChatPayload   ] [4eb9ebcf] uid=1499951656 rank=Wood peakRank=Wood pts=173
+[18:40:34.632] [DEBUG] [ChatPayload   ] [a50face1] ACTION START
+[18:40:34.634] [DEBUG] [EnsureUser    ] [a50face1] uid=1499951656 uname=ahmadhassanbted season=1
+[18:40:34.635] [DEBUG] [ChatPayload   ] [a50face1] uid=1499951656 rank=Wood peakRank=Wood pts=173
+[18:40:34] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:40:34.924] [INFO ] [PlaceBet      ] [0f158f25] ACTION START
+[18:40:35.216] [DEBUG] [EnsureUser    ] [0f158f25] uid=1499951656 uname=ahmadhassanbted season=1
+[18:40:35.222] [DEBUG] [AdjustPts     ] [0f158f25] uid=1499951656 delta=-10
+[18:40:35.225] [INFO ] [PlaceBet      ] [0f158f25] uid=1499951656 bet 10 on [a]Yes in bet#12. Remaining=163
+[18:40:35.700] [DEBUG] [ChatPayload   ] [2ccdc326] ACTION START
+[18:40:35.703] [DEBUG] [EnsureUser    ] [2ccdc326] uid=1499951656 uname=ahmadhassanbted season=1
+[18:40:35.703] [DEBUG] [ChatPayload   ] [2ccdc326] uid=1499951656 rank=Wood peakRank=Wood pts=163
+[18:40:55.051] [DEBUG] [ChatPayload   ] [3ffa954a] ACTION START
+[18:40:55.056] [DEBUG] [EnsureUser    ] [3ffa954a] uid=1499951656 uname=ahmadhassanbted season=1
+[18:40:55.058] [DEBUG] [ChatPayload   ] [3ffa954a] uid=1499951656 rank=Wood peakRank=Wood pts=163
+[18:40:55] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:40:55.524] [INFO ] [LockBet       ] [1c47576c] ACTION START
+[18:40:55.985] [INFO ] [LockBet       ] [1c47576c] Bet locked.
+[18:40:56.565] [DEBUG] [ChatPayload   ] [051ea4e3] ACTION START
+[18:40:56.568] [DEBUG] [EnsureUser    ] [051ea4e3] uid=1499951656 uname=ahmadhassanbted season=1
+[18:40:56.571] [DEBUG] [ChatPayload   ] [051ea4e3] uid=1499951656 rank=Wood peakRank=Wood pts=163
+[18:41:00.643] [DEBUG] [ChatPayload   ] [90f6facd] ACTION START
+[18:41:00.654] [DEBUG] [EnsureUser    ] [90f6facd] uid=1499951656 uname=ahmadhassanbted season=1
+[18:41:00.656] [DEBUG] [ChatPayload   ] [90f6facd] uid=1499951656 rank=Wood peakRank=Wood pts=163
+[18:41:01] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:41:01.054] [INFO ] [ResolveBet    ] [570af8c6] ACTION START
+[18:41:01.268] [INFO ] [ResolveBet    ] [570af8c6] Resolving bet#12 winner=[a]Yes
+[18:41:01.276] [INFO ] [ResolveBet    ] [570af8c6] Pre-payout snapshot: 1 users recorded.
+[18:41:01.278] [DEBUG] [AdjustPts     ] [570af8c6] uid=1499951656 delta=+20
+[18:41:01.279] [INFO ] [ResolveBet    ] [570af8c6] Winner uid=1499951656 uname=ahmadhassanbted payout=20
+[18:41:01.347] [DEBUG] [RecalcRank    ] [570af8c6] uid=1499951656 pts=183 old=0(Wood) new=0(Wood) delta=0
+[18:41:01.488] [INFO ] [ResolveBet    ] [570af8c6] Bet#12 resolved. Winners=1 Losers=0 RankChanges=1
+[18:41:02.008] [DEBUG] [ChatPayload   ] [8322508d] ACTION START
+[18:41:02.010] [DEBUG] [EnsureUser    ] [8322508d] uid=1499951656 uname=ahmadhassanbted season=1
+[18:41:02.011] [DEBUG] [ChatPayload   ] [8322508d] uid=1499951656 rank=Wood peakRank=Wood pts=183
+[18:41:06.939] [DEBUG] [ChatPayload   ] [3a182c4d] ACTION START
+[18:41:06.941] [DEBUG] [EnsureUser    ] [3a182c4d] uid=1499951656 uname=ahmadhassanbted season=1
+[18:41:06.942] [DEBUG] [ChatPayload   ] [3a182c4d] uid=1499951656 rank=Wood peakRank=Wood pts=183
+[18:41:07.029] [INFO ] [Balance       ] [4626bd9e] ACTION START
+[18:41:07.047] [DEBUG] [EnsureUser    ] [4626bd9e] uid=1499951656 uname=ahmadhassanbted season=1
+[18:41:07.562] [INFO ] [Balance       ] [4626bd9e] uid=1499951656 pts=183 rank=Wood
+[18:41:07.657] [DEBUG] [ChatPayload   ] [a38dd5c3] ACTION START
+[18:41:07.673] [DEBUG] [EnsureUser    ] [a38dd5c3] uid=1499951656 uname=ahmadhassanbted season=1
+[18:41:07.673] [DEBUG] [ChatPayload   ] [a38dd5c3] uid=1499951656 rank=Wood peakRank=Wood pts=183
+[18:41:27.298] [INFO ] [WatchTime     ] [aa5d56c1] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:41:27.307] [INFO ] [WatchTime     ] [aa5d56c1] FORCED 1pt to 1 users.
+[18:42:28.125] [INFO ] [WatchTime     ] [6d6c2aaf] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:42:28.128] [INFO ] [WatchTime     ] [6d6c2aaf] FORCED 1pt to 1 users.
+[18:43:28.866] [INFO ] [WatchTime     ] [14293f89] ACTION START (FORCED OFFLINE OVERRIDE)
+[18:43:28.867] [INFO ] [WatchTime     ] [14293f89] FORCED 1pt to 1 users.

@@ -1,0 +1,426 @@
+[18:04:25.563] [DEBUG] [ChatPayload   ] [4b09933b] ACTION START
+[18:04:25.565] [DEBUG] [EnsureUser    ] [4b09933b] uid=1499951656 uname=ahmadhassanbted season=1
+[18:04:25.566] [DEBUG] [ChatPayload   ] [4b09933b] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:04:31.726] [INFO ] [WatchTime     ] [2c067f33] ACTION START
+[18:04:31.726] [WARN ] [WatchTime     ] [2c067f33] No 'users' arg found — nothing to process.
+[18:05:06.144] [INFO ] [WatchTime     ] [ac805ac7] ACTION START
+[18:05:06.144] [WARN ] [WatchTime     ] [ac805ac7] No 'users' arg found — nothing to process.
+[18:05:31.726] [INFO ] [WatchTime     ] [35b7ddbe] ACTION START
+[18:05:31.726] [WARN ] [WatchTime     ] [35b7ddbe] No 'users' arg found — nothing to process.
+[18:05:45.321] [DEBUG] [ChatPayload   ] [08adbb67] ACTION START
+[18:05:45.328] [DEBUG] [EnsureUser    ] [08adbb67] uid=1499951656 uname=ahmadhassanbted season=1
+[18:05:45.328] [DEBUG] [ChatPayload   ] [08adbb67] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:06:06.971] [INFO ] [WatchTime     ] [c4a795d9] ACTION START
+[18:06:06.973] [WARN ] [WatchTime     ] [c4a795d9] No 'users' arg found — nothing to process.
+[18:06:20.639] [DEBUG] [ChatPayload   ] [570460e9] ACTION START
+[18:06:20.649] [DEBUG] [EnsureUser    ] [570460e9] uid=1499951656 uname=ahmadhassanbted season=1
+[18:06:20.649] [DEBUG] [ChatPayload   ] [570460e9] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:06:20.740] [INFO ] [Balance       ] [59dc924c] ACTION START
+[18:06:20.760] [DEBUG] [EnsureUser    ] [59dc924c] uid=1499951656 uname=ahmadhassanbted season=1
+[18:06:21.218] [DEBUG] [ChatPayload   ] [c07e69fb] ACTION START
+[18:06:21.222] [DEBUG] [EnsureUser    ] [c07e69fb] uid=1499951656 uname=ahmadhassanbted season=1
+[18:06:21.222] [DEBUG] [ChatPayload   ] [c07e69fb] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:06:21.480] [INFO ] [Balance       ] [59dc924c] uid=1499951656 pts=0 rank=Wood
+[18:06:31.758] [INFO ] [WatchTime     ] [a1b02cbe] ACTION START
+[18:06:31.759] [WARN ] [WatchTime     ] [a1b02cbe] No 'users' arg found — nothing to process.
+[18:06:47.292] [DEBUG] [ChatPayload   ] [9428b4dd] ACTION START
+[18:06:47.353] [DEBUG] [EnsureUser    ] [9428b4dd] uid=1499951656 uname=ahmadhassanbted season=1
+[18:06:47.354] [DEBUG] [ChatPayload   ] [9428b4dd] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:06:47.521] [INFO ] [Balance       ] [61601269] ACTION START
+[18:06:47.568] [DEBUG] [EnsureUser    ] [61601269] uid=1499951656 uname=ahmadhassanbted season=1
+[18:06:47.997] [INFO ] [Balance       ] [61601269] uid=1499951656 pts=0 rank=Wood
+[18:06:48.099] [DEBUG] [ChatPayload   ] [6b28ae53] ACTION START
+[18:06:48.101] [DEBUG] [EnsureUser    ] [6b28ae53] uid=1499951656 uname=ahmadhassanbted season=1
+[18:06:48.101] [DEBUG] [ChatPayload   ] [6b28ae53] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:07:07.598] [INFO ] [WatchTime     ] [807f9e8d] ACTION START
+[18:07:07.599] [WARN ] [WatchTime     ] [807f9e8d] No 'users' arg found — nothing to process.
+[18:07:31.751] [INFO ] [WatchTime     ] [5635250c] ACTION START
+[18:07:31.755] [WARN ] [WatchTime     ] [5635250c] No 'users' arg found — nothing to process.
+[18:08:08.284] [INFO ] [WatchTime     ] [924b5c26] ACTION START
+[18:08:08.286] [WARN ] [WatchTime     ] [924b5c26] No 'users' arg found — nothing to process.
+[18:08:32.055] [INFO ] [WatchTime     ] [b050a143] ACTION START
+[18:08:32.057] [WARN ] [WatchTime     ] [b050a143] No 'users' arg found — nothing to process.
+[18:09:08.923] [INFO ] [WatchTime     ] [dbaa5a32] ACTION START
+[18:09:08.924] [WARN ] [WatchTime     ] [dbaa5a32] No 'users' arg found — nothing to process.
+[18:09:31.757] [INFO ] [WatchTime     ] [04d13d13] ACTION START
+[18:09:31.758] [WARN ] [WatchTime     ] [04d13d13] No 'users' arg found — nothing to process.
+[18:10:09.613] [INFO ] [WatchTime     ] [ce2fcf9a] ACTION START
+[18:10:09.613] [WARN ] [WatchTime     ] [ce2fcf9a] No 'users' arg found — nothing to process.
+[18:10:31.771] [INFO ] [WatchTime     ] [b28dd74c] ACTION START
+[18:10:31.772] [WARN ] [WatchTime     ] [b28dd74c] No 'users' arg found — nothing to process.
+[18:11:10.248] [INFO ] [WatchTime     ] [f6d98205] ACTION START
+[18:11:10.249] [WARN ] [WatchTime     ] [f6d98205] No 'users' arg found — nothing to process.
+[18:11:31.793] [INFO ] [WatchTime     ] [301d058d] ACTION START
+[18:11:31.794] [WARN ] [WatchTime     ] [301d058d] No 'users' arg found — nothing to process.
+[18:12:10.877] [INFO ] [WatchTime     ] [8feeeffd] ACTION START
+[18:12:10.878] [WARN ] [WatchTime     ] [8feeeffd] No 'users' arg found — nothing to process.
+[18:12:31.794] [INFO ] [WatchTime     ] [a6a15952] ACTION START
+[18:12:31.795] [WARN ] [WatchTime     ] [a6a15952] No 'users' arg found — nothing to process.
+[18:13:11.526] [INFO ] [WatchTime     ] [5376919b] ACTION START
+[18:13:11.526] [WARN ] [WatchTime     ] [5376919b] No 'users' arg found — nothing to process.
+[18:13:31.804] [INFO ] [WatchTime     ] [b0368f8a] ACTION START
+[18:13:31.805] [WARN ] [WatchTime     ] [b0368f8a] No 'users' arg found — nothing to process.
+[18:14:12.214] [INFO ] [WatchTime     ] [fba53f37] ACTION START
+[18:14:12.214] [WARN ] [WatchTime     ] [fba53f37] No 'users' arg found — nothing to process.
+[18:14:31.823] [INFO ] [WatchTime     ] [3c508cd7] ACTION START
+[18:14:31.824] [WARN ] [WatchTime     ] [3c508cd7] No 'users' arg found — nothing to process.
+[18:14:42.578] [INFO ] [EternalCheck  ] [028e352e] ACTION START
+[18:14:42.583] [INFO ] [EternalCheck  ] [028e352e] Eternal candidates: 0
+[18:14:42.584] [INFO ] [EternalCheck  ] [028e352e] ACTION COMPLETE
+[18:15:12.855] [INFO ] [WatchTime     ] [e686be3a] ACTION START
+[18:15:12.855] [WARN ] [WatchTime     ] [e686be3a] No 'users' arg found — nothing to process.
+[18:15:31.822] [INFO ] [WatchTime     ] [ec9d3144] ACTION START
+[18:15:31.823] [WARN ] [WatchTime     ] [ec9d3144] No 'users' arg found — nothing to process.
+[18:16:13.467] [INFO ] [WatchTime     ] [7eea4620] ACTION START
+[18:16:13.467] [WARN ] [WatchTime     ] [7eea4620] No 'users' arg found — nothing to process.
+[18:16:32.371] [INFO ] [WatchTime     ] [ce40abe5] ACTION START
+[18:16:32.372] [WARN ] [WatchTime     ] [ce40abe5] No 'users' arg found — nothing to process.
+[18:17:14.080] [INFO ] [WatchTime     ] [1d756782] ACTION START
+[18:17:14.081] [WARN ] [WatchTime     ] [1d756782] No 'users' arg found — nothing to process.
+[18:17:31.845] [INFO ] [WatchTime     ] [192ef6be] ACTION START
+[18:17:31.846] [WARN ] [WatchTime     ] [192ef6be] No 'users' arg found — nothing to process.
+[18:18:14.782] [INFO ] [WatchTime     ] [892346a7] ACTION START
+[18:18:14.782] [WARN ] [WatchTime     ] [892346a7] No 'users' arg found — nothing to process.
+[18:18:32.379] [INFO ] [WatchTime     ] [9f8253a8] ACTION START
+[18:18:32.380] [WARN ] [WatchTime     ] [9f8253a8] No 'users' arg found — nothing to process.
+[18:19:15.454] [INFO ] [WatchTime     ] [fe672008] ACTION START
+[18:19:15.454] [WARN ] [WatchTime     ] [fe672008] No 'users' arg found — nothing to process.
+[18:19:31.874] [INFO ] [WatchTime     ] [199d1a2a] ACTION START
+[18:19:31.875] [WARN ] [WatchTime     ] [199d1a2a] No 'users' arg found — nothing to process.
+[18:19:56.303] [DEBUG] [ChatPayload   ] [df171f66] ACTION START
+[18:19:56.310] [DEBUG] [EnsureUser    ] [df171f66] uid=1499951656 uname=ahmadhassanbted season=1
+[18:19:56.311] [DEBUG] [ChatPayload   ] [df171f66] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:19:56.377] [INFO ] [Balance       ] [da3ed3f4] ACTION START
+[18:19:56.389] [DEBUG] [EnsureUser    ] [da3ed3f4] uid=1499951656 uname=ahmadhassanbted season=1
+[18:19:56.837] [INFO ] [Balance       ] [da3ed3f4] uid=1499951656 pts=0 rank=Wood
+[18:19:56.869] [DEBUG] [ChatPayload   ] [2b8d51da] ACTION START
+[18:19:56.870] [DEBUG] [EnsureUser    ] [2b8d51da] uid=1499951656 uname=ahmadhassanbted season=1
+[18:19:56.871] [DEBUG] [ChatPayload   ] [2b8d51da] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:20:16.045] [INFO ] [WatchTime     ] [c607c7d0] ACTION START
+[18:20:16.047] [WARN ] [WatchTime     ] [c607c7d0] No 'users' arg found — nothing to process.
+[18:20:31.889] [INFO ] [WatchTime     ] [bcba0da2] ACTION START
+[18:20:31.890] [WARN ] [WatchTime     ] [bcba0da2] No 'users' arg found — nothing to process.
+[18:21:16.621] [INFO ] [WatchTime     ] [1434d18c] ACTION START
+[18:21:16.622] [WARN ] [WatchTime     ] [1434d18c] No 'users' arg found — nothing to process.
+[18:21:32.201] [INFO ] [WatchTime     ] [d9451136] ACTION START
+[18:21:32.202] [WARN ] [WatchTime     ] [d9451136] No 'users' arg found — nothing to process.
+[18:22:17.194] [INFO ] [WatchTime     ] [3bea7556] ACTION START
+[18:22:17.195] [WARN ] [WatchTime     ] [3bea7556] No 'users' arg found — nothing to process.
+[18:22:31.897] [INFO ] [WatchTime     ] [86de9ce2] ACTION START
+[18:22:31.899] [WARN ] [WatchTime     ] [86de9ce2] No 'users' arg found — nothing to process.
+[18:23:17.821] [INFO ] [WatchTime     ] [69c4b764] ACTION START
+[18:23:17.823] [WARN ] [WatchTime     ] [69c4b764] No 'users' arg found — nothing to process.
+[18:23:31.914] [INFO ] [WatchTime     ] [03a497f9] ACTION START
+[18:23:31.915] [WARN ] [WatchTime     ] [03a497f9] No 'users' arg found — nothing to process.
+[18:24:18.445] [INFO ] [WatchTime     ] [069adee9] ACTION START
+[18:24:18.446] [WARN ] [WatchTime     ] [069adee9] No 'users' arg found — nothing to process.
+[18:24:31.914] [INFO ] [WatchTime     ] [159a5d0e] ACTION START
+[18:24:31.916] [WARN ] [WatchTime     ] [159a5d0e] No 'users' arg found — nothing to process.
+[18:25:19.046] [INFO ] [WatchTime     ] [30c52529] ACTION START
+[18:25:19.047] [WARN ] [WatchTime     ] [30c52529] No 'users' arg found — nothing to process.
+[18:25:31.911] [INFO ] [WatchTime     ] [237d4678] ACTION START
+[18:25:31.912] [WARN ] [WatchTime     ] [237d4678] No 'users' arg found — nothing to process.
+[18:26:19.746] [INFO ] [WatchTime     ] [cc65c43b] ACTION START
+[18:26:19.746] [WARN ] [WatchTime     ] [cc65c43b] No 'users' arg found — nothing to process.
+[18:26:31.935] [INFO ] [WatchTime     ] [5dbac56d] ACTION START
+[18:26:31.937] [WARN ] [WatchTime     ] [5dbac56d] No 'users' arg found — nothing to process.
+[18:26:57.708] [DEBUG] [ChatPayload   ] [81b9a316] ACTION START
+[18:26:57.714] [DEBUG] [EnsureUser    ] [81b9a316] uid=1499951656 uname=ahmadhassanbted season=1
+[18:26:57.716] [DEBUG] [ChatPayload   ] [81b9a316] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:26:57.776] [INFO ] [Balance       ] [13b53463] ACTION START
+[18:26:57.782] [DEBUG] [EnsureUser    ] [13b53463] uid=1499951656 uname=ahmadhassanbted season=1
+[18:26:58.218] [INFO ] [Balance       ] [13b53463] uid=1499951656 pts=0 rank=Wood
+[18:26:58.241] [DEBUG] [ChatPayload   ] [a469692d] ACTION START
+[18:26:58.251] [DEBUG] [EnsureUser    ] [a469692d] uid=1499951656 uname=ahmadhassanbted season=1
+[18:26:58.251] [DEBUG] [ChatPayload   ] [a469692d] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:27:03.274] [DEBUG] [ChatPayload   ] [3624c6e2] ACTION START
+[18:27:03.276] [DEBUG] [EnsureUser    ] [3624c6e2] uid=1499951656 uname=ahmadhassanbted season=1
+[18:27:03.276] [DEBUG] [ChatPayload   ] [3624c6e2] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:27:03.321] [INFO ] [Balance       ] [91ac560c] ACTION START
+[18:27:03.323] [DEBUG] [EnsureUser    ] [91ac560c] uid=1499951656 uname=ahmadhassanbted season=1
+[18:27:04.209] [INFO ] [Balance       ] [91ac560c] uid=1499951656 pts=0 rank=Wood
+[18:27:04.234] [DEBUG] [ChatPayload   ] [82f635b7] ACTION START
+[18:27:04.235] [DEBUG] [EnsureUser    ] [82f635b7] uid=1499951656 uname=ahmadhassanbted season=1
+[18:27:04.237] [DEBUG] [ChatPayload   ] [82f635b7] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:27:20.406] [INFO ] [WatchTime     ] [7b7f819c] ACTION START
+[18:27:20.406] [WARN ] [WatchTime     ] [7b7f819c] No 'users' arg found — nothing to process.
+[18:27:32.452] [INFO ] [WatchTime     ] [445988a8] ACTION START
+[18:27:32.453] [WARN ] [WatchTime     ] [445988a8] No 'users' arg found — nothing to process.
+[18:28:21.006] [INFO ] [WatchTime     ] [1d1b34bd] ACTION START
+[18:28:21.007] [WARN ] [WatchTime     ] [1d1b34bd] No 'users' arg found — nothing to process.
+[18:28:31.940] [INFO ] [WatchTime     ] [ebd308e5] ACTION START
+[18:28:31.941] [WARN ] [WatchTime     ] [ebd308e5] No 'users' arg found — nothing to process.
+[18:28:54.381] [DEBUG] [ChatPayload   ] [2e18ea30] ACTION START
+[18:28:54.388] [DEBUG] [EnsureUser    ] [2e18ea30] uid=1499951656 uname=ahmadhassanbted season=1
+[18:28:54.388] [DEBUG] [ChatPayload   ] [2e18ea30] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:28:54.461] [INFO ] [Balance       ] [42e3c5db] ACTION START
+[18:28:54.469] [DEBUG] [EnsureUser    ] [42e3c5db] uid=1499951656 uname=ahmadhassanbted season=1
+[18:28:54.879] [INFO ] [Balance       ] [42e3c5db] uid=1499951656 pts=0 rank=Wood
+[18:28:54.904] [DEBUG] [ChatPayload   ] [aef6c10f] ACTION START
+[18:28:54.905] [DEBUG] [EnsureUser    ] [aef6c10f] uid=1499951656 uname=ahmadhassanbted season=1
+[18:28:54.905] [DEBUG] [ChatPayload   ] [aef6c10f] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:29:21.674] [INFO ] [WatchTime     ] [503b04fb] ACTION START
+[18:29:21.675] [WARN ] [WatchTime     ] [503b04fb] No 'users' arg found — nothing to process.
+[18:29:31.960] [INFO ] [WatchTime     ] [a76e22d0] ACTION START
+[18:29:31.961] [WARN ] [WatchTime     ] [a76e22d0] No 'users' arg found — nothing to process.
+[18:29:42.896] [INFO ] [EternalCheck  ] [fdbc7029] ACTION START
+[18:29:42.912] [INFO ] [EternalCheck  ] [fdbc7029] Eternal candidates: 0
+[18:29:42.912] [INFO ] [EternalCheck  ] [fdbc7029] ACTION COMPLETE
+[18:30:22.312] [INFO ] [WatchTime     ] [8af2ccd5] ACTION START
+[18:30:22.315] [WARN ] [WatchTime     ] [8af2ccd5] No 'users' arg found — nothing to process.
+[18:30:31.975] [INFO ] [WatchTime     ] [5b19f3d2] ACTION START
+[18:30:31.976] [WARN ] [WatchTime     ] [5b19f3d2] No 'users' arg found — nothing to process.
+[18:31:22.937] [INFO ] [WatchTime     ] [f3042410] ACTION START
+[18:31:22.938] [WARN ] [WatchTime     ] [f3042410] No 'users' arg found — nothing to process.
+[18:31:31.979] [INFO ] [WatchTime     ] [d58656d8] ACTION START
+[18:31:31.982] [WARN ] [WatchTime     ] [d58656d8] No 'users' arg found — nothing to process.
+[18:32:09.638] [DEBUG] [ChatPayload   ] [a0956bb7] ACTION START
+[18:32:09.644] [DEBUG] [EnsureUser    ] [a0956bb7] uid=1499951656 uname=ahmadhassanbted season=1
+[18:32:09.646] [DEBUG] [ChatPayload   ] [a0956bb7] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:32:09.699] [INFO ] [Balance       ] [fdba8fe5] ACTION START
+[18:32:09.711] [DEBUG] [EnsureUser    ] [fdba8fe5] uid=1499951656 uname=ahmadhassanbted season=1
+[18:32:10.124] [INFO ] [Balance       ] [fdba8fe5] uid=1499951656 pts=0 rank=Wood
+[18:32:10.152] [DEBUG] [ChatPayload   ] [2b453a3d] ACTION START
+[18:32:10.154] [DEBUG] [EnsureUser    ] [2b453a3d] uid=1499951656 uname=ahmadhassanbted season=1
+[18:32:10.155] [DEBUG] [ChatPayload   ] [2b453a3d] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:32:23.553] [INFO ] [WatchTime     ] [51db0182] ACTION START
+[18:32:23.555] [WARN ] [WatchTime     ] [51db0182] No 'users' arg found — nothing to process.
+[18:32:31.985] [INFO ] [WatchTime     ] [3fa66e39] ACTION START
+[18:32:31.987] [WARN ] [WatchTime     ] [3fa66e39] No 'users' arg found — nothing to process.
+[18:33:24.180] [INFO ] [WatchTime     ] [0924e317] ACTION START
+[18:33:24.181] [WARN ] [WatchTime     ] [0924e317] No 'users' arg found — nothing to process.
+[18:33:32.504] [INFO ] [WatchTime     ] [6f8e5f99] ACTION START
+[18:33:32.504] [WARN ] [WatchTime     ] [6f8e5f99] No 'users' arg found — nothing to process.
+[18:33:56.604] [DEBUG] [ChatPayload   ] [d44da1db] ACTION START
+[18:33:56.605] [DEBUG] [EnsureUser    ] [d44da1db] uid=1499951656 uname=ahmadhassanbted season=1
+[18:33:56.606] [DEBUG] [ChatPayload   ] [d44da1db] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:34:06.151] [DEBUG] [ChatPayload   ] [b254188d] ACTION START
+[18:34:06.153] [DEBUG] [EnsureUser    ] [b254188d] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:06.154] [DEBUG] [ChatPayload   ] [b254188d] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:34:06.216] [INFO ] [Balance       ] [a3837c44] ACTION START
+[18:34:06.221] [DEBUG] [EnsureUser    ] [a3837c44] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:06.634] [INFO ] [Balance       ] [a3837c44] uid=1499951656 pts=0 rank=Wood
+[18:34:06.666] [DEBUG] [ChatPayload   ] [6376d86a] ACTION START
+[18:34:06.681] [DEBUG] [EnsureUser    ] [6376d86a] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:06.681] [DEBUG] [ChatPayload   ] [6376d86a] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:34:12.352] [DEBUG] [ChatPayload   ] [a1a3aec9] ACTION START
+[18:34:12.354] [DEBUG] [EnsureUser    ] [a1a3aec9] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:12.355] [DEBUG] [ChatPayload   ] [a1a3aec9] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:34:12.400] [INFO ] [Balance       ] [fa12cf9d] ACTION START
+[18:34:12.400] [DEBUG] [EnsureUser    ] [fa12cf9d] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:12.803] [INFO ] [Balance       ] [fa12cf9d] uid=1499951656 pts=0 rank=Wood
+[18:34:12.830] [DEBUG] [ChatPayload   ] [8290a08e] ACTION START
+[18:34:12.832] [DEBUG] [EnsureUser    ] [8290a08e] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:12.833] [DEBUG] [ChatPayload   ] [8290a08e] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:34:21.976] [DEBUG] [ChatPayload   ] [345ddd47] ACTION START
+[18:34:21.978] [DEBUG] [EnsureUser    ] [345ddd47] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:21.978] [DEBUG] [ChatPayload   ] [345ddd47] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:34:22] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:34:22.775] [INFO ] [Annuncio      ] [4e381bdb] ACTION START
+[18:34:23.074] [DEBUG] [EnsureUser    ] [4e381bdb] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:23.518] [DEBUG] [ChatPayload   ] [046e99dd] ACTION START
+[18:34:23.534] [DEBUG] [EnsureUser    ] [046e99dd] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:23.535] [DEBUG] [ChatPayload   ] [046e99dd] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:34:24.827] [INFO ] [WatchTime     ] [01158f29] ACTION START
+[18:34:24.827] [WARN ] [WatchTime     ] [01158f29] No 'users' arg found — nothing to process.
+[18:34:27.924] [DEBUG] [ChatPayload   ] [786160a6] ACTION START
+[18:34:27.927] [DEBUG] [EnsureUser    ] [786160a6] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:27.927] [DEBUG] [ChatPayload   ] [786160a6] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:34:28] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:34:28.211] [INFO ] [OpenBet       ] [a85b38de] ACTION START
+[18:34:28.430] [INFO ] [OpenBet       ] [a85b38de] Bet #1 opened: 'Will Ahmad graduate software engineering next month?' (Yes vs No)
+[18:34:28.868] [DEBUG] [ChatPayload   ] [965b0f2f] ACTION START
+[18:34:28.879] [DEBUG] [EnsureUser    ] [965b0f2f] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:28.880] [DEBUG] [ChatPayload   ] [965b0f2f] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:34:32.006] [INFO ] [WatchTime     ] [e24979cc] ACTION START
+[18:34:32.007] [WARN ] [WatchTime     ] [e24979cc] No 'users' arg found — nothing to process.
+[18:34:41.916] [DEBUG] [ChatPayload   ] [88624b22] ACTION START
+[18:34:41.919] [DEBUG] [EnsureUser    ] [88624b22] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:41.919] [DEBUG] [ChatPayload   ] [88624b22] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:34:42] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:34:42.180] [INFO ] [PlaceBet      ] [0262356e] ACTION START
+[18:34:42.416] [DEBUG] [EnsureUser    ] [0262356e] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:42.873] [DEBUG] [ChatPayload   ] [8db0528a] ACTION START
+[18:34:42.891] [DEBUG] [EnsureUser    ] [8db0528a] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:42.892] [DEBUG] [ChatPayload   ] [8db0528a] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:34:47.862] [DEBUG] [ChatPayload   ] [a6d7d277] ACTION START
+[18:34:47.864] [DEBUG] [EnsureUser    ] [a6d7d277] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:47.864] [DEBUG] [ChatPayload   ] [a6d7d277] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:34:48] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:34:48.111] [INFO ] [LockBet       ] [c6cb8354] ACTION START
+[18:34:48.344] [INFO ] [LockBet       ] [c6cb8354] Bet locked.
+[18:34:48.791] [DEBUG] [ChatPayload   ] [e4956e3c] ACTION START
+[18:34:48.816] [DEBUG] [EnsureUser    ] [e4956e3c] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:48.816] [DEBUG] [ChatPayload   ] [e4956e3c] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:34:52.768] [DEBUG] [ChatPayload   ] [58956bea] ACTION START
+[18:34:52.771] [DEBUG] [EnsureUser    ] [58956bea] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:52.771] [DEBUG] [ChatPayload   ] [58956bea] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:34:53] [SYSTEM] [----] Economy logger initialised. DB=C:\StreamerBot\Data\economy.db
+[18:34:53.017] [INFO ] [ResolveBet    ] [42f604b0] ACTION START
+[18:34:53.252] [INFO ] [ResolveBet    ] [42f604b0] Resolving bet#1 winner=[a]Yes
+[18:34:53.257] [INFO ] [ResolveBet    ] [42f604b0] Pre-payout snapshot: 0 users recorded.
+[18:34:53.410] [INFO ] [ResolveBet    ] [42f604b0] Bet#1 resolved. Winners=0 Losers=0 RankChanges=0
+[18:34:53.848] [DEBUG] [ChatPayload   ] [e42c6363] ACTION START
+[18:34:53.868] [DEBUG] [EnsureUser    ] [e42c6363] uid=1499951656 uname=ahmadhassanbted season=1
+[18:34:53.869] [DEBUG] [ChatPayload   ] [e42c6363] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:35:17.853] [DEBUG] [ChatPayload   ] [aa0c4803] ACTION START
+[18:35:17.855] [DEBUG] [EnsureUser    ] [aa0c4803] uid=1499951656 uname=ahmadhassanbted season=1
+[18:35:17.855] [DEBUG] [ChatPayload   ] [aa0c4803] uid=1499951656 rank=Wood peakRank=Wood pts=0
+[18:35:25.450] [INFO ] [WatchTime     ] [2b1f7f73] ACTION START
+[18:35:25.451] [WARN ] [WatchTime     ] [2b1f7f73] No 'users' arg found — nothing to process.
+[18:35:32.012] [INFO ] [WatchTime     ] [255517e3] ACTION START
+[18:35:32.013] [WARN ] [WatchTime     ] [255517e3] No 'users' arg found — nothing to process.
+[18:36:26.050] [INFO ] [WatchTime     ] [ba0a44b0] ACTION START
+[18:36:26.051] [WARN ] [WatchTime     ] [ba0a44b0] No 'users' arg found — nothing to process.
+[18:36:32.025] [INFO ] [WatchTime     ] [fe9d3340] ACTION START
+[18:36:32.026] [WARN ] [WatchTime     ] [fe9d3340] No 'users' arg found — nothing to process.
+[18:37:26.659] [INFO ] [WatchTime     ] [6d910d90] ACTION START
+[18:37:26.659] [WARN ] [WatchTime     ] [6d910d90] No 'users' arg found — nothing to process.
+[18:37:32.035] [INFO ] [WatchTime     ] [3240a3a2] ACTION START
+[18:37:32.035] [WARN ] [WatchTime     ] [3240a3a2] No 'users' arg found — nothing to process.
+[18:38:27.252] [INFO ] [WatchTime     ] [3ec8675e] ACTION START
+[18:38:27.254] [WARN ] [WatchTime     ] [3ec8675e] No 'users' arg found — nothing to process.
+[18:38:32.551] [INFO ] [WatchTime     ] [7aaa5f54] ACTION START
+[18:38:32.552] [WARN ] [WatchTime     ] [7aaa5f54] No 'users' arg found — nothing to process.
+[18:39:27.837] [INFO ] [WatchTime     ] [68b6a24e] ACTION START
+[18:39:27.838] [WARN ] [WatchTime     ] [68b6a24e] No 'users' arg found — nothing to process.
+[18:39:32.054] [INFO ] [WatchTime     ] [4aa10c4b] ACTION START
+[18:39:32.055] [WARN ] [WatchTime     ] [4aa10c4b] No 'users' arg found — nothing to process.
+[18:40:28.476] [INFO ] [WatchTime     ] [90e5d3d2] ACTION START
+[18:40:28.477] [WARN ] [WatchTime     ] [90e5d3d2] No 'users' arg found — nothing to process.
+[18:40:32.569] [INFO ] [WatchTime     ] [5f25287e] ACTION START
+[18:40:32.571] [WARN ] [WatchTime     ] [5f25287e] No 'users' arg found — nothing to process.
+[18:41:29.081] [INFO ] [WatchTime     ] [dc175fb1] ACTION START
+[18:41:29.083] [WARN ] [WatchTime     ] [dc175fb1] No 'users' arg found — nothing to process.
+[18:41:32.059] [INFO ] [WatchTime     ] [9bc2e150] ACTION START
+[18:41:32.060] [WARN ] [WatchTime     ] [9bc2e150] No 'users' arg found — nothing to process.
+[18:42:29.723] [INFO ] [WatchTime     ] [74c2ec9a] ACTION START
+[18:42:29.725] [WARN ] [WatchTime     ] [74c2ec9a] No 'users' arg found — nothing to process.
+[18:42:32.067] [INFO ] [WatchTime     ] [12722b65] ACTION START
+[18:42:32.068] [WARN ] [WatchTime     ] [12722b65] No 'users' arg found — nothing to process.
+[18:43:30.304] [INFO ] [WatchTime     ] [dfa288a4] ACTION START
+[18:43:30.305] [WARN ] [WatchTime     ] [dfa288a4] No 'users' arg found — nothing to process.
+[18:43:32.076] [INFO ] [WatchTime     ] [dd1cd5e7] ACTION START
+[18:43:32.077] [WARN ] [WatchTime     ] [dd1cd5e7] No 'users' arg found — nothing to process.
+[18:44:30.970] [INFO ] [WatchTime     ] [f948ab8d] ACTION START
+[18:44:30.971] [WARN ] [WatchTime     ] [f948ab8d] No 'users' arg found — nothing to process.
+[18:44:33.249] [INFO ] [WatchTime     ] [ca88ccfa] ACTION START
+[18:44:33.250] [WARN ] [WatchTime     ] [ca88ccfa] No 'users' arg found — nothing to process.
+[18:44:43.091] [INFO ] [EternalCheck  ] [7191230e] ACTION START
+[18:44:43.094] [INFO ] [EternalCheck  ] [7191230e] Eternal candidates: 0
+[18:44:43.095] [INFO ] [EternalCheck  ] [7191230e] ACTION COMPLETE
+[18:45:31.545] [INFO ] [WatchTime     ] [9dc141e8] ACTION START
+[18:45:31.545] [WARN ] [WatchTime     ] [9dc141e8] No 'users' arg found — nothing to process.
+[18:45:32.099] [INFO ] [WatchTime     ] [739e782d] ACTION START
+[18:45:32.101] [WARN ] [WatchTime     ] [739e782d] No 'users' arg found — nothing to process.
+[18:46:32.117] [INFO ] [WatchTime     ] [738b4007] ACTION START
+[18:46:32.118] [WARN ] [WatchTime     ] [738b4007] No 'users' arg found — nothing to process.
+[18:46:32.180] [INFO ] [WatchTime     ] [0b725238] ACTION START
+[18:46:32.180] [WARN ] [WatchTime     ] [0b725238] No 'users' arg found — nothing to process.
+[18:47:32.132] [INFO ] [WatchTime     ] [6033be11] ACTION START
+[18:47:32.133] [WARN ] [WatchTime     ] [6033be11] No 'users' arg found — nothing to process.
+[18:47:32.752] [INFO ] [WatchTime     ] [86beb84d] ACTION START
+[18:47:32.754] [WARN ] [WatchTime     ] [86beb84d] No 'users' arg found — nothing to process.
+[18:48:32.150] [INFO ] [WatchTime     ] [b17db2f2] ACTION START
+[18:48:32.151] [WARN ] [WatchTime     ] [b17db2f2] No 'users' arg found — nothing to process.
+[18:48:33.368] [INFO ] [WatchTime     ] [59efae35] ACTION START
+[18:48:33.369] [WARN ] [WatchTime     ] [59efae35] No 'users' arg found — nothing to process.
+[18:49:32.149] [INFO ] [WatchTime     ] [94745e2c] ACTION START
+[18:49:32.151] [WARN ] [WatchTime     ] [94745e2c] No 'users' arg found — nothing to process.
+[18:49:33.964] [INFO ] [WatchTime     ] [f41d13aa] ACTION START
+[18:49:33.965] [WARN ] [WatchTime     ] [f41d13aa] No 'users' arg found — nothing to process.
+[18:50:32.165] [INFO ] [WatchTime     ] [8fad285b] ACTION START
+[18:50:32.166] [WARN ] [WatchTime     ] [8fad285b] No 'users' arg found — nothing to process.
+[18:50:34.600] [INFO ] [WatchTime     ] [e1042c41] ACTION START
+[18:50:34.601] [WARN ] [WatchTime     ] [e1042c41] No 'users' arg found — nothing to process.
+[18:51:32.159] [INFO ] [WatchTime     ] [3531036e] ACTION START
+[18:51:32.160] [WARN ] [WatchTime     ] [3531036e] No 'users' arg found — nothing to process.
+[18:51:35.212] [INFO ] [WatchTime     ] [320c66b2] ACTION START
+[18:51:35.214] [WARN ] [WatchTime     ] [320c66b2] No 'users' arg found — nothing to process.
+[18:52:32.171] [INFO ] [WatchTime     ] [8b5ccaf7] ACTION START
+[18:52:32.171] [WARN ] [WatchTime     ] [8b5ccaf7] No 'users' arg found — nothing to process.
+[18:52:35.811] [INFO ] [WatchTime     ] [bc937f86] ACTION START
+[18:52:35.812] [WARN ] [WatchTime     ] [bc937f86] No 'users' arg found — nothing to process.
+[18:53:32.199] [INFO ] [WatchTime     ] [79dbd7e6] ACTION START
+[18:53:32.200] [WARN ] [WatchTime     ] [79dbd7e6] No 'users' arg found — nothing to process.
+[18:53:36.400] [INFO ] [WatchTime     ] [0bab8b93] ACTION START
+[18:53:36.401] [WARN ] [WatchTime     ] [0bab8b93] No 'users' arg found — nothing to process.
+[18:54:32.232] [INFO ] [WatchTime     ] [c1204246] ACTION START
+[18:54:32.233] [WARN ] [WatchTime     ] [c1204246] No 'users' arg found — nothing to process.
+[18:54:36.995] [INFO ] [WatchTime     ] [9bb02019] ACTION START
+[18:54:36.996] [WARN ] [WatchTime     ] [9bb02019] No 'users' arg found — nothing to process.
+[18:55:32.203] [INFO ] [WatchTime     ] [51d70479] ACTION START
+[18:55:32.204] [WARN ] [WatchTime     ] [51d70479] No 'users' arg found — nothing to process.
+[18:55:37.607] [INFO ] [WatchTime     ] [ea038503] ACTION START
+[18:55:37.609] [WARN ] [WatchTime     ] [ea038503] No 'users' arg found — nothing to process.
+[18:56:32.214] [INFO ] [WatchTime     ] [65785b25] ACTION START
+[18:56:32.215] [WARN ] [WatchTime     ] [65785b25] No 'users' arg found — nothing to process.
+[18:56:38.238] [INFO ] [WatchTime     ] [9ea87314] ACTION START
+[18:56:38.239] [WARN ] [WatchTime     ] [9ea87314] No 'users' arg found — nothing to process.
+[18:57:32.217] [INFO ] [WatchTime     ] [2c764b1c] ACTION START
+[18:57:32.219] [WARN ] [WatchTime     ] [2c764b1c] No 'users' arg found — nothing to process.
+[18:57:38.832] [INFO ] [WatchTime     ] [35f094b4] ACTION START
+[18:57:38.833] [WARN ] [WatchTime     ] [35f094b4] No 'users' arg found — nothing to process.
+[18:58:32.226] [INFO ] [WatchTime     ] [1256ff04] ACTION START
+[18:58:32.227] [WARN ] [WatchTime     ] [1256ff04] No 'users' arg found — nothing to process.
+[18:58:39.445] [INFO ] [WatchTime     ] [05103122] ACTION START
+[18:58:39.445] [WARN ] [WatchTime     ] [05103122] No 'users' arg found — nothing to process.
+[18:59:32.231] [INFO ] [WatchTime     ] [cb403ef2] ACTION START
+[18:59:32.232] [WARN ] [WatchTime     ] [cb403ef2] No 'users' arg found — nothing to process.
+[18:59:40.118] [INFO ] [WatchTime     ] [b8172e34] ACTION START
+[18:59:40.119] [WARN ] [WatchTime     ] [b8172e34] No 'users' arg found — nothing to process.
+[18:59:43.162] [INFO ] [EternalCheck  ] [ab240700] ACTION START
+[18:59:43.171] [INFO ] [EternalCheck  ] [ab240700] Eternal candidates: 0
+[18:59:43.171] [INFO ] [EternalCheck  ] [ab240700] ACTION COMPLETE
+[19:00:32.232] [INFO ] [WatchTime     ] [85e0ebf7] ACTION START
+[19:00:32.233] [WARN ] [WatchTime     ] [85e0ebf7] No 'users' arg found — nothing to process.
+[19:00:40.809] [INFO ] [WatchTime     ] [17cb43c3] ACTION START
+[19:00:40.810] [WARN ] [WatchTime     ] [17cb43c3] No 'users' arg found — nothing to process.
+[19:01:32.571] [INFO ] [WatchTime     ] [fc6a7093] ACTION START
+[19:01:32.575] [WARN ] [WatchTime     ] [fc6a7093] No 'users' arg found — nothing to process.
+[19:01:41.479] [INFO ] [WatchTime     ] [e93b8fc9] ACTION START
+[19:01:41.480] [WARN ] [WatchTime     ] [e93b8fc9] No 'users' arg found — nothing to process.
+[19:02:32.273] [INFO ] [WatchTime     ] [bab01b3d] ACTION START
+[19:02:32.276] [WARN ] [WatchTime     ] [bab01b3d] No 'users' arg found — nothing to process.
+[19:02:42.135] [INFO ] [WatchTime     ] [3bbbb740] ACTION START
+[19:02:42.136] [WARN ] [WatchTime     ] [3bbbb740] No 'users' arg found — nothing to process.
+[19:03:32.292] [INFO ] [WatchTime     ] [c65a4a80] ACTION START
+[19:03:32.294] [WARN ] [WatchTime     ] [c65a4a80] No 'users' arg found — nothing to process.
+[19:03:42.818] [INFO ] [WatchTime     ] [31060496] ACTION START
+[19:03:42.818] [WARN ] [WatchTime     ] [31060496] No 'users' arg found — nothing to process.
+[19:04:32.307] [INFO ] [WatchTime     ] [98f0659f] ACTION START
+[19:04:32.308] [WARN ] [WatchTime     ] [98f0659f] No 'users' arg found — nothing to process.
+[19:04:43.404] [INFO ] [WatchTime     ] [98378d29] ACTION START
+[19:04:43.404] [WARN ] [WatchTime     ] [98378d29] No 'users' arg found — nothing to process.
+[19:05:32.314] [INFO ] [WatchTime     ] [bce2fa8a] ACTION START
+[19:05:32.316] [WARN ] [WatchTime     ] [bce2fa8a] No 'users' arg found — nothing to process.
+[19:05:43.997] [INFO ] [WatchTime     ] [996fdef8] ACTION START
+[19:05:43.999] [WARN ] [WatchTime     ] [996fdef8] No 'users' arg found — nothing to process.
+[19:06:32.321] [INFO ] [WatchTime     ] [7b14526e] ACTION START
+[19:06:32.323] [WARN ] [WatchTime     ] [7b14526e] No 'users' arg found — nothing to process.
+[19:06:44.542] [INFO ] [WatchTime     ] [328c382f] ACTION START
+[19:06:44.543] [WARN ] [WatchTime     ] [328c382f] No 'users' arg found — nothing to process.
+[19:07:32.385] [INFO ] [WatchTime     ] [476ee1d7] ACTION START
+[19:07:32.387] [WARN ] [WatchTime     ] [476ee1d7] No 'users' arg found — nothing to process.
+[19:07:45.136] [INFO ] [WatchTime     ] [e7236518] ACTION START
+[19:07:45.137] [WARN ] [WatchTime     ] [e7236518] No 'users' arg found — nothing to process.
+[19:08:32.345] [INFO ] [WatchTime     ] [3defe0d3] ACTION START
+[19:08:32.347] [WARN ] [WatchTime     ] [3defe0d3] No 'users' arg found — nothing to process.
+[19:08:45.790] [INFO ] [WatchTime     ] [f16326db] ACTION START
+[19:08:45.790] [WARN ] [WatchTime     ] [f16326db] No 'users' arg found — nothing to process.
+[19:09:32.349] [INFO ] [WatchTime     ] [d17e6c67] ACTION START
+[19:09:32.350] [WARN ] [WatchTime     ] [d17e6c67] No 'users' arg found — nothing to process.
+[19:09:46.457] [INFO ] [WatchTime     ] [ee7f2df2] ACTION START
+[19:09:46.458] [WARN ] [WatchTime     ] [ee7f2df2] No 'users' arg found — nothing to process.
+[19:10:32.881] [INFO ] [WatchTime     ] [ada56191] ACTION START
+[19:10:32.882] [WARN ] [WatchTime     ] [ada56191] No 'users' arg found — nothing to process.
+[19:10:47.079] [INFO ] [WatchTime     ] [6d6501e1] ACTION START
+[19:10:47.080] [WARN ] [WatchTime     ] [6d6501e1] No 'users' arg found — nothing to process.
+[19:11:32.389] [INFO ] [WatchTime     ] [33564583] ACTION START
+[19:11:32.390] [WARN ] [WatchTime     ] [33564583] No 'users' arg found — nothing to process.
+[19:11:47.798] [INFO ] [WatchTime     ] [9e2688cf] ACTION START
+[19:11:47.799] [WARN ] [WatchTime     ] [9e2688cf] No 'users' arg found — nothing to process.
+[19:12:32.391] [INFO ] [WatchTime     ] [fd3aa840] ACTION START
+[19:12:32.393] [WARN ] [WatchTime     ] [fd3aa840] No 'users' arg found — nothing to process.
+[19:12:48.425] [INFO ] [WatchTime     ] [9df9197a] ACTION START
+[19:12:48.426] [WARN ] [WatchTime     ] [9df9197a] No 'users' arg found — nothing to process.

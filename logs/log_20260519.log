@@ -1,0 +1,887 @@
+[2026-05-19 18:19:11.217 INF] Streamer.bot (1.0.4)
+[2026-05-19 18:19:11.219 INF] Startup Path: C:\StreamerBot
+[2026-05-19 18:19:11.219 INF] Startup Args: 
+[2026-05-19 18:19:11.219 INF] Startup Mode: UI
+[2026-05-19 18:19:11.219 INF] Logging Level: Debug
+[2026-05-19 18:19:11.220 INF] Instance Id: c221a1d9-2a68-45cb-ad9c-daee828f4d94
+[2026-05-19 18:19:11.220 INF] Instance Name: Streamer.bot
+[2026-05-19 18:19:11.220 INF] Operating System: Windows
+[2026-05-19 18:19:11.220 INF] UserInteractive: True
+[2026-05-19 18:19:11.220 INF] WebView2: Found (v148.0.3967.70)
+[2026-05-19 18:19:11.228 INF] Backing up data files
+[2026-05-19 18:19:11.396 INF] Loading config
+[2026-05-19 18:19:12.047 INF] Users :: Upgrade checks finished, 0.1474ms
+[2026-05-19 18:19:12.054 DBG] Users :: Loaded 1 users.
+[2026-05-19 18:19:12.099 DBG] Twitch Rewards :: Loaded 0 rewards.
+[2026-05-19 18:19:14.520 DBG] Actions :: Loaded 10 actions.
+[2026-05-19 18:19:14.529 DBG] OBS Settings :: Loaded.
+[2026-05-19 18:19:14.535 DBG] MeldStudio Settings :: Loaded.
+[2026-05-19 18:19:14.566 DBG] Commands :: Loaded 7 commands.
+[2026-05-19 18:19:14.659 DBG] MIDI :: Loaded 0 actions.
+[2026-05-19 18:19:15.012 DBG] Credits :: Performing auto reset of data, 29.7101803366667 > 12
+[2026-05-19 18:19:21.830 DBG] Events Service :: Starting event queue thread
+[2026-05-19 18:19:21.830 DBG] Trigger Service :: Initialized
+[2026-05-19 18:19:21.830 DBG] Events Service :: Starting application event queue thread
+[2026-05-19 18:19:21.832 DBG] Events Service :: Starting raw event queue thread
+[2026-05-19 18:19:21.839 DBG] ActionQueue :: Starting queue 00000000-0000-0000-0000-000000000000 thread
+[2026-05-19 18:19:21.846 DBG] Quotes :: Loaded 0 quotes.
+[2026-05-19 18:19:21.959 DBG] Viewers :: 4.5607ms to populate view model
+[2026-05-19 18:19:22.311 DBG] OBS Service :: Starting event thread
+[2026-05-19 18:19:22.311 DBG] MeldStudio Service :: Starting event thread
+[2026-05-19 18:19:22.313 DBG] TwitchService :: Initializing
+[2026-05-19 18:19:22.325 DBG] TwitchService :: Logging into Broadcaster account
+[2026-05-19 18:19:22.341 DBG] TwitchService :: Logging into Bot account
+[2026-05-19 18:19:22.347 DBG] Websocket Client :: Auto connecting to clients
+[2026-05-19 18:19:22.350 DBG] Websocket Custom Server :: Auto starting servers
+[2026-05-19 18:19:22.350 DBG] Websocket Server :: Starting server (ws://127.0.0.1:8080)
+[2026-05-19 18:19:22.359 DBG] Websocket Server :: Starting queue thread
+[2026-05-19 18:19:22.360 DBG] Websocket Server :: Starting command queue thread
+[2026-05-19 18:19:22.368 INF] MIDI Service :: Initializing 0 MIDI devices
+[2026-05-19 18:19:22.372 DBG] MIDI Service :: Starting event thread
+[2026-05-19 18:19:22.409 DBG] UsbRemovalWatcher :: Disposed
+[2026-05-19 18:19:22.409 INF] Input Service: Found 0 valid key inputs.
+[2026-05-19 18:19:22.736 DBG] Twitch Service :: Tried to change Present Viewer interval when its not running
+[2026-05-19 18:19:24.259 INF] TwitchService :: Fetching Broadcaster account information
+[2026-05-19 18:19:24.271 INF] TwitchService :: Fetching Bot account information
+[2026-05-19 18:19:24.908 INF] TwitchService :: Broadcaster account (ahmadhassanbted) authenticated
+[2026-05-19 18:19:25.398 INF] TwitchService :: Bot account (ahmadhassanbted) authenticated
+[2026-05-19 18:19:25.405 INF] TwitchService :: Connecting to Bot EventSub
+[2026-05-19 18:19:25.411 DBG] Twitch EventSub (Bot) :: Opening connection
+[2026-05-19 18:19:25.683 DBG] Twitch Service :: Init rest
+[2026-05-19 18:19:25.686 DBG] Twitch Service :: Initializing Third Party Emote Handlers
+[2026-05-19 18:19:25.689 INF] 7TV :: Initializing user '1499951656', on twitch
+[2026-05-19 18:19:25.698 INF] BTTV :: Initializing user '1499951656', on twitch
+[2026-05-19 18:19:25.700 INF] BetterTTV.Socket :: Connecting to BTTV WebSocket, monitoring for changes for user '1499951656' on twitch
+[2026-05-19 18:19:25.710 INF] FFZ :: Initializing user 'ahmadhassanbted' (1499951656), on twitch
+[2026-05-19 18:19:26.465 INF] BTTV :: Loaded 65 global emotes
+[2026-05-19 18:19:26.648 DBG] Twitch Service :: Loaded 257 Twitch user emotes
+[2026-05-19 18:19:26.709 INF] FFZ :: Loaded 15 global emotes
+[2026-05-19 18:19:26.775 DBG] Twitch EventSub (Bot) :: Subscribing to 1 events
+[2026-05-19 18:19:26.875 ERR] BTTV :: Response error NotFound from BTTV channel endpoint.
+[2026-05-19 18:19:26.980 INF] 7TV :: Loaded 44 global emotes
+[2026-05-19 18:19:27.083 WRN] FFZ :: Room not found, user does not have channel emotes configured.
+[2026-05-19 18:19:27.083 INF] FFZ :: Loaded 0 channel emotes
+[2026-05-19 18:19:27.135 INF] BTTV :: WebSocket Connected
+[2026-05-19 18:19:27.180 ERR] 7TV :: Response error NotFound from 7TV channel endpoint.
+[2026-05-19 18:19:27.250 DBG] Twitch Service :: Loaded 33 Twitch cheer emotes
+[2026-05-19 18:19:27.259 DBG] Twitch Service :: Loaded 276 Twitch badges
+[2026-05-19 18:19:28.557 INF] TwitchService :: Connected to Bot EventSub, and authenticated
+[2026-05-19 18:19:28.784 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:19:28.788 DBG] Twitch Service :: Fetched viewers for channel (1)
+[2026-05-19 18:19:28.791 DBG] Twitch Service :: (1) - Existing: 1, New Users: 0 (3.4516ms)
+[2026-05-19 18:19:28.792 DBG] Twitch Service :: Viewers init in 1529.8208ms
+[2026-05-19 18:19:28.794 DBG] Twitch Service :: Loading editors for channel ahmadhassanbted
+[2026-05-19 18:19:29.195 DBG] Twitch Service :: Found 0 editors for channel ahmadhassanbted
+[2026-05-19 18:19:29.556 INF] Twitch Service :: Found 0 Moderators for the channel ahmadhassanbted
+[2026-05-19 18:19:30.008 INF] Twitch Service :: Found 0 VIPs for the channel ahmadhassanbted
+[2026-05-19 18:19:30.012 DBG] ViewerRepo :: Time to update mods and VIPs, 0.6777ms (nm: 0, em: 0, nv: 0, ev: 0, ru: 0)
+[2026-05-19 18:19:30.012 DBG] Twitch Service :: Time to update/add mods and vips for the channel ahmadhassanbted, 813.8646ms
+[2026-05-19 18:19:30.015 DBG] Twitch Service :: "ahmadhassanbted" is not a partner or affiliate, skipping getting subscriber list.
+[2026-05-19 18:19:30.022 INF] TwitchService :: Connecting to Broadcaster Chat Client
+[2026-05-19 18:19:30.029 INF] TwitchService :: Connecting to Broadcaster EventSub
+[2026-05-19 18:19:30.030 DBG] Twitch EventSub (Broadcaster) :: Opening connection
+[2026-05-19 18:19:30.515 DBG] Twitch (Broadcaster) :: Opening connection
+[2026-05-19 18:19:30.771 DBG] Twitch EventSub (Broadcaster) :: Subscribing to 31 events
+[2026-05-19 18:19:31.046 DBG] Twitch (Broadcaster) :: Connected to irc.chat.twitch.tv:6697 (44.237.40.50:6697)
+[2026-05-19 18:19:31.046 DBG] Twitch (Broadcaster) :: Negotiating SSL stream with irc.chat.twitch.tv
+[2026-05-19 18:19:31.881 DBG] Twitch (Broadcaster) :: Twitch Client Socket opened
+[2026-05-19 18:19:32.488 DBG] Twitch (Broadcaster) :: Listening and Authenticated
+[2026-05-19 18:19:32.495 DBG] Twitch (Broadcaster) :: Joining chanel #ahmadhassanbted
+[2026-05-19 18:19:32.498 INF] TwitchService :: Connected to Broadcaster Chat Client
+[2026-05-19 18:19:51.645 INF] TwitchService :: Connected to Broadcaster EventSub, and authenticated
+[2026-05-19 18:20:11.834 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:20:11.839 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:20:11.840 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:20:11.854 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, 51b09fd1-0210-4cb4-aff7-d11bea28aba6)
+[2026-05-19 18:20:11.907 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:20:20.701 DBG] InlineCode :: Running default entry point from instance '226fb2ff-79ca-47c3-abb6-0ec01efd6a4e'
+[2026-05-19 18:20:32.907 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:20:32.907 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:20:33.211 DBG] Presence Timer :: Time to run 1233.8094ms
+[2026-05-19 18:21:12.398 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:21:12.398 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:21:12.398 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:21:12.398 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, ddefbdc6-4db0-494f-bb00-4c6b9f26228a)
+[2026-05-19 18:21:12.399 DBG] InlineCode :: Running default entry point from instance '226fb2ff-79ca-47c3-abb6-0ec01efd6a4e'
+[2026-05-19 18:21:33.372 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:21:33.372 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:21:33.679 DBG] Presence Timer :: Time to run 1763.9488ms
+[2026-05-19 18:22:12.930 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:22:12.930 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:22:12.930 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:22:12.930 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, 7176d043-61a3-4a83-a654-7a9e6a9ccd66)
+[2026-05-19 18:22:12.930 DBG] InlineCode :: Running default entry point from instance '226fb2ff-79ca-47c3-abb6-0ec01efd6a4e'
+[2026-05-19 18:22:32.929 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:22:32.929 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:22:33.232 DBG] Presence Timer :: Time to run 1293.168ms
+[2026-05-19 18:23:13.549 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:23:13.550 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:23:13.550 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:23:13.550 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, ea38d937-a534-48e2-b099-9f175a04c765)
+[2026-05-19 18:23:13.550 DBG] InlineCode :: Running default entry point from instance '226fb2ff-79ca-47c3-abb6-0ec01efd6a4e'
+[2026-05-19 18:23:32.871 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:23:32.871 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:23:33.188 DBG] Presence Timer :: Time to run 1246.2026ms
+[2026-05-19 18:24:14.173 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:24:14.173 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:24:14.173 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:24:14.173 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, a5fbfc29-c235-48c8-b2f8-e0847319f8ed)
+[2026-05-19 18:24:14.173 DBG] InlineCode :: Running default entry point from instance '226fb2ff-79ca-47c3-abb6-0ec01efd6a4e'
+[2026-05-19 18:24:15.127 DBG] Credits :: Time to save 38.6274ms
+[2026-05-19 18:24:21.955 DBG] AutoSave :: Auto saving settings...
+[2026-05-19 18:24:22.040 DBG] Users :: Time to save 81.9054ms
+[2026-05-19 18:24:22.103 DBG] Actions :: Time to save 55.9124ms
+[2026-05-19 18:24:22.146 DBG] Commands :: Time to save 38.5916ms
+[2026-05-19 18:24:22.178 DBG] Twitch Rewards :: Time to save 27.2806ms
+[2026-05-19 18:24:22.208 DBG] Midi :: Time to save 27.4828ms
+[2026-05-19 18:24:22.238 DBG] OBS Settings :: Time to save 25.2126ms
+[2026-05-19 18:24:22.267 DBG] MeldStudio Settings :: Time to save 26.264ms
+[2026-05-19 18:24:22.284 DBG] Config :: Time to save 123.3081ms
+[2026-05-19 18:24:22.293 DBG] Credits :: Time to save 25.0326ms
+[2026-05-19 18:24:22.324 DBG] Quotes :: Time to save 27.5517ms
+[2026-05-19 18:24:32.888 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:24:32.889 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:24:33.194 DBG] Presence Timer :: Time to run 1244.8423ms
+[2026-05-19 18:25:14.811 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:25:14.811 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:25:14.811 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:25:14.811 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, 03e7c3a1-0ef4-4cf7-bc39-da7d778fb55e)
+[2026-05-19 18:25:14.811 DBG] InlineCode :: Running default entry point from instance '226fb2ff-79ca-47c3-abb6-0ec01efd6a4e'
+[2026-05-19 18:25:33.919 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:25:33.919 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:25:34.326 DBG] Presence Timer :: Time to run 2375.0104ms
+[2026-05-19 18:26:15.512 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:26:15.512 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:26:15.512 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:26:15.512 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, e998ffa7-4a3a-4484-9d61-b17065b55c17)
+[2026-05-19 18:26:15.512 DBG] InlineCode :: Running default entry point from instance '226fb2ff-79ca-47c3-abb6-0ec01efd6a4e'
+[2026-05-19 18:26:33.581 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:26:33.582 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:26:33.898 DBG] Presence Timer :: Time to run 1938.0787ms
+[2026-05-19 18:27:16.192 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:27:16.193 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:27:16.193 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:27:16.194 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, 833d78fe-1694-4c68-82bf-9c4944b888a2)
+[2026-05-19 18:27:16.195 DBG] InlineCode :: Running default entry point from instance '226fb2ff-79ca-47c3-abb6-0ec01efd6a4e'
+[2026-05-19 18:27:32.926 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:27:32.926 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:27:33.239 DBG] Presence Timer :: Time to run 1262.8848ms
+[2026-05-19 18:27:51.669 DBG] Websocket Server :: Connection Opened :: 8ea5e0988ac84658bce6317cc16f09b6
+[2026-05-19 18:27:51.845 DBG] Websocket Server :: Connection (8ea5e0988ac84658bce6317cc16f09b6) :: Subscribing to: Custom
+[2026-05-19 18:28:16.795 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:28:16.795 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:28:16.795 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:28:16.795 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, cced1113-d9f5-40ed-bfd5-4f97f4d6ad2c)
+[2026-05-19 18:28:16.795 DBG] InlineCode :: Running default entry point from instance '226fb2ff-79ca-47c3-abb6-0ec01efd6a4e'
+[2026-05-19 18:28:33.484 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:28:33.484 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:28:33.791 DBG] Presence Timer :: Time to run 1801.7481ms
+[2026-05-19 18:29:15.049 DBG] Credits :: Time to save 16.3129ms
+[2026-05-19 18:29:17.449 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:29:17.449 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:29:17.449 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:29:17.449 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, 883fb03e-3542-4a12-aae0-eec5811c66d1)
+[2026-05-19 18:29:17.449 DBG] InlineCode :: Running default entry point from instance '226fb2ff-79ca-47c3-abb6-0ec01efd6a4e'
+[2026-05-19 18:29:22.406 DBG] AutoSave :: Auto saving settings...
+[2026-05-19 18:29:22.418 DBG] Users :: Time to save 11.615ms
+[2026-05-19 18:29:22.497 DBG] Actions :: Time to save 78.9217ms
+[2026-05-19 18:29:22.510 DBG] Commands :: Time to save 12.0517ms
+[2026-05-19 18:29:22.519 DBG] Twitch Rewards :: Time to save 9.879ms
+[2026-05-19 18:29:22.531 DBG] Midi :: Time to save 11.4921ms
+[2026-05-19 18:29:22.543 DBG] OBS Settings :: Time to save 12.3439ms
+[2026-05-19 18:29:22.554 DBG] MeldStudio Settings :: Time to save 11.5719ms
+[2026-05-19 18:29:22.566 DBG] Credits :: Time to save 10.6163ms
+[2026-05-19 18:29:22.577 DBG] Quotes :: Time to save 11.5765ms
+[2026-05-19 18:29:22.643 DBG] Config :: Time to save 33.4303ms
+[2026-05-19 18:29:33.532 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:29:33.532 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:29:34.352 DBG] Presence Timer :: Time to run 2358.2641ms
+[2026-05-19 18:30:18.159 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:30:18.159 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:30:18.159 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:30:18.159 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, e0ebcd52-749b-4733-8d60-08115f88bed6)
+[2026-05-19 18:30:18.161 DBG] InlineCode :: Running default entry point from instance '226fb2ff-79ca-47c3-abb6-0ec01efd6a4e'
+[2026-05-19 18:30:26.164 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 49 arguments
+[2026-05-19 18:30:26.164 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:30:26.164 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:30:26.164 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, e2cfe7c4-14d7-44a7-be47-9569ac25fd9e), initiated by ahmadhassanbted with 50 arguments
+[2026-05-19 18:30:26.164 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:30:26.535 DBG] InlineCode :: Running default entry point from instance '16e102a0-f5d2-4115-8cf9-a866bd474e12'
+[2026-05-19 18:30:33.588 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:30:33.588 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:30:34.436 DBG] Presence Timer :: Time to run 2428.2293ms
+[2026-05-19 18:31:18.938 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:31:18.938 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:31:18.938 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:31:18.938 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, b8228c29-ae85-4e4e-b618-020bca143db4)
+[2026-05-19 18:31:18.939 DBG] InlineCode :: Running default entry point from instance '226fb2ff-79ca-47c3-abb6-0ec01efd6a4e'
+[2026-05-19 18:31:32.963 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:31:32.964 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:31:33.797 DBG] Presence Timer :: Time to run 1778.6641ms
+[2026-05-19 18:32:19.590 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:32:19.590 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:32:19.590 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:32:19.590 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, 2fda2c48-0d76-4cfd-8cc1-4c4017a0e673)
+[2026-05-19 18:32:19.590 DBG] InlineCode :: Running default entry point from instance '226fb2ff-79ca-47c3-abb6-0ec01efd6a4e'
+[2026-05-19 18:32:32.965 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:32:32.965 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:32:33.314 DBG] Presence Timer :: Time to run 1282.5791ms
+[2026-05-19 18:33:20.323 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:33:20.323 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:33:20.323 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:33:20.323 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, 34095a6b-580a-4860-b1db-94bbb0959952)
+[2026-05-19 18:33:20.324 DBG] InlineCode :: Running default entry point from instance '226fb2ff-79ca-47c3-abb6-0ec01efd6a4e'
+[2026-05-19 18:33:33.051 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:33:33.052 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:33:33.874 DBG] Presence Timer :: Time to run 1840.5226ms
+[2026-05-19 18:34:04.365 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 49 arguments
+[2026-05-19 18:34:04.365 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:34:04.365 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:34:04.365 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 73dc04af-146c-4bfe-b486-efee2ca3f1b2), initiated by ahmadhassanbted with 50 arguments
+[2026-05-19 18:34:04.365 DBG] InlineCode :: Running default entry point from instance '16e102a0-f5d2-4115-8cf9-a866bd474e12'
+[2026-05-19 18:34:04.458 DBG] ActionDispatcher :: Queueing 'Economy - Balance' (92dd0f21-598e-4037-9c8b-f3dd3750b0f1, CommandTriggered) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 42 arguments
+[2026-05-19 18:34:04.458 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 92dd0f21-598e-4037-9c8b-f3dd3750b0f1
+[2026-05-19 18:34:04.458 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:34:04.458 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Balance' (92dd0f21-598e-4037-9c8b-f3dd3750b0f1, cf6c200c-9e46-4da4-85f6-5545dfbec6ef), initiated by ahmadhassanbted with 43 arguments
+[2026-05-19 18:34:04.458 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:34:04.645 DBG] InlineCode :: Running default entry point from instance 'eb95468c-9433-4020-8b69-9b4278275f9d'
+[2026-05-19 18:34:05.805 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 82 arguments
+[2026-05-19 18:34:05.805 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:34:05.805 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:34:05.805 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 59350fb7-6a81-4c64-a20e-de25929a8b71), initiated by ahmadhassanbted with 83 arguments
+[2026-05-19 18:34:05.805 DBG] InlineCode :: Running default entry point from instance '16e102a0-f5d2-4115-8cf9-a866bd474e12'
+[2026-05-19 18:34:11.975 DBG] ActionDispatcher :: Queueing 'Economy - Eternal Check' (ddf89dff-d025-442c-bd32-79459004fcf2, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:34:11.975 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action ddf89dff-d025-442c-bd32-79459004fcf2
+[2026-05-19 18:34:11.975 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:34:11.976 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Eternal Check' (ddf89dff-d025-442c-bd32-79459004fcf2, bc032374-61c6-44a1-b332-a59a274454dd)
+[2026-05-19 18:34:11.976 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:34:12.365 DBG] InlineCode :: Running default entry point from instance '7338e5e6-a962-406e-aab1-fe484e3d0df0'
+[2026-05-19 18:34:15.070 DBG] Credits :: Time to save 29.8309ms
+[2026-05-19 18:34:20.960 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 73 arguments
+[2026-05-19 18:34:20.960 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:34:20.960 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:34:20.960 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 4fa7422d-ce8a-4d8b-9c8d-2f19bd0eb3f2), initiated by ahmadhassanbted with 74 arguments
+[2026-05-19 18:34:20.960 DBG] InlineCode :: Running default entry point from instance '16e102a0-f5d2-4115-8cf9-a866bd474e12'
+[2026-05-19 18:34:21.023 DBG] ActionDispatcher :: Queueing 'Economy - Open Bet' (863d53dd-a5b6-4d6d-96e5-5fca2826f6d4, CommandTriggered) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 63 arguments
+[2026-05-19 18:34:21.023 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 863d53dd-a5b6-4d6d-96e5-5fca2826f6d4
+[2026-05-19 18:34:21.023 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:34:21.023 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Open Bet' (863d53dd-a5b6-4d6d-96e5-5fca2826f6d4, 72616610-0a11-46f7-9137-6a9a60e728d3), initiated by ahmadhassanbted with 64 arguments
+[2026-05-19 18:34:21.023 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:34:21.064 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:34:21.064 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:34:21.064 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:34:21.064 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, adb0fe8c-d11b-4786-b932-0686737b9ca0)
+[2026-05-19 18:34:21.064 DBG] InlineCode :: Running default entry point from instance '226fb2ff-79ca-47c3-abb6-0ec01efd6a4e'
+[2026-05-19 18:34:21.190 DBG] InlineCode :: Running default entry point from instance '00425e8f-0635-4547-b6fd-e1c2b9a0eee4'
+[2026-05-19 18:34:22.006 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 109 arguments
+[2026-05-19 18:34:22.007 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:34:22.007 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:34:22.007 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, db24eb26-c4b6-4152-9d29-26358c3fdb6a), initiated by ahmadhassanbted with 110 arguments
+[2026-05-19 18:34:22.007 DBG] InlineCode :: Running default entry point from instance '16e102a0-f5d2-4115-8cf9-a866bd474e12'
+[2026-05-19 18:34:22.691 DBG] AutoSave :: Auto saving settings...
+[2026-05-19 18:34:22.723 DBG] Users :: Time to save 31.6846ms
+[2026-05-19 18:34:22.838 DBG] Actions :: Time to save 114.1522ms
+[2026-05-19 18:34:22.882 DBG] Commands :: Time to save 43.4736ms
+[2026-05-19 18:34:22.910 DBG] Twitch Rewards :: Time to save 27.7489ms
+[2026-05-19 18:34:22.933 DBG] Config :: Time to save 38.1052ms
+[2026-05-19 18:34:22.938 DBG] Midi :: Time to save 27.5822ms
+[2026-05-19 18:34:22.966 DBG] OBS Settings :: Time to save 29.3049ms
+[2026-05-19 18:34:22.993 DBG] MeldStudio Settings :: Time to save 26.5513ms
+[2026-05-19 18:34:23.018 DBG] Credits :: Time to save 25.2216ms
+[2026-05-19 18:34:23.042 DBG] Quotes :: Time to save 23.7286ms
+[2026-05-19 18:34:33.452 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:34:33.452 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:34:33.701 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 55 arguments
+[2026-05-19 18:34:33.701 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:34:33.701 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:34:33.701 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 6de75a54-21de-40b3-9a8f-11af3e1fc18a), initiated by ahmadhassanbted with 56 arguments
+[2026-05-19 18:34:33.701 DBG] InlineCode :: Running default entry point from instance '16e102a0-f5d2-4115-8cf9-a866bd474e12'
+[2026-05-19 18:34:33.777 DBG] Presence Timer :: Time to run 1728.1555ms
+[2026-05-19 18:34:34.045 DBG] ActionDispatcher :: Queueing 'Economy - Place Bet' (96ce5832-d8c2-46e0-b66b-3ba56c3dfc65, CommandTriggered) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 45 arguments
+[2026-05-19 18:34:34.045 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 96ce5832-d8c2-46e0-b66b-3ba56c3dfc65
+[2026-05-19 18:34:34.045 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:34:34.045 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Place Bet' (96ce5832-d8c2-46e0-b66b-3ba56c3dfc65, df18e09c-9ebe-44af-b312-5eca3b770801), initiated by ahmadhassanbted with 46 arguments
+[2026-05-19 18:34:34.045 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:34:34.207 DBG] InlineCode :: Running default entry point from instance '69330a5b-5c01-48af-b2aa-6605e64afdf2'
+[2026-05-19 18:34:35.067 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 79 arguments
+[2026-05-19 18:34:35.067 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:34:35.067 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:34:35.067 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, cac244e6-2ca7-465b-b349-d57ba2d5e719), initiated by ahmadhassanbted with 80 arguments
+[2026-05-19 18:34:35.067 DBG] InlineCode :: Running default entry point from instance '16e102a0-f5d2-4115-8cf9-a866bd474e12'
+[2026-05-19 18:34:49.480 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 49 arguments
+[2026-05-19 18:34:49.480 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:34:49.480 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:34:49.481 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, d3e22007-b61f-419d-926c-1ceb1110d7ac), initiated by ahmadhassanbted with 50 arguments
+[2026-05-19 18:34:49.481 DBG] InlineCode :: Running default entry point from instance '16e102a0-f5d2-4115-8cf9-a866bd474e12'
+[2026-05-19 18:34:49.567 DBG] ActionDispatcher :: Queueing 'Economy - Lock Bet' (416a14db-0393-4785-bf75-b77b2b6e92a7, CommandTriggered) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 42 arguments
+[2026-05-19 18:34:49.567 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 416a14db-0393-4785-bf75-b77b2b6e92a7
+[2026-05-19 18:34:49.567 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:34:49.567 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Lock Bet' (416a14db-0393-4785-bf75-b77b2b6e92a7, 1c21676c-cf6c-4f7d-bc92-dda0c13f9498), initiated by ahmadhassanbted with 43 arguments
+[2026-05-19 18:34:49.567 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:34:49.717 DBG] InlineCode :: Running default entry point from instance '3286bdda-9c54-41eb-8a97-506220d688f2'
+[2026-05-19 18:34:50.575 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 73 arguments
+[2026-05-19 18:34:50.575 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:34:50.575 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:34:50.575 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, d149d2f5-4729-42a2-9e10-8943db5ff22b), initiated by ahmadhassanbted with 74 arguments
+[2026-05-19 18:34:50.575 DBG] InlineCode :: Running default entry point from instance '16e102a0-f5d2-4115-8cf9-a866bd474e12'
+[2026-05-19 18:35:15.885 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 52 arguments
+[2026-05-19 18:35:15.885 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:35:15.885 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:35:15.885 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, e3774b7b-827a-4c52-a802-4320796e459e), initiated by ahmadhassanbted with 53 arguments
+[2026-05-19 18:35:15.885 DBG] InlineCode :: Running default entry point from instance '16e102a0-f5d2-4115-8cf9-a866bd474e12'
+[2026-05-19 18:35:15.951 DBG] ActionDispatcher :: Queueing 'Economy - Resolve Bet' (059ddc75-9149-4eae-b45f-fa142a369afe, CommandTriggered) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 42 arguments
+[2026-05-19 18:35:15.951 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 059ddc75-9149-4eae-b45f-fa142a369afe
+[2026-05-19 18:35:15.951 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:35:15.952 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Resolve Bet' (059ddc75-9149-4eae-b45f-fa142a369afe, 526b53b5-2745-4a83-a2f4-6e17c6c9d1ae), initiated by ahmadhassanbted with 43 arguments
+[2026-05-19 18:35:15.952 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:35:16.241 DBG] InlineCode :: Running default entry point from instance 'b5bd49a9-5f2b-4b64-95a3-cfff6c2e8981'
+[2026-05-19 18:35:17.496 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 82 arguments
+[2026-05-19 18:35:17.496 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:35:17.497 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:35:17.497 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, fbb675e9-c4c7-4cbe-a2ba-d127d28c4d26), initiated by ahmadhassanbted with 83 arguments
+[2026-05-19 18:35:17.497 DBG] InlineCode :: Running default entry point from instance '16e102a0-f5d2-4115-8cf9-a866bd474e12'
+[2026-05-19 18:35:21.721 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:35:21.721 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:35:21.721 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:35:21.721 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, 4eab2c59-dccf-4835-994a-48de57d29cd5)
+[2026-05-19 18:35:21.722 DBG] InlineCode :: Running default entry point from instance '226fb2ff-79ca-47c3-abb6-0ec01efd6a4e'
+[2026-05-19 18:35:33.555 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:35:33.555 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:35:33.857 DBG] Presence Timer :: Time to run 1802.2645ms
+[2026-05-19 18:35:59.658 DBG] Users :: Time to save 18.2498ms
+[2026-05-19 18:35:59.741 DBG] Actions :: Time to save 83.1863ms
+[2026-05-19 18:35:59.758 DBG] Commands :: Time to save 17.3756ms
+[2026-05-19 18:35:59.774 DBG] Twitch Rewards :: Time to save 15.7847ms
+[2026-05-19 18:35:59.789 DBG] Midi :: Time to save 14.1951ms
+[2026-05-19 18:35:59.803 DBG] OBS Settings :: Time to save 13.845ms
+[2026-05-19 18:35:59.817 DBG] MeldStudio Settings :: Time to save 14.1276ms
+[2026-05-19 18:35:59.831 DBG] Credits :: Time to save 13.6518ms
+[2026-05-19 18:35:59.845 DBG] Quotes :: Time to save 14.9955ms
+[2026-05-19 18:35:59.868 INF] Shutting down...
+[2026-05-19 18:35:59.873 DBG] Config :: Time to save 18.7457ms
+[2026-05-19 18:36:00.538 INF] Closing services...
+[2026-05-19 18:36:00.538 DBG] UsbRemovalWatcher :: Disposed
+[2026-05-19 18:36:00.538 DBG] ProcessWatcher :: Disposed
+[2026-05-19 18:36:00.540 DBG] ProcessWatcher :: Disposed
+[2026-05-19 18:36:00.542 DBG] Events Service :: Shutting down event queue thread
+[2026-05-19 18:36:00.543 DBG] Events Service :: Shutting down raw event queue thread
+[2026-05-19 18:36:00.543 DBG] Events Service :: Shutting down application event queue thread
+[2026-05-19 18:36:00.550 DBG] Websocket Server :: Stopping server
+[2026-05-19 18:36:00.552 DBG] MIDI Service :: Stopping service
+[2026-05-19 18:36:00.552 DBG] Http Listener :: Channel is not active
+[2026-05-19 18:36:00.555 DBG] DonorDrive :: Stopping service
+[2026-05-19 18:36:00.560 DBG] MIDI Service :: Shutting down event thread
+[2026-05-19 18:36:00.560 DBG] Websocket Server :: Shutting down command queue thread
+[2026-05-19 18:36:00.560 DBG] Websocket Server :: Shutting down queue thread
+[2026-05-19 18:36:00.560 DBG] FileTailDaemon :: Waiting for file tails to shut down
+[2026-05-19 18:36:00.571 DBG] ActionDispatcher :: Shutting down action queues
+[2026-05-19 18:36:00.572 DBG] FileWatcherDaemon :: Waiting for file watchers to shut down
+[2026-05-19 18:36:00.573 DBG] SLOBS Service :: Stopping service
+[2026-05-19 18:36:00.578 INF] InlineCode :: Cleaning up '8' execute code instances
+[2026-05-19 18:36:00.584 DBG] InlineCode :: Unloading 'bcdd4bf08874484c87d1daf4c1b49f5b'
+[2026-05-19 18:36:00.589 DBG] ActionQueue :: Shutting down queue 00000000-0000-0000-0000-000000000000 thread
+[2026-05-19 18:36:00.590 DBG] Websocket Server :: Connection Closed :: 8ea5e0988ac84658bce6317cc16f09b6
+[2026-05-19 18:36:00.592 DBG] SpeechToText :: Channel was null when trying to stop
+[2026-05-19 18:36:00.596 DBG] Websocket Client :: Disconnecting from all connected clients
+[2026-05-19 18:36:00.597 DBG] Websocket Custom Server :: Stopping all servers
+[2026-05-19 18:36:00.873 DBG] InlineCode :: Unloading 'z2b1ba5e63684b45b8ae60fb41fd9da3'
+[2026-05-19 18:36:00.873 DBG] Twitch (Broadcaster) :: Disconnected
+[2026-05-19 18:36:00.878 INF] TwitchService :: Disconnected from Broadcaster Chat Client
+[2026-05-19 18:36:00.927 DBG] MeldStudio Service :: Stopping service
+[2026-05-19 18:36:00.927 DBG] MeldStudio Service :: Shutting down event thread
+[2026-05-19 18:36:00.929 DBG] OBS Service :: Stopping service
+[2026-05-19 18:36:00.929 DBG] OBS Service :: Shutting down event thread
+[2026-05-19 18:36:00.929 DBG] InlineCode :: Unloading 'ebd51983eeca4cf1938b13c15cf95996'
+[2026-05-19 18:36:00.959 DBG] InlineCode :: Unloading 'y889c1a75a7d4002b77f2694e3bbb018'
+[2026-05-19 18:36:00.975 DBG] InlineCode :: Unloading 'hbd5bab687b54e2d9d8ba7ad004c6aa2'
+[2026-05-19 18:36:00.992 DBG] InlineCode :: Unloading 's42698b5fe9a4e2aac510e5b6c89976b'
+[2026-05-19 18:36:01.023 DBG] InlineCode :: Unloading 'cf520ce20bf74e989e4338f7526db0fa'
+[2026-05-19 18:36:01.053 DBG] InlineCode :: Unloading 'cdacd434f9e3412fb35789e2162ef75b'
+[2026-05-19 18:36:01.087 DBG] InlineCode :: Cleaned up execute code instances
+[2026-05-19 18:36:02.179 DBG] Twitch EventSub (Broadcaster) :: Disconnected
+[2026-05-19 18:36:02.184 INF] TwitchService :: Disconnected from Broadcaster EventSub
+[2026-05-19 18:36:02.648 INF] BTTV :: WebSocket Disconnected
+[2026-05-19 18:36:03.845 DBG] Twitch EventSub (Bot) :: Disconnected
+[2026-05-19 18:36:03.852 INF] TwitchService :: Disconnected from Bot EventSub
+[2026-05-19 18:36:04.005 DBG] Quotes :: Time to save 41.1339ms
+[2026-05-19 18:36:04.009 DBG] Twitch Rewards :: Time to save 44.8529ms
+[2026-05-19 18:36:04.009 DBG] OBS Settings :: Time to save 45.7808ms
+[2026-05-19 18:36:04.012 DBG] Users :: Time to save 48.6974ms
+[2026-05-19 18:36:04.014 DBG] MeldStudio Settings :: Time to save 48.9946ms
+[2026-05-19 18:36:04.025 DBG] Commands :: Time to save 61.1955ms
+[2026-05-19 18:36:04.027 DBG] Credits :: Time to save 61.3582ms
+[2026-05-19 18:36:04.029 DBG] Config :: Time to save 63.3691ms
+[2026-05-19 18:36:04.057 DBG] Midi :: Time to save 93.1783ms
+[2026-05-19 18:36:04.084 DBG] Actions :: Time to save 120.5764ms
+[2026-05-19 18:36:04.088 INF] Streamer.bot exited
+[2026-05-19 18:36:11.704 INF] Streamer.bot (1.0.4)
+[2026-05-19 18:36:11.707 INF] Startup Path: C:\StreamerBot
+[2026-05-19 18:36:11.707 INF] Startup Args: 
+[2026-05-19 18:36:11.707 INF] Startup Mode: UI
+[2026-05-19 18:36:11.707 INF] Logging Level: Debug
+[2026-05-19 18:36:11.707 INF] Instance Id: c221a1d9-2a68-45cb-ad9c-daee828f4d94
+[2026-05-19 18:36:11.707 INF] Instance Name: Streamer.bot
+[2026-05-19 18:36:11.707 INF] Operating System: Windows
+[2026-05-19 18:36:11.707 INF] UserInteractive: True
+[2026-05-19 18:36:11.707 INF] WebView2: Found (v148.0.3967.70)
+[2026-05-19 18:36:11.717 INF] Backing up data files
+[2026-05-19 18:36:11.820 INF] Loading config
+[2026-05-19 18:36:12.095 INF] Users :: Upgrade checks finished, 0.2074ms
+[2026-05-19 18:36:12.104 DBG] Users :: Loaded 1 users.
+[2026-05-19 18:36:12.113 DBG] Twitch Rewards :: Loaded 0 rewards.
+[2026-05-19 18:36:14.776 DBG] Actions :: Loaded 10 actions.
+[2026-05-19 18:36:14.782 DBG] OBS Settings :: Loaded.
+[2026-05-19 18:36:14.788 DBG] MeldStudio Settings :: Loaded.
+[2026-05-19 18:36:14.816 DBG] Commands :: Loaded 7 commands.
+[2026-05-19 18:36:14.971 DBG] MIDI :: Loaded 0 actions.
+[2026-05-19 18:36:21.931 DBG] Events Service :: Starting application event queue thread
+[2026-05-19 18:36:21.932 DBG] Events Service :: Starting event queue thread
+[2026-05-19 18:36:21.932 DBG] Events Service :: Starting raw event queue thread
+[2026-05-19 18:36:21.937 DBG] Trigger Service :: Initialized
+[2026-05-19 18:36:21.947 DBG] ActionQueue :: Starting queue 00000000-0000-0000-0000-000000000000 thread
+[2026-05-19 18:36:21.961 DBG] Quotes :: Loaded 0 quotes.
+[2026-05-19 18:36:22.118 DBG] Viewers :: 6.755ms to populate view model
+[2026-05-19 18:36:22.685 DBG] OBS Service :: Starting event thread
+[2026-05-19 18:36:22.685 DBG] MeldStudio Service :: Starting event thread
+[2026-05-19 18:36:22.685 DBG] TwitchService :: Initializing
+[2026-05-19 18:36:22.694 DBG] TwitchService :: Logging into Broadcaster account
+[2026-05-19 18:36:22.710 DBG] TwitchService :: Logging into Bot account
+[2026-05-19 18:36:22.718 DBG] Websocket Client :: Auto connecting to clients
+[2026-05-19 18:36:22.720 DBG] Websocket Custom Server :: Auto starting servers
+[2026-05-19 18:36:22.721 DBG] Websocket Server :: Starting server (ws://127.0.0.1:8080)
+[2026-05-19 18:36:22.729 DBG] Websocket Server :: Starting queue thread
+[2026-05-19 18:36:22.732 DBG] Websocket Server :: Starting command queue thread
+[2026-05-19 18:36:22.741 INF] MIDI Service :: Initializing 0 MIDI devices
+[2026-05-19 18:36:22.744 DBG] MIDI Service :: Starting event thread
+[2026-05-19 18:36:22.749 DBG] UsbRemovalWatcher :: Disposed
+[2026-05-19 18:36:22.750 INF] Input Service: Found 0 valid key inputs.
+[2026-05-19 18:36:23.080 DBG] Twitch Service :: Tried to change Present Viewer interval when its not running
+[2026-05-19 18:36:23.172 DBG] Websocket Server :: Connection Opened :: f04904c7490d43fca3e5c014dbca1f69
+[2026-05-19 18:36:23.227 DBG] Websocket Server :: Connection (f04904c7490d43fca3e5c014dbca1f69) :: Subscribing to: Custom
+[2026-05-19 18:36:24.520 INF] TwitchService :: Fetching Broadcaster account information
+[2026-05-19 18:36:24.549 INF] TwitchService :: Fetching Bot account information
+[2026-05-19 18:36:25.090 INF] TwitchService :: Broadcaster account (ahmadhassanbted) authenticated
+[2026-05-19 18:36:25.090 INF] TwitchService :: Bot account (ahmadhassanbted) authenticated
+[2026-05-19 18:36:25.109 INF] TwitchService :: Connecting to Bot EventSub
+[2026-05-19 18:36:25.121 DBG] Twitch EventSub (Bot) :: Opening connection
+[2026-05-19 18:36:25.755 DBG] Twitch Service :: Initializing Third Party Emote Handlers
+[2026-05-19 18:36:25.758 DBG] Twitch Service :: Init rest
+[2026-05-19 18:36:25.758 INF] 7TV :: Initializing user '1499951656', on twitch
+[2026-05-19 18:36:25.769 INF] BTTV :: Initializing user '1499951656', on twitch
+[2026-05-19 18:36:25.772 INF] BetterTTV.Socket :: Connecting to BTTV WebSocket, monitoring for changes for user '1499951656' on twitch
+[2026-05-19 18:36:25.781 INF] FFZ :: Initializing user 'ahmadhassanbted' (1499951656), on twitch
+[2026-05-19 18:36:26.377 DBG] Twitch EventSub (Bot) :: Subscribing to 1 events
+[2026-05-19 18:36:26.381 INF] BTTV :: Loaded 65 global emotes
+[2026-05-19 18:36:26.719 DBG] Twitch Service :: Loaded 257 Twitch user emotes
+[2026-05-19 18:36:26.723 INF] FFZ :: Loaded 15 global emotes
+[2026-05-19 18:36:26.773 ERR] BTTV :: Response error NotFound from BTTV channel endpoint.
+[2026-05-19 18:36:27.108 INF] 7TV :: Loaded 44 global emotes
+[2026-05-19 18:36:27.117 WRN] FFZ :: Room not found, user does not have channel emotes configured.
+[2026-05-19 18:36:27.117 INF] FFZ :: Loaded 0 channel emotes
+[2026-05-19 18:36:27.213 INF] BTTV :: WebSocket Connected
+[2026-05-19 18:36:27.267 DBG] Twitch Service :: Loaded 33 Twitch cheer emotes
+[2026-05-19 18:36:27.315 ERR] 7TV :: Response error NotFound from 7TV channel endpoint.
+[2026-05-19 18:36:27.317 DBG] Twitch Service :: Loaded 276 Twitch badges
+[2026-05-19 18:36:27.658 INF] TwitchService :: Connected to Bot EventSub, and authenticated
+[2026-05-19 18:36:29.434 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:36:29.436 DBG] Twitch Service :: Fetched viewers for channel (1)
+[2026-05-19 18:36:29.442 DBG] Twitch Service :: (1) - Existing: 1, New Users: 0 (5.6487ms)
+[2026-05-19 18:36:29.443 DBG] Twitch Service :: Viewers init in 2120.4414ms
+[2026-05-19 18:36:29.445 DBG] Twitch Service :: Loading editors for channel ahmadhassanbted
+[2026-05-19 18:36:29.761 DBG] Twitch Service :: Found 0 editors for channel ahmadhassanbted
+[2026-05-19 18:36:30.715 INF] Twitch Service :: Found 0 Moderators for the channel ahmadhassanbted
+[2026-05-19 18:36:31.063 INF] Twitch Service :: Found 0 VIPs for the channel ahmadhassanbted
+[2026-05-19 18:36:31.071 DBG] ViewerRepo :: Time to update mods and VIPs, 2.0215ms (nm: 0, em: 0, nv: 0, ev: 0, ru: 0)
+[2026-05-19 18:36:31.071 DBG] Twitch Service :: Time to update/add mods and vips for the channel ahmadhassanbted, 1302.6801ms
+[2026-05-19 18:36:31.074 DBG] Twitch Service :: "ahmadhassanbted" is not a partner or affiliate, skipping getting subscriber list.
+[2026-05-19 18:36:31.083 INF] TwitchService :: Connecting to Broadcaster Chat Client
+[2026-05-19 18:36:31.092 INF] TwitchService :: Connecting to Broadcaster EventSub
+[2026-05-19 18:36:31.093 DBG] Twitch EventSub (Broadcaster) :: Opening connection
+[2026-05-19 18:36:31.447 DBG] Twitch (Broadcaster) :: Opening connection
+[2026-05-19 18:36:31.784 DBG] Twitch EventSub (Broadcaster) :: Subscribing to 31 events
+[2026-05-19 18:36:31.785 DBG] Twitch (Broadcaster) :: Connected to irc.chat.twitch.tv:6697 (44.237.40.50:6697)
+[2026-05-19 18:36:31.785 DBG] Twitch (Broadcaster) :: Negotiating SSL stream with irc.chat.twitch.tv
+[2026-05-19 18:36:32.544 DBG] Twitch (Broadcaster) :: Twitch Client Socket opened
+[2026-05-19 18:36:33.127 DBG] Twitch (Broadcaster) :: Listening and Authenticated
+[2026-05-19 18:36:33.131 DBG] Twitch (Broadcaster) :: Joining chanel #ahmadhassanbted
+[2026-05-19 18:36:33.136 INF] TwitchService :: Connected to Broadcaster Chat Client
+[2026-05-19 18:36:52.249 INF] TwitchService :: Connected to Broadcaster EventSub, and authenticated
+[2026-05-19 18:37:06.813 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 49 arguments
+[2026-05-19 18:37:06.816 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:37:06.816 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:37:06.826 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, b77a140a-b2c4-4fa1-94ef-2dc6fd06e7e9), initiated by ahmadhassanbted with 50 arguments
+[2026-05-19 18:37:06.866 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:37:06.906 DBG] ActionDispatcher :: Queueing 'Economy - Balance' (92dd0f21-598e-4037-9c8b-f3dd3750b0f1, CommandTriggered) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 42 arguments
+[2026-05-19 18:37:06.906 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 92dd0f21-598e-4037-9c8b-f3dd3750b0f1
+[2026-05-19 18:37:06.906 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:37:06.906 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Balance' (92dd0f21-598e-4037-9c8b-f3dd3750b0f1, 24338c0d-76fd-45ef-b384-7381c0b4fc74), initiated by ahmadhassanbted with 43 arguments
+[2026-05-19 18:37:06.907 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:37:10.077 DBG] InlineCode :: Running default entry point from instance 'ddda167c-9238-4139-baca-cc3a7d892fe4'
+[2026-05-19 18:37:10.082 DBG] InlineCode :: Running default entry point from instance 'bb1b9ab7-e189-45c0-8bc0-715aa5bdd1d5'
+[2026-05-19 18:37:11.149 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 82 arguments
+[2026-05-19 18:37:11.149 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:37:11.149 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:37:11.149 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 6481a71e-f08b-4698-9d58-62fa76b02d45), initiated by ahmadhassanbted with 83 arguments
+[2026-05-19 18:37:11.149 DBG] InlineCode :: Running default entry point from instance 'bb1b9ab7-e189-45c0-8bc0-715aa5bdd1d5'
+[2026-05-19 18:37:12.244 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:37:12.244 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:37:12.244 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:37:12.244 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, 6d7b51ce-4e47-4238-a5b9-f639c037a36f)
+[2026-05-19 18:37:12.244 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:37:12.512 DBG] InlineCode :: Running default entry point from instance 'c3808d16-673b-41c1-af26-0a777fafdcf3'
+[2026-05-19 18:37:17.859 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 73 arguments
+[2026-05-19 18:37:17.859 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:37:17.859 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:37:17.859 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 463bc542-ae2e-4e46-b41c-48b222b8bc61), initiated by ahmadhassanbted with 74 arguments
+[2026-05-19 18:37:17.859 DBG] InlineCode :: Running default entry point from instance 'bb1b9ab7-e189-45c0-8bc0-715aa5bdd1d5'
+[2026-05-19 18:37:17.919 DBG] ActionDispatcher :: Queueing 'Economy - Open Bet' (863d53dd-a5b6-4d6d-96e5-5fca2826f6d4, CommandTriggered) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 63 arguments
+[2026-05-19 18:37:17.919 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 863d53dd-a5b6-4d6d-96e5-5fca2826f6d4
+[2026-05-19 18:37:17.919 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:37:17.920 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Open Bet' (863d53dd-a5b6-4d6d-96e5-5fca2826f6d4, 8eacb71b-2bf4-4524-af37-060d0028b04a), initiated by ahmadhassanbted with 64 arguments
+[2026-05-19 18:37:17.920 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:37:18.083 DBG] InlineCode :: Running default entry point from instance '2ad3c54f-3294-49a5-bf84-bc8014ddcdba'
+[2026-05-19 18:37:18.916 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 109 arguments
+[2026-05-19 18:37:18.916 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:37:18.916 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:37:18.916 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 5fe9390a-6909-4595-a80e-c99d6e9977be), initiated by ahmadhassanbted with 110 arguments
+[2026-05-19 18:37:18.918 DBG] InlineCode :: Running default entry point from instance 'bb1b9ab7-e189-45c0-8bc0-715aa5bdd1d5'
+[2026-05-19 18:37:24.359 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 55 arguments
+[2026-05-19 18:37:24.359 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:37:24.359 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:37:24.359 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 6ed6cf68-cf2c-4100-b3ab-44ebf588a6d2), initiated by ahmadhassanbted with 56 arguments
+[2026-05-19 18:37:24.359 DBG] InlineCode :: Running default entry point from instance 'bb1b9ab7-e189-45c0-8bc0-715aa5bdd1d5'
+[2026-05-19 18:37:24.418 DBG] ActionDispatcher :: Queueing 'Economy - Place Bet' (96ce5832-d8c2-46e0-b66b-3ba56c3dfc65, CommandTriggered) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 45 arguments
+[2026-05-19 18:37:24.418 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 96ce5832-d8c2-46e0-b66b-3ba56c3dfc65
+[2026-05-19 18:37:24.418 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:37:24.419 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Place Bet' (96ce5832-d8c2-46e0-b66b-3ba56c3dfc65, 3fae2172-d076-41a0-a1f2-75f74cdc9d1e), initiated by ahmadhassanbted with 46 arguments
+[2026-05-19 18:37:24.419 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:37:24.581 DBG] InlineCode :: Running default entry point from instance '6adeaf29-add5-44e4-aeb8-ed5b771af6d0'
+[2026-05-19 18:37:25.454 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 79 arguments
+[2026-05-19 18:37:25.454 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:37:25.454 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:37:25.455 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 56c3364a-0960-40cd-b8de-6fb7f518ee42), initiated by ahmadhassanbted with 80 arguments
+[2026-05-19 18:37:25.455 DBG] InlineCode :: Running default entry point from instance 'bb1b9ab7-e189-45c0-8bc0-715aa5bdd1d5'
+[2026-05-19 18:37:33.568 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:37:33.569 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:37:33.880 DBG] Presence Timer :: Time to run 1294.254ms
+[2026-05-19 18:37:50.154 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 49 arguments
+[2026-05-19 18:37:50.154 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:37:50.154 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:37:50.154 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, ddc4fc10-137f-475e-b010-1db1ae30b5cc), initiated by ahmadhassanbted with 50 arguments
+[2026-05-19 18:37:50.154 DBG] InlineCode :: Running default entry point from instance 'bb1b9ab7-e189-45c0-8bc0-715aa5bdd1d5'
+[2026-05-19 18:37:50.212 DBG] ActionDispatcher :: Queueing 'Economy - Lock Bet' (416a14db-0393-4785-bf75-b77b2b6e92a7, CommandTriggered) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 42 arguments
+[2026-05-19 18:37:50.212 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 416a14db-0393-4785-bf75-b77b2b6e92a7
+[2026-05-19 18:37:50.212 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:37:50.212 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Lock Bet' (416a14db-0393-4785-bf75-b77b2b6e92a7, 02dd60ef-fd66-4fb8-ad72-24947a404ed3), initiated by ahmadhassanbted with 43 arguments
+[2026-05-19 18:37:50.212 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:37:50.371 DBG] InlineCode :: Running default entry point from instance '97cb013b-f76c-4c69-aaad-e8aa805124a8'
+[2026-05-19 18:37:51.150 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 73 arguments
+[2026-05-19 18:37:51.150 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:37:51.150 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:37:51.150 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 5c5c781c-600a-4649-b602-c6425da311b6), initiated by ahmadhassanbted with 74 arguments
+[2026-05-19 18:37:51.150 DBG] InlineCode :: Running default entry point from instance 'bb1b9ab7-e189-45c0-8bc0-715aa5bdd1d5'
+[2026-05-19 18:37:59.524 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 52 arguments
+[2026-05-19 18:37:59.524 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:37:59.524 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:37:59.524 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, c52704b0-75fa-4283-b2e6-d71e6cd4ba61), initiated by ahmadhassanbted with 53 arguments
+[2026-05-19 18:37:59.524 DBG] InlineCode :: Running default entry point from instance 'bb1b9ab7-e189-45c0-8bc0-715aa5bdd1d5'
+[2026-05-19 18:37:59.584 DBG] ActionDispatcher :: Queueing 'Economy - Resolve Bet' (059ddc75-9149-4eae-b45f-fa142a369afe, CommandTriggered) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 42 arguments
+[2026-05-19 18:37:59.584 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 059ddc75-9149-4eae-b45f-fa142a369afe
+[2026-05-19 18:37:59.584 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:37:59.584 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Resolve Bet' (059ddc75-9149-4eae-b45f-fa142a369afe, 7c492f25-1304-45da-b3e5-a37571a27615), initiated by ahmadhassanbted with 43 arguments
+[2026-05-19 18:37:59.584 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:37:59.873 DBG] InlineCode :: Running default entry point from instance '7f28cac5-d539-4abb-9faa-d23b624f047b'
+[2026-05-19 18:38:00.770 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 82 arguments
+[2026-05-19 18:38:00.770 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:38:00.770 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:38:00.770 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 0550e275-0ddd-4582-80c6-b6ae34d2209f), initiated by ahmadhassanbted with 83 arguments
+[2026-05-19 18:38:00.770 DBG] InlineCode :: Running default entry point from instance 'bb1b9ab7-e189-45c0-8bc0-715aa5bdd1d5'
+[2026-05-19 18:38:09.189 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 49 arguments
+[2026-05-19 18:38:09.190 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:38:09.190 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:38:09.190 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 87c92dc4-deba-496a-a5af-c7b9c351cefd), initiated by ahmadhassanbted with 50 arguments
+[2026-05-19 18:38:09.190 DBG] InlineCode :: Running default entry point from instance 'bb1b9ab7-e189-45c0-8bc0-715aa5bdd1d5'
+[2026-05-19 18:38:12.954 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:38:12.954 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:38:12.954 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:38:12.954 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, d3b5151e-643b-42cc-a52a-845897478f08)
+[2026-05-19 18:38:12.955 DBG] InlineCode :: Running default entry point from instance 'c3808d16-673b-41c1-af26-0a777fafdcf3'
+[2026-05-19 18:38:13.166 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 49 arguments
+[2026-05-19 18:38:13.166 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:38:13.166 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:38:13.166 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, e78fb808-048a-4d92-a75e-cf0c4f5a5374), initiated by ahmadhassanbted with 50 arguments
+[2026-05-19 18:38:13.168 DBG] InlineCode :: Running default entry point from instance 'bb1b9ab7-e189-45c0-8bc0-715aa5bdd1d5'
+[2026-05-19 18:38:13.254 DBG] ActionDispatcher :: Queueing 'Economy - Balance' (92dd0f21-598e-4037-9c8b-f3dd3750b0f1, CommandTriggered) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 42 arguments
+[2026-05-19 18:38:13.254 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 92dd0f21-598e-4037-9c8b-f3dd3750b0f1
+[2026-05-19 18:38:13.254 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:38:13.255 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Balance' (92dd0f21-598e-4037-9c8b-f3dd3750b0f1, 90a5140b-155f-4e29-8861-73edd70149d0), initiated by ahmadhassanbted with 43 arguments
+[2026-05-19 18:38:13.255 DBG] InlineCode :: Running default entry point from instance 'ddda167c-9238-4139-baca-cc3a7d892fe4'
+[2026-05-19 18:38:13.701 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 82 arguments
+[2026-05-19 18:38:13.701 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:38:13.701 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:38:13.701 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, ad9dbf05-26cd-4e1b-ac60-f746282fe5bb), initiated by ahmadhassanbted with 83 arguments
+[2026-05-19 18:38:13.701 DBG] InlineCode :: Running default entry point from instance 'bb1b9ab7-e189-45c0-8bc0-715aa5bdd1d5'
+[2026-05-19 18:38:20.551 ERR] Clipboard :: An error was encountered when trying to access the clipboard for the Clipboard Changed event
+System.Runtime.InteropServices.COMException (0x800401D0): OpenClipboard Failed (Exception from HRESULT: 0x800401D0 (CLIPBRD_E_CANT_OPEN))
+   at System.Runtime.InteropServices.ComTypes.IDataObject.GetData(FORMATETC& format, STGMEDIUM& medium)
+   at System.Windows.DataObject.OleConverter.GetDataInner(FORMATETC& formatetc, STGMEDIUM& medium)
+   at System.Windows.DataObject.OleConverter.GetDataFromOleHGLOBAL(String format, DVASPECT aspect, Int32 index)
+   at System.Windows.DataObject.OleConverter.GetDataFromBoundOleDataObject(String format, DVASPECT aspect, Int32 index)
+   at System.Windows.DataObject.OleConverter.GetData(String format, Boolean autoConvert, DVASPECT aspect, Int32 index)
+   at System.Windows.DataObject.OleConverter.GetData(String format, Boolean autoConvert)
+   at System.Windows.Clipboard.GetText(TextDataFormat format)
+   at _WTgC4QYWB2MJRbAeK11MyJaZgSvA._sAQbBMPls7dreE7WrofAnFOY0GO(Object , EventArgs )
+[2026-05-19 18:38:33.538 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:38:33.538 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:38:33.855 DBG] Presence Timer :: Time to run 1296.4142ms
+[2026-05-19 18:39:25.997 INF] Streamer.bot (1.0.4)
+[2026-05-19 18:39:26.001 INF] Startup Path: C:\StreamerBot
+[2026-05-19 18:39:26.001 INF] Startup Args: 
+[2026-05-19 18:39:26.001 INF] Startup Mode: UI
+[2026-05-19 18:39:26.001 INF] Logging Level: Debug
+[2026-05-19 18:39:26.001 INF] Instance Id: c221a1d9-2a68-45cb-ad9c-daee828f4d94
+[2026-05-19 18:39:26.001 INF] Instance Name: Streamer.bot
+[2026-05-19 18:39:26.001 INF] Operating System: Windows
+[2026-05-19 18:39:26.001 INF] UserInteractive: True
+[2026-05-19 18:39:26.001 INF] WebView2: Found (v148.0.3967.70)
+[2026-05-19 18:39:26.011 INF] Backing up data files
+[2026-05-19 18:39:26.052 INF] Loading config
+[2026-05-19 18:39:26.315 INF] Users :: Upgrade checks finished, 0.2121ms
+[2026-05-19 18:39:26.323 DBG] Users :: Loaded 1 users.
+[2026-05-19 18:39:26.333 DBG] Twitch Rewards :: Loaded 0 rewards.
+[2026-05-19 18:39:28.738 DBG] Actions :: Loaded 10 actions.
+[2026-05-19 18:39:28.744 DBG] OBS Settings :: Loaded.
+[2026-05-19 18:39:28.750 DBG] MeldStudio Settings :: Loaded.
+[2026-05-19 18:39:28.777 DBG] Commands :: Loaded 7 commands.
+[2026-05-19 18:39:28.911 DBG] MIDI :: Loaded 0 actions.
+[2026-05-19 18:39:33.248 DBG] Events Service :: Starting event queue thread
+[2026-05-19 18:39:33.248 DBG] Events Service :: Starting raw event queue thread
+[2026-05-19 18:39:33.249 DBG] Events Service :: Starting application event queue thread
+[2026-05-19 18:39:33.253 DBG] Trigger Service :: Initialized
+[2026-05-19 18:39:33.261 DBG] ActionQueue :: Starting queue 00000000-0000-0000-0000-000000000000 thread
+[2026-05-19 18:39:33.266 DBG] Quotes :: Loaded 0 quotes.
+[2026-05-19 18:39:33.362 DBG] Viewers :: 3.5813ms to populate view model
+[2026-05-19 18:39:33.781 DBG] OBS Service :: Starting event thread
+[2026-05-19 18:39:33.781 DBG] MeldStudio Service :: Starting event thread
+[2026-05-19 18:39:33.781 DBG] TwitchService :: Initializing
+[2026-05-19 18:39:33.797 DBG] TwitchService :: Logging into Broadcaster account
+[2026-05-19 18:39:33.812 DBG] TwitchService :: Logging into Bot account
+[2026-05-19 18:39:33.824 DBG] Websocket Client :: Auto connecting to clients
+[2026-05-19 18:39:33.826 DBG] Websocket Custom Server :: Auto starting servers
+[2026-05-19 18:39:33.828 DBG] Websocket Server :: Starting server (ws://127.0.0.1:8080)
+[2026-05-19 18:39:33.834 DBG] Websocket Server :: Starting queue thread
+[2026-05-19 18:39:33.839 DBG] Websocket Server :: Starting command queue thread
+[2026-05-19 18:39:33.843 INF] MIDI Service :: Initializing 0 MIDI devices
+[2026-05-19 18:39:33.847 INF] Input Service: Found 0 valid key inputs.
+[2026-05-19 18:39:33.847 DBG] UsbRemovalWatcher :: Disposed
+[2026-05-19 18:39:33.847 DBG] MIDI Service :: Starting event thread
+[2026-05-19 18:39:34.192 DBG] Twitch Service :: Tried to change Present Viewer interval when its not running
+[2026-05-19 18:39:35.686 INF] TwitchService :: Fetching Broadcaster account information
+[2026-05-19 18:39:35.701 INF] TwitchService :: Fetching Bot account information
+[2026-05-19 18:39:36.204 DBG] Websocket Server :: Connection Opened :: 86534905a9a44237bf86de6f9ba0c4e1
+[2026-05-19 18:39:36.231 DBG] Websocket Server :: Connection (86534905a9a44237bf86de6f9ba0c4e1) :: Subscribing to: Custom
+[2026-05-19 18:39:36.305 INF] TwitchService :: Bot account (ahmadhassanbted) authenticated
+[2026-05-19 18:39:36.314 INF] TwitchService :: Connecting to Bot EventSub
+[2026-05-19 18:39:36.321 DBG] Twitch EventSub (Bot) :: Opening connection
+[2026-05-19 18:39:36.799 INF] TwitchService :: Broadcaster account (ahmadhassanbted) authenticated
+[2026-05-19 18:39:37.752 DBG] Twitch EventSub (Bot) :: Subscribing to 1 events
+[2026-05-19 18:39:37.995 DBG] Twitch Service :: Initializing Third Party Emote Handlers
+[2026-05-19 18:39:37.997 DBG] Twitch Service :: Init rest
+[2026-05-19 18:39:38.002 INF] 7TV :: Initializing user '1499951656', on twitch
+[2026-05-19 18:39:38.019 INF] BTTV :: Initializing user '1499951656', on twitch
+[2026-05-19 18:39:38.024 INF] BetterTTV.Socket :: Connecting to BTTV WebSocket, monitoring for changes for user '1499951656' on twitch
+[2026-05-19 18:39:38.039 INF] FFZ :: Initializing user 'ahmadhassanbted' (1499951656), on twitch
+[2026-05-19 18:39:38.540 INF] BTTV :: Loaded 65 global emotes
+[2026-05-19 18:39:38.816 INF] FFZ :: Loaded 15 global emotes
+[2026-05-19 18:39:38.947 ERR] BTTV :: Response error NotFound from BTTV channel endpoint.
+[2026-05-19 18:39:39.004 DBG] Twitch Service :: Loaded 257 Twitch user emotes
+[2026-05-19 18:39:39.067 INF] TwitchService :: Connected to Bot EventSub, and authenticated
+[2026-05-19 18:39:39.186 WRN] FFZ :: Room not found, user does not have channel emotes configured.
+[2026-05-19 18:39:39.186 INF] FFZ :: Loaded 0 channel emotes
+[2026-05-19 18:39:39.293 INF] BTTV :: WebSocket Connected
+[2026-05-19 18:39:39.594 DBG] Twitch Service :: Loaded 33 Twitch cheer emotes
+[2026-05-19 18:39:39.596 INF] 7TV :: Loaded 44 global emotes
+[2026-05-19 18:39:39.616 DBG] Twitch Service :: Loaded 276 Twitch badges
+[2026-05-19 18:39:39.804 ERR] 7TV :: Response error NotFound from 7TV channel endpoint.
+[2026-05-19 18:39:42.331 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:39:42.358 DBG] Twitch Service :: Fetched viewers for channel (1)
+[2026-05-19 18:39:42.444 DBG] Twitch Service :: (1) - Existing: 1, New Users: 0 (85.7501ms)
+[2026-05-19 18:39:42.444 DBG] Twitch Service :: Viewers init in 2634.1635ms
+[2026-05-19 18:39:42.450 DBG] Twitch Service :: Loading editors for channel ahmadhassanbted
+[2026-05-19 18:39:42.764 DBG] Twitch Service :: Found 0 editors for channel ahmadhassanbted
+[2026-05-19 18:39:43.192 INF] Twitch Service :: Found 0 Moderators for the channel ahmadhassanbted
+[2026-05-19 18:39:44.362 INF] Twitch Service :: Found 0 VIPs for the channel ahmadhassanbted
+[2026-05-19 18:39:44.369 DBG] ViewerRepo :: Time to update mods and VIPs, 1.6089ms (nm: 0, em: 0, nv: 0, ev: 0, ru: 0)
+[2026-05-19 18:39:44.369 DBG] Twitch Service :: Time to update/add mods and vips for the channel ahmadhassanbted, 1602.6008ms
+[2026-05-19 18:39:44.374 DBG] Twitch Service :: "ahmadhassanbted" is not a partner or affiliate, skipping getting subscriber list.
+[2026-05-19 18:39:44.387 INF] TwitchService :: Connecting to Broadcaster Chat Client
+[2026-05-19 18:39:44.399 INF] TwitchService :: Connecting to Broadcaster EventSub
+[2026-05-19 18:39:44.401 DBG] Twitch EventSub (Broadcaster) :: Opening connection
+[2026-05-19 18:39:44.728 DBG] Twitch (Broadcaster) :: Opening connection
+[2026-05-19 18:39:45.135 DBG] Twitch EventSub (Broadcaster) :: Subscribing to 31 events
+[2026-05-19 18:39:45.166 DBG] Twitch (Broadcaster) :: Connected to irc.chat.twitch.tv:6697 (44.227.173.36:6697)
+[2026-05-19 18:39:45.166 DBG] Twitch (Broadcaster) :: Negotiating SSL stream with irc.chat.twitch.tv
+[2026-05-19 18:39:45.764 DBG] Twitch (Broadcaster) :: Twitch Client Socket opened
+[2026-05-19 18:39:46.369 DBG] Twitch (Broadcaster) :: Listening and Authenticated
+[2026-05-19 18:39:46.377 DBG] Twitch (Broadcaster) :: Joining chanel #ahmadhassanbted
+[2026-05-19 18:39:46.385 INF] TwitchService :: Connected to Broadcaster Chat Client
+[2026-05-19 18:40:06.676 INF] TwitchService :: Connected to Broadcaster EventSub, and authenticated
+[2026-05-19 18:40:08.119 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 49 arguments
+[2026-05-19 18:40:08.127 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:40:08.127 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:40:08.143 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 447ecdfd-249f-4a2c-8e5d-74fb72a25646), initiated by ahmadhassanbted with 50 arguments
+[2026-05-19 18:40:08.212 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:40:13.555 DBG] InlineCode :: Running default entry point from instance 'd6bab942-2988-4487-8964-c1bd933c1ad4'
+[2026-05-19 18:40:15.727 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 70 arguments
+[2026-05-19 18:40:15.727 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:40:15.727 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:40:15.727 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, c8016a5c-140e-4dc2-91a1-e011d086235f), initiated by ahmadhassanbted with 71 arguments
+[2026-05-19 18:40:15.727 DBG] InlineCode :: Running default entry point from instance 'd6bab942-2988-4487-8964-c1bd933c1ad4'
+[2026-05-19 18:40:15.825 DBG] ActionDispatcher :: Queueing 'Economy - Open Bet' (863d53dd-a5b6-4d6d-96e5-5fca2826f6d4, CommandTriggered) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 60 arguments
+[2026-05-19 18:40:15.825 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 863d53dd-a5b6-4d6d-96e5-5fca2826f6d4
+[2026-05-19 18:40:15.825 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:40:15.825 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Open Bet' (863d53dd-a5b6-4d6d-96e5-5fca2826f6d4, cc25aa03-de5f-44f1-940a-643e1bc204a1), initiated by ahmadhassanbted with 61 arguments
+[2026-05-19 18:40:15.825 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:40:15.978 DBG] InlineCode :: Running default entry point from instance '26f5157f-25c2-4d48-8feb-27895b9121c0'
+[2026-05-19 18:40:16.853 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 106 arguments
+[2026-05-19 18:40:16.853 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:40:16.853 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:40:16.853 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, b82b9fa6-faef-4258-ac5f-6d28f79354c4), initiated by ahmadhassanbted with 107 arguments
+[2026-05-19 18:40:16.853 DBG] InlineCode :: Running default entry point from instance 'd6bab942-2988-4487-8964-c1bd933c1ad4'
+[2026-05-19 18:40:24.704 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 49 arguments
+[2026-05-19 18:40:24.704 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:40:24.704 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:40:24.706 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 42e62465-b68a-4923-b2e5-19a39dc5437f), initiated by ahmadhassanbted with 50 arguments
+[2026-05-19 18:40:24.706 DBG] InlineCode :: Running default entry point from instance 'd6bab942-2988-4487-8964-c1bd933c1ad4'
+[2026-05-19 18:40:24.795 DBG] ActionDispatcher :: Queueing 'Economy - Balance' (92dd0f21-598e-4037-9c8b-f3dd3750b0f1, CommandTriggered) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 42 arguments
+[2026-05-19 18:40:24.795 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 92dd0f21-598e-4037-9c8b-f3dd3750b0f1
+[2026-05-19 18:40:24.795 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:40:24.795 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Balance' (92dd0f21-598e-4037-9c8b-f3dd3750b0f1, a776ddb2-957c-4d4e-b3bb-76d2021bb5dd), initiated by ahmadhassanbted with 43 arguments
+[2026-05-19 18:40:24.795 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:40:24.927 DBG] InlineCode :: Running default entry point from instance '06df2400-065f-4caa-ab82-bcb5cf8b15d5'
+[2026-05-19 18:40:25.770 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 82 arguments
+[2026-05-19 18:40:25.770 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:40:25.770 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:40:25.770 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 003712f2-6a14-4365-ac94-167aa9187a04), initiated by ahmadhassanbted with 83 arguments
+[2026-05-19 18:40:25.770 DBG] InlineCode :: Running default entry point from instance 'd6bab942-2988-4487-8964-c1bd933c1ad4'
+[2026-05-19 18:40:26.473 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:40:26.473 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:40:26.473 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:40:26.473 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, ff1dd7d2-2e8f-4b95-9ad4-96d26c4747bd)
+[2026-05-19 18:40:26.473 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:40:26.623 DBG] InlineCode :: Running default entry point from instance 'af1b8e46-ea29-4ffb-aff9-829cc71a87c9'
+[2026-05-19 18:40:28.266 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 70 arguments
+[2026-05-19 18:40:28.267 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:40:28.267 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:40:28.267 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 52f53dc6-1233-4584-b30c-ecce40b8b2d8), initiated by ahmadhassanbted with 71 arguments
+[2026-05-19 18:40:28.267 DBG] InlineCode :: Running default entry point from instance 'd6bab942-2988-4487-8964-c1bd933c1ad4'
+[2026-05-19 18:40:28.360 DBG] ActionDispatcher :: Queueing 'Economy - Open Bet' (863d53dd-a5b6-4d6d-96e5-5fca2826f6d4, CommandTriggered) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 60 arguments
+[2026-05-19 18:40:28.360 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 863d53dd-a5b6-4d6d-96e5-5fca2826f6d4
+[2026-05-19 18:40:28.360 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:40:28.360 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Open Bet' (863d53dd-a5b6-4d6d-96e5-5fca2826f6d4, ade5405f-9f00-4f8f-97e4-c3631c0f86f1), initiated by ahmadhassanbted with 61 arguments
+[2026-05-19 18:40:28.360 DBG] InlineCode :: Running default entry point from instance '26f5157f-25c2-4d48-8feb-27895b9121c0'
+[2026-05-19 18:40:28.955 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 79 arguments
+[2026-05-19 18:40:28.955 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:40:28.955 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:40:28.955 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, fca6dc88-54fe-4620-9724-bda977b7f67e), initiated by ahmadhassanbted with 80 arguments
+[2026-05-19 18:40:28.957 DBG] InlineCode :: Running default entry point from instance 'd6bab942-2988-4487-8964-c1bd933c1ad4'
+[2026-05-19 18:40:34.632 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 55 arguments
+[2026-05-19 18:40:34.632 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:40:34.632 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:40:34.632 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 772726ae-f088-42c9-b328-31099173c14e), initiated by ahmadhassanbted with 56 arguments
+[2026-05-19 18:40:34.632 DBG] InlineCode :: Running default entry point from instance 'd6bab942-2988-4487-8964-c1bd933c1ad4'
+[2026-05-19 18:40:34.692 DBG] ActionDispatcher :: Queueing 'Economy - Place Bet' (96ce5832-d8c2-46e0-b66b-3ba56c3dfc65, CommandTriggered) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 45 arguments
+[2026-05-19 18:40:34.692 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 96ce5832-d8c2-46e0-b66b-3ba56c3dfc65
+[2026-05-19 18:40:34.692 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:40:34.692 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Place Bet' (96ce5832-d8c2-46e0-b66b-3ba56c3dfc65, d037e474-4eb7-429f-9520-e58e2dd31158), initiated by ahmadhassanbted with 46 arguments
+[2026-05-19 18:40:34.692 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:40:34.855 DBG] InlineCode :: Running default entry point from instance '8203b148-e654-43b3-b1d6-d48008825be2'
+[2026-05-19 18:40:35.699 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 79 arguments
+[2026-05-19 18:40:35.700 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:40:35.700 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:40:35.700 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 17168e09-9516-462e-91b1-32aba62a7769), initiated by ahmadhassanbted with 80 arguments
+[2026-05-19 18:40:35.700 DBG] InlineCode :: Running default entry point from instance 'd6bab942-2988-4487-8964-c1bd933c1ad4'
+[2026-05-19 18:40:45.563 ERR] Clipboard :: An error was encountered when trying to access the clipboard for the Clipboard Changed event
+System.Runtime.InteropServices.COMException (0x800401D0): OpenClipboard Failed (Exception from HRESULT: 0x800401D0 (CLIPBRD_E_CANT_OPEN))
+   at System.Runtime.InteropServices.ComTypes.IDataObject.GetData(FORMATETC& format, STGMEDIUM& medium)
+   at System.Windows.DataObject.OleConverter.GetDataInner(FORMATETC& formatetc, STGMEDIUM& medium)
+   at System.Windows.DataObject.OleConverter.GetDataFromOleHGLOBAL(String format, DVASPECT aspect, Int32 index)
+   at System.Windows.DataObject.OleConverter.GetDataFromBoundOleDataObject(String format, DVASPECT aspect, Int32 index)
+   at System.Windows.DataObject.OleConverter.GetData(String format, Boolean autoConvert, DVASPECT aspect, Int32 index)
+   at System.Windows.DataObject.OleConverter.GetData(String format, Boolean autoConvert)
+   at System.Windows.Clipboard.GetText(TextDataFormat format)
+   at _WTgC4QYWB2MJRbAeK11MyJaZgSvA._sAQbBMPls7dreE7WrofAnFOY0GO(Object , EventArgs )
+[2026-05-19 18:40:47.401 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:40:47.402 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:40:47.746 DBG] Presence Timer :: Time to run 1938.5441ms
+[2026-05-19 18:40:55.050 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 49 arguments
+[2026-05-19 18:40:55.050 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:40:55.050 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:40:55.050 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 24f500a5-255b-4ea2-88f9-baef4f606dd9), initiated by ahmadhassanbted with 50 arguments
+[2026-05-19 18:40:55.050 DBG] InlineCode :: Running default entry point from instance 'd6bab942-2988-4487-8964-c1bd933c1ad4'
+[2026-05-19 18:40:55.152 DBG] ActionDispatcher :: Queueing 'Economy - Lock Bet' (416a14db-0393-4785-bf75-b77b2b6e92a7, CommandTriggered) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 42 arguments
+[2026-05-19 18:40:55.152 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 416a14db-0393-4785-bf75-b77b2b6e92a7
+[2026-05-19 18:40:55.152 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:40:55.152 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Lock Bet' (416a14db-0393-4785-bf75-b77b2b6e92a7, 935cc8ec-d9c7-4a70-a37d-9a7c7ee629f2), initiated by ahmadhassanbted with 43 arguments
+[2026-05-19 18:40:55.152 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:40:55.416 DBG] InlineCode :: Running default entry point from instance '6ee21d0b-958d-4f98-bdbb-2e41b2299eca'
+[2026-05-19 18:40:56.563 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 73 arguments
+[2026-05-19 18:40:56.564 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:40:56.564 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:40:56.564 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 767f17b2-e5eb-42c8-96be-681f37163e1f), initiated by ahmadhassanbted with 74 arguments
+[2026-05-19 18:40:56.564 DBG] InlineCode :: Running default entry point from instance 'd6bab942-2988-4487-8964-c1bd933c1ad4'
+[2026-05-19 18:41:00.641 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 52 arguments
+[2026-05-19 18:41:00.641 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:41:00.641 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:41:00.642 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, 401ba155-37cb-413f-8948-1ea301ce53b4), initiated by ahmadhassanbted with 53 arguments
+[2026-05-19 18:41:00.643 DBG] InlineCode :: Running default entry point from instance 'd6bab942-2988-4487-8964-c1bd933c1ad4'
+[2026-05-19 18:41:00.699 DBG] ActionDispatcher :: Queueing 'Economy - Resolve Bet' (059ddc75-9149-4eae-b45f-fa142a369afe, CommandTriggered) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 42 arguments
+[2026-05-19 18:41:00.699 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 059ddc75-9149-4eae-b45f-fa142a369afe
+[2026-05-19 18:41:00.699 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:41:00.699 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Resolve Bet' (059ddc75-9149-4eae-b45f-fa142a369afe, aca8e619-5839-43cd-ac85-81d09613acad), initiated by ahmadhassanbted with 43 arguments
+[2026-05-19 18:41:00.699 DBG] InlineCode :: Creating and compiling instance for ''
+[2026-05-19 18:41:00.989 DBG] InlineCode :: Running default entry point from instance '9b9dff52-4e34-4182-9978-48e4713f2f30'
+[2026-05-19 18:41:02.007 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 82 arguments
+[2026-05-19 18:41:02.007 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:41:02.007 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:41:02.007 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, f3a7de3a-c7b9-4a54-b381-a3847dc237f2), initiated by ahmadhassanbted with 83 arguments
+[2026-05-19 18:41:02.007 DBG] InlineCode :: Running default entry point from instance 'd6bab942-2988-4487-8964-c1bd933c1ad4'
+[2026-05-19 18:41:06.939 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 49 arguments
+[2026-05-19 18:41:06.939 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:41:06.939 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:41:06.939 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, b5b02e71-2be8-4fa4-b129-2eb38244d4ef), initiated by ahmadhassanbted with 50 arguments
+[2026-05-19 18:41:06.939 DBG] InlineCode :: Running default entry point from instance 'd6bab942-2988-4487-8964-c1bd933c1ad4'
+[2026-05-19 18:41:07.027 DBG] ActionDispatcher :: Queueing 'Economy - Balance' (92dd0f21-598e-4037-9c8b-f3dd3750b0f1, CommandTriggered) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 42 arguments
+[2026-05-19 18:41:07.027 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 92dd0f21-598e-4037-9c8b-f3dd3750b0f1
+[2026-05-19 18:41:07.027 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:41:07.029 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Balance' (92dd0f21-598e-4037-9c8b-f3dd3750b0f1, b24e2c12-d43e-4562-91f7-30c855f3562f), initiated by ahmadhassanbted with 43 arguments
+[2026-05-19 18:41:07.029 DBG] InlineCode :: Running default entry point from instance '06df2400-065f-4caa-ab82-bcb5cf8b15d5'
+[2026-05-19 18:41:07.657 DBG] ActionDispatcher :: Queueing 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, TwitchChatMessage) to 'Default' (00000000-0000-0000-0000-000000000000), initiated by ahmadhassanbted with 82 arguments
+[2026-05-19 18:41:07.657 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action d559c678-ed2e-48f9-975c-fb6b54c656f4
+[2026-05-19 18:41:07.657 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:41:07.657 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Chat Payload' (d559c678-ed2e-48f9-975c-fb6b54c656f4, ee2da6a1-4d13-41dc-bddf-89ec3158cc1a), initiated by ahmadhassanbted with 83 arguments
+[2026-05-19 18:41:07.657 DBG] InlineCode :: Running default entry point from instance 'd6bab942-2988-4487-8964-c1bd933c1ad4'
+[2026-05-19 18:41:27.296 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:41:27.296 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:41:27.296 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:41:27.297 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, 45a5e89e-3898-4213-95eb-12f230be3c5d)
+[2026-05-19 18:41:27.297 DBG] InlineCode :: Running default entry point from instance 'af1b8e46-ea29-4ffb-aff9-829cc71a87c9'
+[2026-05-19 18:41:46.718 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:41:46.719 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:41:47.024 DBG] Presence Timer :: Time to run 1236.5678ms
+[2026-05-19 18:42:28.124 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:42:28.124 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:42:28.124 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:42:28.124 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, 2d51d4ef-5dd7-4391-bc69-2ef6a0620197)
+[2026-05-19 18:42:28.124 DBG] InlineCode :: Running default entry point from instance 'af1b8e46-ea29-4ffb-aff9-829cc71a87c9'
+[2026-05-19 18:42:47.332 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:42:47.332 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:42:47.644 DBG] Presence Timer :: Time to run 1843.9621ms
+[2026-05-19 18:43:28.865 DBG] ActionDispatcher :: Queueing 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, TimedAction) to 'Default' (00000000-0000-0000-0000-000000000000), with 11 arguments
+[2026-05-19 18:43:28.866 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Enqueue action 875720aa-0615-4c63-9531-7221f3d532ec
+[2026-05-19 18:43:28.866 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Handling queue
+[2026-05-19 18:43:28.866 DBG] ActionQueue :: 'Default' (00000000-0000-0000-0000-000000000000) :: Performing non-blocking 'Economy - Watch Time' (875720aa-0615-4c63-9531-7221f3d532ec, 99be8a56-b0fb-49f6-ae2f-0298604c019f)
+[2026-05-19 18:43:28.866 DBG] InlineCode :: Running default entry point from instance 'af1b8e46-ea29-4ffb-aff9-829cc71a87c9'
+[2026-05-19 18:43:47.266 DBG] Getting viewers for channel "ahmadhassanbted" (1)
+[2026-05-19 18:43:47.266 DBG] Presence Timer (1) :: Existing: 1, New Users: 0
+[2026-05-19 18:43:47.590 DBG] Presence Timer :: Time to run 1774.4249ms
